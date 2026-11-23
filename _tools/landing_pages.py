@@ -77,7 +77,7 @@ def flashcards(H):
          "Grading yourself is one motion, so a review takes a couple of seconds and you can do ten in the queue for coffee. "
          "Swipe right if you knew it, left if you didn't. Peeking at the answer first counts as a miss."),
         ("Can I add my own words?",
-         "Yes. Met a word in a lesson, a show or a menu? Tap + and add it. It goes into your own deck, next to the ready-made ones."),
+         "Yes. Tap + to add any word you meet in a lesson, a show or a menu. It goes into your own deck, next to the ready-made ones."),
         ("Which languages are there?",
          f"{n_lang} languages, each with a real graded deck of thousands of words: Japanese (JLPT N5 to N1), Korean, Chinese, "
          "Spanish, French, German, Italian, Portuguese and many more. See them all on the languages page."),
@@ -105,14 +105,14 @@ def flashcards(H):
   <div class="steps4">
     <div><i>1</i><b>Recall first</b><span>You see the word and try to remember what it means before you reveal it. Peeking counts as a miss.</span></div>
     <div><i>2</i><b>Swipe to grade</b><span>Right if you knew it, left if you didn't. One motion, about two seconds a card.</span></div>
-    <div><i>3</i><b>Spaced repetition</b><span>FSRS brings each card back right before you'd forget it, so you review less and remember more.</span></div>
+    <div><i>3</i><b>Spaced repetition</b><span>FSRS brings each card back right before you'd forget it, so each review comes when it helps most.</span></div>
     <div><i>4</i><b>Then use it</b><span>As words stick, you spell them, type them, say them out loud and read them in short stories.</span></div>
   </div>
 </section>
 
 <section class="card">
   <h2>Ready-made decks in {n_lang} languages</h2>
-  <p class="sub">No building flashcards by hand. Every language has a graded deck of real words, levelled to JLPT, HSK, TOPIK or CEFR, with the most common words first. You can add your own words too.</p>
+  <p class="sub">Every language has a graded deck of real words, levelled to JLPT, HSK, TOPIK or CEFR, with the most common words first. You can add your own words too.</p>
   <div class="grid" style="margin-top:14px">{cards}</div>
   <p style="margin-top:14px"><a class="all" href="../learn/">All {n_lang} languages →</a></p>
 </section>
@@ -128,7 +128,7 @@ def flashcards(H):
 </section>
 
 <section class="cta">
-  <h2>Your first deck is one swipe away.</h2>
+  <h2>Download the app and start your first deck</h2>
   <p class="free">Free to download. Works offline once your deck is on your phone.</p>
   {H['BADGE'].format(store=H['APP_STORE'], play=H['PLAY_STORE'])}
 </section>
@@ -177,7 +177,7 @@ def quizlet(H):
 <header class="hero">
   <div class="eyebrow"><a href="../../flashcards/">Flashcard app</a> / Compare</div>
   <h1>A Quizlet alternative for learning languages</h1>
-  <p class="lede">Quizlet is a great all-round study tool. But if what you're studying is a language, you end up building or hunting for decks, guessing which words matter, and deciding when to review. Vocab Swiper does those parts for you.</p>
+  <p class="lede">Quizlet is a general study tool. Vocab Swiper is built for language vocabulary, with ready-made graded decks and scheduled reviews.</p>
   {H['BADGE'].format(store=H['APP_STORE'], play=H['PLAY_STORE'])}
 </header>
 

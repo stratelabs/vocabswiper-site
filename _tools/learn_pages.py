@@ -297,7 +297,7 @@ def lang_page(lang, all_langs):
 
 
 <section class="cta">
-  <h2>Your first {esc(name)} words are one swipe away.</h2>
+  <h2>Start learning {esc(name)} words today</h2>
   {BADGE.format(store=APP_STORE, play=PLAY_STORE)}
   <p class="free">Free to download. Works offline once your deck is on your phone.</p>
 </section>
@@ -434,7 +434,7 @@ def level_pages(lang):
 </section>
 
 <section class="cta">
-  <h2>Learn every {esc(full)} word, not just read them.</h2>
+  <h2>Study every {esc(full)} word as flashcards in the app</h2>
   <p class="free">Vocab Swiper's {esc(name)} deck has every word on this page. You recall each one before you see its meaning, hear it and see it in a sentence, and spaced repetition brings it back right before you'd forget it.</p>
   {BADGE.format(store=APP_STORE, play=PLAY_STORE)}
 </section>
@@ -446,7 +446,7 @@ def level_pages(lang):
   <details><summary>Is this the official {esc(full)} list?</summary>
     <p>No. The JLPT has not published vocabulary lists since 2010. This list builds on the most widely used community lists, with every reading checked against a dictionary and duplicate spellings removed.</p></details>
   <details><summary>What is the fastest way to learn these words?</summary>
-    <p>Test yourself rather than re-reading. Trying to recall a word before you see its meaning, then reviewing it again just before you would forget it (spaced repetition), takes far fewer reviews than reading a list over and over.</p></details>
+    <p>Try to recall each word before you see its meaning, then review it with spaced repetition, which brings it back just before you would forget it.</p></details>
 </section>
 
 <p class="credit">{source}</p>
@@ -632,7 +632,7 @@ def test_page(lang):
     <ul class="howto">
       <li>You see a {esc(name)} word and pick its meaning from four.</li>
       <li>It starts easy and gets harder, {TEST_PER_LEVEL} words per level.</li>
-      <li>Don't guess: <b>I don't know</b> is the honest answer, and wrong guesses count against you.</li>
+      <li>Choose <b>I don't know</b> when you're unsure, because wrong guesses lower your score.</li>
     </ul>
     <button id="start" class="go-btn" type="button">Start the test</button>
   </div>
@@ -659,7 +659,7 @@ def test_page(lang):
 </section>
 
 <section class="cta">
-  <h2>Close the gap to your next level.</h2>
+  <h2>Study the words for your next level</h2>
   <p class="free">Vocab Swiper's {esc(name)} deck has every {esc(scale)} word from {esc(lv[0]['name'])} to {esc(lv[-1]['name'])}. Recall each one, hear it, and let spaced repetition bring it back right before you'd forget it.</p>
   {BADGE.format(store=APP_STORE, play=PLAY_STORE)}
 </section>
@@ -735,7 +735,7 @@ def hub_page(all_langs):
 </header>
 <div class="grid">{cards}</div>
 <section class="cta">
-  <h2>Every language, one app.</h2>
+  <h2>All {len(all_langs)} languages are in one app</h2>
   {BADGE.format(store=APP_STORE, play=PLAY_STORE)}
 </section>
 </main>

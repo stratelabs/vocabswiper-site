@@ -91,15 +91,15 @@ def _right_html(looks, right):
 
 
 FF_FAQ_WHAT = ("A false friend is a word that looks or sounds like a word in another language but means something "
-               "different. Teachers also call them false cognates. The danger is that they feel safe: you don't "
-               "think to check a word you already “know”.")
-FF_FAQ_AVOID = ("Learn words in sentences instead of guessing from how they look. When a new word looks like English, "
-                "check it once. Most of the time it really is the same, which is exactly why the exceptions catch people out.")
+               "different. Teachers also call them false cognates. They are easy to miss because they look "
+               "familiar.")
+FF_FAQ_AVOID = ("Learn each word in an example sentence. When a new word looks like English, "
+                "check it once. Most lookalike words do mean the same thing.")
 
 TOPICS = [
     dict(lang="spanish", code="es", speech="es-ES", slug="false-friends", name="Spanish",
          carousels=["false-friends-es", "false-friends-es-2", "false-friends-es-3"],
-         title="Spanish False Friends: {n} Words That Don't Mean What You Think",
+         title="Spanish False Friends: {n} Words and Their Real Meanings",
          desc="{n} Spanish false friends that look like English but mean something else, from embarazada to éxito. What each one means, and the word to use instead.",
          intro="Spanish and English share thousands of words from Latin, and most of them mean what they look like. "
                "These {n} are the exceptions: words that look like English but mean something else. "
@@ -109,7 +109,7 @@ TOPICS = [
                 "For embarrassed, say <i>avergonzado</i> (or <i>avergonzada</i>), or “me da vergüenza”.")),
     dict(lang="french", code="fr", speech="fr-FR", slug="false-friends", name="French",
          carousels=["false-friends-fr", "false-friends-fr-2", "false-friends-fr-3"],
-         title="French False Friends: {n} Words That Don't Mean What You Think",
+         title="French False Friends: {n} Words and Their Real Meanings",
          desc="{n} French false friends that look like English but mean something else, from librairie to préservatif. What each one means, and the word to use instead.",
          intro="After 1066, English borrowed thousands of words from French, so a lot of French looks familiar. "
                "Over nine centuries many of those words drifted apart. These {n} look like English but mean something else.",
@@ -118,7 +118,7 @@ TOPICS = [
                 "and you'll get a funny look. For preservatives, say <i>conservateurs</i>.")),
     dict(lang="german", code="de", speech="de-DE", slug="false-friends", name="German",
          carousels=["false-friends-de", "false-friends-de-2", "false-friends-de-3"],
-         title="German False Friends: {n} Words That Don't Mean What You Think",
+         title="German False Friends: {n} Words and Their Real Meanings",
          desc="{n} German false friends that look like English but mean something else, from Gift (poison) to bekommen. What each one means, and the word to use instead.",
          intro="German and English grew from the same roots, so plenty of words still match: <i>Hand</i>, <i>Haus</i>, <i>Finger</i>. "
                "But some drifted. These {n} look like English and mean something else, and two of them come up in almost every first conversation.",
@@ -127,7 +127,7 @@ TOPICS = [
                 "<i>Gift</i> (poison) is the funniest one, but <i>bekommen</i> is the one you'll actually trip over.")),
     dict(lang="italian", code="it", speech="it-IT", slug="false-friends", name="Italian",
          carousels=["false-friends-it", "false-friends-it-2"],
-         title="Italian False Friends: {n} Words That Don't Mean What You Think",
+         title="Italian False Friends: {n} Words and Their Real Meanings",
          desc="{n} Italian false friends that look like English but mean something else, from camera to confetti. What each one means, and the word to use instead.",
          intro="Italian comes from Latin, like a big share of English vocabulary, so many words look shared. "
                "These {n} look like English but mean something else, starting with the one every traveller meets at the hotel desk.",
@@ -136,7 +136,7 @@ TOPICS = [
                 "<i>macchina fotografica</i>. And <i>parenti</i> are your relatives, not your parents (<i>genitori</i>).")),
     dict(lang="portuguese", code="pt", speech="pt-BR", slug="false-friends", name="Portuguese",
          carousels=["false-friends-pt", "false-friends-pt-2"],
-         title="Portuguese False Friends: {n} Words That Don't Mean What You Think",
+         title="Portuguese False Friends: {n} Words and Their Real Meanings",
          desc="{n} Portuguese false friends that look like English but mean something else, from puxar to novela. What each one means, and the word to use instead.",
          intro="Portuguese shares a lot of Latin vocabulary with English, so plenty of words look familiar. "
                "These {n} look like English but mean something else. They're the same in Brazil and Portugal.",
@@ -290,13 +290,13 @@ def build(t, items_by_carousel, H):
 </header>
 
 <section class="card">
-  <h2>{n} {esc(t['name'])} words that don't mean what you think</h2>
+  <h2>{n} {esc(t['name'])} false friends and their real meanings</h2>
   <p class="sub">What each word really means, and what to say instead. Tap the speaker to hear it.</p>
   <ol id="ff" class="ff" data-speech="{t['speech']}">{rows}</ol>
 </section>
 
 <section class="cta">
-  <h2>Learn {esc(t['name'])} words the way people use them.</h2>
+  <h2>Learn {esc(t['name'])} words with example sentences</h2>
   <p class="free">Vocab Swiper shows every word in a real example sentence, so false friends don't catch you out. 50+ languages, free on the App Store and Google Play.</p>
   {H['BADGE'].format(store=H['APP_STORE'], play=H['PLAY_STORE'])}
 </section>
@@ -379,7 +379,7 @@ def build_phrases(t, items_by_carousel, H):
 </section>
 
 <section class="cta">
-  <h2>Learn {esc(t['name'])} words the way people use them.</h2>
+  <h2>Learn {esc(t['name'])} words with example sentences</h2>
   <p class="free">Vocab Swiper shows every word in a real example sentence, with native audio and spaced repetition. 50+ languages, free on the App Store and Google Play.</p>
   {H['BADGE'].format(store=H['APP_STORE'], play=H['PLAY_STORE'])}
 </section>
