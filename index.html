@@ -41,11 +41,8 @@
 <link rel="icon" type="image/png" href="favicon-dark.png?v=5" media="(prefers-color-scheme: dark)">
 <link rel="icon" type="image/png" href="favicon.png?v=5">
 <link rel="apple-touch-icon" href="icon.png?v=4">
-<link rel="preconnect" href="https://www.youtube.com">
-<link rel="preconnect" href="https://www.youtube-nocookie.com">
 <link rel="preconnect" href="https://i.ytimg.com">
 <link rel="preload" as="image" href="https://i.ytimg.com/vi/PLqhm6F2fKc/maxresdefault.jpg" fetchpriority="high">
-<link rel="preload" as="script" href="https://www.youtube.com/iframe_api">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -81,8 +78,8 @@
   .navlinks{display:flex;align-items:center;gap:26px;font-size:14.5px;font-weight:500;color:var(--muted)}
   .navlinks a{text-decoration:none;transition:color .2s}
   .navlinks a:hover{color:var(--ink)}
-  .navlinks .get{background:var(--ink);color:#fff;font-weight:700;padding:10px 18px;border-radius:999px;white-space:nowrap}
-  .navlinks .get:hover{color:#fff;background:#1c2536}
+  .navlinks .get{background:var(--blue);color:#fff;font-weight:700;padding:10px 18px;border-radius:999px;white-space:nowrap}
+  .navlinks .get:hover{color:#fff;background:var(--blue-deep)}
 
   /* ---------- type ---------- */
   .eyebrow{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
@@ -122,8 +119,8 @@
   .poster.on{opacity:1}
   .posted .voice{opacity:0}
   .yt{position:absolute;inset:0;opacity:0;transition:opacity .45s;pointer-events:none;background:#000}
-  .yt iframe{position:absolute;top:50%;left:50%;height:100%;aspect-ratio:9/16;transform:translate(-50%,-50%);border:0;opacity:0}
-  .yt iframe.on{opacity:1}
+  .yt video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0}
+  .yt video.on{opacity:1}
   .live .yt{opacity:1}
   .live .voice{opacity:0}
   .live .caps{left:8px;right:8px;bottom:18px;padding:12px 8px 10px;border-radius:20px;background:rgba(10,14,28,.74);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
@@ -395,7 +392,6 @@
         </div>
       </div>
       <p class="hint">A real video from the feed. Tap any word.</p>
-      <div class="picker" id="picker" role="group" aria-label="Demo language"></div>
       <p class="credit">Video by <a id="credit" href="https://www.youtube.com/" target="_blank" rel="noopener"></a> on YouTube</p>
     </div>
   </header>
@@ -733,9 +729,9 @@ const CLIPS = [
 ];
 const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const screen_ = $('screen'), clipEl = $('clip'), lineEl = $('line'), trEl = $('tr'),
-      card = $('wcard'), addBtn = $('wc-add'), bar = $('bar'), picker = $('picker'),
+      card = $('wcard'), addBtn = $('wc-add'), bar = $('bar'),
       sound = $('sound'), credit = $('credit'), poster = $('poster');
-const still_of = c => `https://i.ytimg.com/vi/${c.id}/maxresdefault.jpg`;
+const still_of = c => `demo/${c.flag}.jpg`;
 poster.addEventListener('load', () => { poster.classList.add('on'); screen_.classList.add('posted'); });
 poster.addEventListener('error', () => { poster.classList.remove('on'); screen_.classList.remove('posted'); });
 /* `live` is true while the real video is playing and setting the time.
@@ -747,13 +743,6 @@ let ci = 0, li = -1, t = 0, picked = null, paused = false,
 const cur = () => CLIPS[ci].p;
 const usable = c => c.p && c.ready && !c.dead;
 
-CLIPS.forEach((c, i) => {
-  const b = document.createElement('button');
-  b.type = 'button';
-  b.innerHTML = `<img src="flags/${c.flag}.svg" alt="">${c.name}`;
-  b.addEventListener('click', () => show(i));
-  picker.appendChild(b);
-});
 
 function drawLine(n) {
   const clip = CLIPS[ci], line = clip.lines[n];
@@ -802,7 +791,6 @@ function show(i) {
   clipEl.style.setProperty('--c3', c.c[2]);
   $('pill-flag').src = `flags/${c.flag}.svg`; $('pill-name').textContent = c.name;
   credit.textContent = c.by; credit.href = `https://www.youtube.com/shorts/${c.id}`;
-  [...picker.children].forEach((b, n) => b.setAttribute('aria-pressed', n === ci));
   paint();
   if (usable(c)) {
     // give the video a moment to start before keeping time without it
@@ -871,59 +859,39 @@ sound.addEventListener('click', e => {
 });
 show(0);
 
-/* YouTube's player, muted so it may start on its own. Skipped for anyone who
-   asked for less motion: they get the captions, standing still. */
+/* Each clip is a short file of its own on this site (demo/xx.mp4, cut from
+   the video it credits), loaded up front and held at its first frame, so the
+   demo starts at once and moves from one language to the next by itself.
+   Each file starts at the clip's `from`, which the captions are timed from. */
 function make(i) {
   const c = CLIPS[i];
   if (c.p) return;
-  const slot = document.createElement('div');
-  $('yt').appendChild(slot);
-  c.p = new YT.Player(slot, {
-    host: 'https://www.youtube-nocookie.com', videoId: c.id,
-    playerVars: {autoplay: 1, mute: 1, controls: 0, playsinline: 1, rel: 0, start: Math.floor(c.from),
-                 disablekb: 1, fs: 0, iv_load_policy: 3, cc_load_policy: 0},
-    events: {
-      onReady: () => {
-        c.ready = true; c.p.mute();
-        c.frame = c.p.getIframe(); c.frame.classList.toggle('on', i === ci);
-        if (i === ci) show(ci);
-      },
-      onStateChange: e => {
-        if (e.data === YT.PlayerState.PLAYING) {
-          // one that is not on screen stops the moment it is really playing:
-          // its opening is buffered, and it waits there for its turn
-          if (i !== ci || paused) { c.p.pauseVideo(); if (i !== ci) rest(); return; }
-          live = true; screen_.classList.add('live'); rest();
-          // the other clips' first frames, so a change of clip has one too
-          if (!poster.dataset.all) { poster.dataset.all = 1; CLIPS.forEach(k => { new Image().src = still_of(k); }); }
-        } else if (i !== ci) { return; }
-        else if (e.data === YT.PlayerState.ENDED) { next(); }
-        else if (e.data === YT.PlayerState.BUFFERING && !paused) { live = false; waitUntil = Date.now() + 3500; }
-      },
-      // a video that has been taken down or can't be embedded: carry on without it
-      onError: () => { c.dead = true; if (i === ci) { live = false; screen_.classList.remove('live'); } rest(); },
-    },
+  const v = document.createElement('video');
+  v.muted = true; v.playsInline = true; v.preload = 'auto';
+  v.setAttribute('playsinline', ''); v.setAttribute('muted', '');
+  v.poster = still_of(c); v.src = `demo/${c.flag}.mp4`;
+  $('yt').appendChild(v);
+  c.frame = v; v.classList.toggle('on', i === ci);
+  c.p = {
+    playVideo: () => { const p = v.play(); if (p) p.catch(() => {}); },
+    pauseVideo: () => v.pause(),
+    seekTo: x => { v.currentTime = Math.max(x - c.from, 0); },
+    getCurrentTime: () => v.currentTime + c.from,
+    mute: () => { v.muted = true; },
+    unMute: () => { v.muted = false; },
+  };
+  v.addEventListener('loadeddata', () => { c.ready = true; if (i === ci) show(ci); }, {once: true});
+  v.addEventListener('playing', () => {
+    if (i !== ci || paused) { v.pause(); return; }
+    live = true; screen_.classList.add('live');
   });
+  v.addEventListener('waiting', () => { if (i === ci && !paused) { live = false; waitUntil = Date.now() + 3500; } });
+  v.addEventListener('ended', () => { if (i === ci) next(); });
+  v.addEventListener('error', () => { c.dead = true; if (i === ci) { live = false; screen_.classList.remove('live'); } });
 }
-/* Once a video is going, the next one that has no player yet gets one: one
-   at a time, in the order they will play, so they do not fight the first for
-   the connection. Not for anyone saving data. */
-let resting = 0;
-function rest() {
-  if (navigator.connection && navigator.connection.saveData) return;
-  clearTimeout(resting);
-  resting = setTimeout(() => {
-    for (let n = 1; n < CLIPS.length; n++) {
-      const i = (ci + n) % CLIPS.length;
-      if (!CLIPS[i].p) { make(i); return; }
-    }
-  }, 400);
-}
-window.onYouTubeIframeAPIReady = () => { api = true; make(ci); };
 if (!still) {
-  const tag = document.createElement('script');
-  tag.src = 'https://www.youtube.com/iframe_api';
-  document.head.appendChild(tag);
+  api = true;
+  CLIPS.forEach((c, i) => make(i));
 }
 </script>
 </body>
