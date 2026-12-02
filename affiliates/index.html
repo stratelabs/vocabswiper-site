@@ -232,7 +232,7 @@ $('aff-form').addEventListener('submit', async e => {
     if (out.stats) $('stats').href = out.stats;
     $('blurb').textContent =
       'I’ve been using Vocab Swiper to learn vocab: you swipe through word cards like TikTok, every word comes with a real example sentence, and there are real native videos with tappable subtitles. 50+ languages, free on iPhone and Android.\n\n' +
-      'Use my code ' + out.code + ' (Profile → Have a code?) for a free month of Pro. (Affiliate link: I earn a little if you subscribe.)\n\nhttps://vocabswiper.app';
+      'Use my code ' + out.code + ' (Profile → Have a code?) for a free month of Pro. (Affiliate link: I earn a little if you subscribe.)\n\nhttps://vocabswiper.app/c/' + out.code;
     $('aff-form').style.display = 'none'; $('done').classList.add('show');
   } catch (err) {
     showStatus('err', err.message);
