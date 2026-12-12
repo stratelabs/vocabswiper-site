@@ -746,7 +746,7 @@ def hub_page(all_langs):
 
 def sitemap(all_langs):
     today = date.today().isoformat()
-    urls = ["", "learn/", "support/", "privacy/"] + [f"learn/{l['slug']}/" for l in all_langs]
+    urls = ["", "pt-br/", "es/", "learn/", "support/", "privacy/"] + [f"learn/{l['slug']}/" for l in all_langs]
     for l in all_langs:
         if l["code"] in LEVEL_PAGES:
             tags = SCALES.get(l["code"], CEFR)[1]
@@ -776,6 +776,8 @@ def main():
     import landing_pages  # /flashcards/ and /compare/… for "flashcard app" searches
     TOPIC_PATHS += landing_pages.write_all({"HEAD": HEAD, "FOOT": FOOT, "BADGE": BADGE, "SITE": SITE, "APP_STORE": APP_STORE,
                                             "PLAY_STORE": PLAY_STORE, "foot_langs": foot_langs, "ALL_LANGS": langs})
+    import english_pages  # /pt-br/ingles/… and /es/ingles/…, English lessons from the English carousels
+    TOPIC_PATHS += english_pages.write_all(dict(english_pages.helpers()))
     os.makedirs(os.path.join(ROOT, "learn"), exist_ok=True)
     for l in langs:
         d = os.path.join(ROOT, "learn", l["slug"])
