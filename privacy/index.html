@@ -23,12 +23,14 @@
 <body><div class="wrap">
 <a class="back" href="../">← Vocab Swiper</a>
 <h1>Privacy Policy</h1>
-<p><strong>Last updated: 18 November 2026</strong></p>
+<p><strong>Last updated: 12 December 2026</strong></p>
 <p>This Privacy Policy explains how Vocab Swiper ("we", "us", the "app") handles your information. By using Vocab Swiper you agree to this policy.</p>
 <h2>Summary</h2>
 <ul>
 <li>You can use Vocab Swiper without creating an account or giving us your name.</li>
 <li>We collect the minimum needed to run the app: an anonymous ID, your learning progress and settings, and—only if you choose to back up your progress—your email address.</li>
+<li>If you use friends, chat, the Feed or a public profile, other learners can see what you choose to share there. We store it on our servers, check pictures for harmful content, and act on reports.</li>
+<li>Kito chats and calls are sent to AI providers to write Kito's replies and voice. We don't keep your Kito chats on our servers.</li>
 <li>We do <strong>not</strong> sell your personal information, and we do <strong>not</strong> show ads in the app.</li>
 <li>To see whether our own ads work, the app tells Meta when it is installed, opened, and when a trial or subscription starts. Nothing you study is included.</li>
 </ul>
@@ -39,12 +41,19 @@
 <p><strong>Vocabulary words you study.</strong> To generate example sentences and memory hooks, the app sends the specific word being studied (and its target/native language) to our backend, which uses a third-party AI provider to generate the text. We do not send your identity with these requests.</p>
 <p><strong>Purchase information.</strong> If you subscribe to Vocab Swiper Pro, your purchase is processed by Apple (on iOS) or Google (on Android). We use RevenueCat to manage subscription status. We receive whether you have an active subscription and related transaction identifiers&mdash;<strong>not</strong> your credit card or payment details, which only Apple or Google handles.</p>
 <p><strong>Advertising measurement.</strong> We advertise Vocab Swiper on Facebook and Instagram. To measure those ads, the app includes Meta's software (the Facebook SDK), which sends Meta a small set of app events: that the app was installed and opened, that setup was finished, and that a free trial or subscription was started, with its price and currency. On Android this can include the device's advertising ID, which you can reset or delete in your phone's settings. On iPhone the app does not ask to track you and does not read the advertising identifier. We never send Meta your email address, the words you study, your chats with Kito, or your learning progress.</p>
+<p><strong>Kito chats and calls.</strong> When you chat with Kito, the app sends the recent messages of that conversation, a short list of words you have studied, and a short note of what Kito remembers about you (for example your name, job, interests and the mistakes you often make) to our backend. Our backend sends them to Groq, which writes Kito's reply, translation and corrections. At the end of a chat Groq also writes the updated memory note. We don't store your Kito chats or the memory note on our servers: the app keeps them on your phone and sends them again with each message. You can see and clear what Kito remembers in Profile. In a call, your phone's own speech recognition (Apple on iPhone, Google on Android) turns your voice into text. Depending on your device and language this happens on the phone or on Apple's or Google's servers. We never receive a recording of your voice. The text of Kito's replies is sent to ElevenLabs to make Kito's voice, and the audio may be kept on our storage so the same line isn't made twice. Groq and ElevenLabs process this data under their API terms.</p>
+<p><strong>Your profile.</strong> If you use friends, chat or the Feed, the app creates a social profile with a random public ID. You can add a display name and a profile photo. Other learners can see your name, photo, public ID, badges, the languages you learn and speak, your level, streak, whether you're online, and your weekly XP on leaderboards (you can turn off the global leaderboard in settings). Names go through a word filter. Every profile photo is checked by Amazon Rekognition, an automated image moderation service, before it's stored, and photos it flags are refused. If several people report a name or photo, we reset the name and remove the photo.</p>
+<p><strong>Friends and chat.</strong> You can only chat with people you've both accepted as friends. Messages, photos, videos and voice messages you send are stored on our servers (Supabase for messages, Amazon Web Services for files) so they can be delivered and shown in the chat. Text goes through a word filter, and we store the filtered text. Photos, and still frames taken from videos, are checked by Amazon Rekognition before they are sent; voice messages aren't checked automatically. Media files are stored under random names and can be opened by anyone who has the link. We use Apple and Google push services to send chat notifications to your device. Messages stay stored while both accounts exist.</p>
+<p><strong>The Feed and Moments.</strong> Posts you share to the Feed (text, a photo or a voice clip), and your comments, corrections and likes, can be seen by other Vocab Swiper users: your friends, and learners who learn or speak the language of the post. They also show on your profile. They aren't published on the open web. Post text goes through the word filter and photos are checked by Amazon Rekognition; voice clips aren't checked automatically. You can delete your own posts and comments, and comments on your posts. Deleting a post also deletes its photo and voice clip. Kito's example posts are part of the app and don't involve your data.</p>
+<p><strong>Reports and blocking.</strong> You can report a message, post, comment, name or profile photo, and block anyone. A report stores who reported, who was reported, the reason, any note you add, and a copy of the reported text or picture, so we can review it even if it's later deleted. A reported message is hidden at once; a reported post or comment is hidden for you at once and for everyone after several reports. We review reports and may remove content and suspend or delete accounts that break our <a href="../terms/">Terms of Use</a>. Blocking works both ways and ends contact.</p>
 <p><strong>Diagnostic data.</strong> We may collect basic, non-identifying technical logs to fix bugs and keep the service running.</p>
 <h2>How we use your information</h2>
 <ul>
 <li>To provide and sync your learning experience across devices.</li>
 <li>To generate AI example sentences and memory hooks.</li>
 <li>To manage your subscription and unlock Vocab Swiper Pro features.</li>
+<li>To run Kito chats and calls.</li>
+<li>To run friends, chat, the Feed and profiles, and to keep them safe through moderation and reports.</li>
 <li>To diagnose problems and improve the app.</li>
 <li>To measure how well our own advertising works.</li>
 </ul>
@@ -54,14 +63,23 @@
 <li><strong>Apple</strong> — App Store, in-app purchases (<a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a>)</li>
 <li><strong>Supabase</strong> — authentication and storage of your account, settings, and progress (<a href="https://supabase.com/privacy">supabase.com/privacy</a>)</li>
 <li><strong>RevenueCat</strong> — subscription management (<a href="https://www.revenuecat.com/privacy/">revenuecat.com/privacy</a>)</li>
-<li><strong>Groq</strong> — AI generation of example sentences and memory hooks (<a href="https://groq.com/privacy-policy/">groq.com/privacy-policy</a>)</li>
-<li><strong>ElevenLabs</strong> — synthesis of voice audio for the words and sentences you study (<a href="https://elevenlabs.io/privacy-policy">elevenlabs.io/privacy</a>)</li>
-<li><strong>Amazon Web Services</strong> — hosting for our backend and audio files (<a href="https://aws.amazon.com/privacy/">aws.amazon.com/privacy</a>)</li>
+<li><strong>Groq</strong> — AI generation of example sentences, memory hooks and Kito's chat replies (<a href="https://groq.com/privacy-policy/">groq.com/privacy-policy</a>)</li>
+<li><strong>ElevenLabs</strong> — synthesis of voice audio for the words and sentences you study and for Kito's voice (<a href="https://elevenlabs.io/privacy-policy">elevenlabs.io/privacy</a>)</li>
+<li><strong>Amazon Web Services</strong> — hosting for our backend, audio files, and the photos, videos and voice messages people share; Amazon Rekognition checks shared pictures for harmful content (<a href="https://aws.amazon.com/privacy/">aws.amazon.com/privacy</a>)</li>
+<li><strong>Apple and Google</strong> — push notifications, and the speech recognition built into your phone for calls with Kito and speaking practice (<a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a>, <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>)</li>
 <li><strong>Meta</strong> — measuring installs and purchases that come from our ads on Facebook and Instagram (<a href="https://www.facebook.com/privacy/policy/">facebook.com/privacy/policy</a>)</li>
 <li><strong>Zoho</strong> — hosts our support email inbox (<a href="https://www.zoho.com/privacy.html">zoho.com/privacy</a>)</li>
 </ul>
 <h2>Data retention and deletion</h2>
-<p>We keep your data while your account exists. You can permanently delete your account and all associated data at any time directly in the app (Profile → Account → Delete account; see <a href="../delete-account/">how to delete your account</a>) — deletion is immediate. You can also request deletion by emailing us at the address below; we will delete it within 30 days. Signing out of a backed-up account on your device also removes that account's data from the device.</p>
+<p>We keep your data while your account exists. You can delete your account at any time in the app (Profile → Account → Delete account; see <a href="../delete-account/">how to delete your account</a>). Deletion happens straight away and removes your account and the data linked to it in our database: your progress and settings, your social profile, friends and blocks, the chats you were part of (for both people), your posts, comments and likes, and reports you made or received.</p>
+<p>A few things are kept or handled separately:</p>
+<ul>
+<li>Photos, videos and voice files you shared in chat, and your profile photo, can stay in our file storage after the account is deleted. Without the account, nothing in the app links to them. Email us and we'll delete them.</li>
+<li>Purchase records we receive from RevenueCat are kept for accounting and tax.</li>
+<li>Reports about errors in word cards are kept without a link to you.</li>
+<li>Apple, Google, RevenueCat and Meta keep their own records under their own policies.</li>
+</ul>
+<p>You can also ask us to delete your data by emailing the address below; we'll do it within 30 days. Signing out of a backed-up account on your device also removes that account's data from the device.</p>
 <h2>YouTube API Services</h2>
 <p>We use <strong>YouTube API Services</strong> in an internal publishing tool ("Vocab Swiper Post Manager") that uploads and schedules videos to our own Vocab Swiper YouTube channel. The Vocab Swiper app itself does not connect to your YouTube account.</p>
 <ul>
