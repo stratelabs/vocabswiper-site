@@ -109,3 +109,9 @@
 .et .cta .free{font-size:15px;line-height:1.6;max-width:620px;margin:14px auto 0}
 :lang(ja) h1,:lang(ja) h2,:lang(ja) .gq{word-break:auto-phrase}
 .et [id]{scroll-margin-top:76px}
+/* right-to-left pages (ar, fa): English words and options keep dir="ltr" */
+[dir="rtl"] .howto{margin:14px 18px 0 0}
+[dir="rtl"] .opt .k{margin-right:0;margin-left:8px}
+[dir="rtl"] .gopts .opt{text-align:left}
+[dir="rtl"] .wc{padding:10px 13px 10px 10px}
+:lang(ko) h1,:lang(ko) h2,:lang(ko) .gq{word-break:keep-all}

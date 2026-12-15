@@ -1,0 +1,640 @@
+{
+ "lang": "fr",
+ "hreflang": "fr",
+ "dir": "ltr",
+ "path": "fr/anglais/test-de-vocabulaire/",
+ "group": "\u202f",
+ "home": "Accueil",
+ "crumb": "Test de vocabulaire",
+ "locale": "fr-FR",
+ "title": "Test de vocabulaire anglais gratuit\u202f: trouve ton niveau",
+ "desc": "36 questions, 4 minutes, sans inscription. Découvre ton niveau d'anglais (A1 à C2), combien de mots tu connais et le temps jusqu'au niveau suivant.",
+ "h1": "Test de vocabulaire anglais\u202f: quel est ton niveau\u202f?",
+ "lede": "Découvre en 4 minutes environ ton niveau d'anglais (A1 à C2) et combien de mots tu connais déjà. Ensuite, tu vois les mots ratés, ce que tu sais faire à ton niveau et le temps qu'il faut pour passer au suivant.",
+ "chips": [
+  "36 questions",
+  "4 minutes environ",
+  "A1 à C2",
+  "Gratuit, sans inscription"
+ ],
+ "how_h": "Comment ça marche",
+ "how": [
+  "Tu vois un mot anglais et tu choisis sa traduction parmi quatre propositions.",
+  "Ça commence facile et ça se corse petit à petit\u202f: 6 mots par niveau, de A1 à C2.",
+  "Pas sûr\u202f? Appuie sur <b>Je ne sais pas</b>. Répondre au hasard et se tromper fait baisser ton score.",
+  "Le test s'arrête tout seul quand les niveaux deviennent trop difficiles."
+ ],
+ "note": "Ce test mesure uniquement le vocabulaire. Les examens comme l'IELTS et ceux de Cambridge évaluent aussi la grammaire, la lecture, l'écoute et l'expression orale. Sers-toi du résultat comme d'un guide pour savoir quels mots apprendre ensuite.",
+ "text_h": "À quoi ressemble un texte anglais à ton niveau",
+ "text_sub": "Les mots au-dessus du niveau choisi sont flous. Appuie sur un mot flou pour le voir et l'écouter.",
+ "text_note": "Même en A1, tu reconnais beaucoup de mots, parce qu'ils reviennent dans chaque phrase. Les mots qui portent le sens, comme attic, grief et gratitude, arrivent aux niveaux plus élevés.",
+ "levels_h": "Les 6 niveaux d'anglais, de A1 à C2",
+ "levels_sub": "Appuie sur un niveau pour voir ce que tu sais faire à ce niveau, combien de mots il compte et quelques mots à tester tout de suite.",
+ "many_h": "Combien de mots anglais faut-il connaître\u202f?",
+ "facts": [
+  [
+   "51\u202f%",
+   "des mots des films et des séries font partie des 406 mots du niveau A1, comme you, the, have et go.",
+   "Fréquences des mots utilisées dans Vocab Swiper"
+  ],
+  [
+   "8\u202f000–9\u202f000",
+   "familles de mots pour lire un livre sans dictionnaire, en comprenant 98\u202f% des mots. Pour les films et la conversation, 6\u202f000 à 7\u202f000.",
+   "Nation (2006)"
+  ],
+  [
+   "42\u202f000",
+   "mots, c'est ce que connaît en moyenne un Américain de 20 ans. Pour parler couramment, il en faut beaucoup moins.",
+   "Brysbaert et al. (2016)"
+  ],
+  [
+   "20×",
+   "Pour atteindre le C1, il te faut 20 fois plus de mots qu'au niveau A1. Rien que de B1 à B2, ça fait 2\u202f306 mots nouveaux, d'où l'impression que cette étape dure si longtemps.",
+   "Paquet d'anglais de Vocab Swiper"
+  ]
+ ],
+ "cum_h": "Mots à connaître pour chaque niveau, niveaux précédents compris",
+ "cum_note": "Chiffres du paquet d'anglais de Vocab Swiper. Chaque niveau comprend tous les mots des niveaux inférieurs.",
+ "game_h": "Faux amis\u202f: vont-ils te piéger\u202f?",
+ "game_sub": "Des mots qui ressemblent au français et qui veulent dire autre chose. Choisis la bonne façon de dire la phrase en anglais.",
+ "game_more": "",
+ "calc_h": "Combien de temps jusqu'au niveau suivant\u202f?",
+ "calc_from": "Mon niveau actuel",
+ "calc_to": "Je veux atteindre",
+ "calc_day": "Nouveaux mots par jour",
+ "calc_note": "Le calcul ne compte que les nouveaux mots. Réviser les anciens prend aussi du temps, et c'est la révision qui les fait rester en mémoire.",
+ "tips_h": "Comment apprendre des mots et les retenir",
+ "tips_sub": "Ce que montre la recherche sur la mémoire, en 4 étapes.",
+ "tips": [
+  [
+   "Essaie de te souvenir avant de regarder",
+   "Aller chercher un mot dans ta mémoire le fixe mieux que relire la liste. C'est pour ça que les flashcards marchent.",
+   "Roediger et Karpicke (2006)"
+  ],
+  [
+   "Révise juste avant d'oublier",
+   "On oublie vite les premiers jours. Chaque révision au bon moment fait durer le mot plus longtemps. C'est ce qu'on appelle la répétition espacée.",
+   "Ebbinghaus (1885)"
+  ],
+  [
+   "Un peu chaque jour",
+   "10 mots par jour valent mieux que 70 le dimanche. Étaler l'étude sur plusieurs jours marche mieux que tout apprendre d'un coup.",
+   "Cepeda et al. (2006)"
+  ],
+  [
+   "Écoute le mot en vrai",
+   "Entendre un mot dans une phrase, une vidéo ou une série montre comment il s'emploie et te donne un repère pour t'en souvenir.",
+   ""
+  ]
+ ],
+ "cta_h": "Apprends les mots de ton niveau avec Vocab Swiper",
+ "cta_p": "Plus de 10\u202f000 mots anglais de A1 à C2, chacun avec l'audio et sa traduction en français. Tu fais glisser les cartes pour réviser, et l'appli te remontre chaque mot juste avant que tu l'oublies. Gratuit pour commencer.",
+ "faq_h": "Questions fréquentes",
+ "faq": [
+  [
+   "Comment connaître mon niveau d'anglais\u202f?",
+   "Fais le test ci-dessus. Il te montre des mots de A1 à C2 et s'arrête quand les niveaux deviennent trop difficiles. En 4 minutes environ, tu vois ton niveau de vocabulaire et combien de mots tu connais. Pour un score officiel qui inclut la grammaire, la lecture et l'expression orale, il te faut un examen comme l'IELTS ou les examens Cambridge."
+  ],
+  [
+   "Combien de mots anglais faut-il connaître\u202f?",
+   "Environ 1\u202f100 pour les conversations simples du quotidien (A2), environ 2\u202f600 pour te débrouiller en voyage et suivre des séries avec sous-titres (B1), et environ 4\u202f900 pour parler à l'aise avec des natifs (B2). Pour lire des livres sans dictionnaire, la recherche parle de 8\u202f000 à 9\u202f000 familles de mots."
+  ],
+  [
+   "Que veulent dire A1, A2, B1, B2, C1 et C2\u202f?",
+   "Ce sont les niveaux du Cadre européen commun de référence pour les langues (CECRL), utilisé dans le monde entier pour décrire le niveau dans une langue. A1 et A2 correspondent au niveau élémentaire, B1 et B2 au niveau intermédiaire (utilisateur indépendant), C1 et C2 au niveau avancé."
+  ],
+  [
+   "Combien de temps faut-il pour passer au niveau suivant\u202f?",
+   "Ça dépend du nombre de nouveaux mots que tu apprends par jour. De B1 à B2, il y a 2\u202f306 mots nouveaux\u202f: à 10 par jour, environ 8 mois. Utilise le calculateur ci-dessus pour faire le calcul pour ton niveau."
+  ],
+  [
+   "Ce test remplace-t-il l'IELTS ou le TOEFL\u202f?",
+   "Non. Il mesure uniquement le vocabulaire. Les examens officiels évaluent aussi la grammaire, la lecture, l'écoute et l'expression orale. Les équivalences IELTS et Cambridge de ton résultat sont seulement indicatives."
+  ],
+  [
+   "Pourquoi le test laisse-t-il de côté les mots qui ressemblent au français\u202f?",
+   "Des mots comme unanimous (unanime) ou forest (forêt) se devinent facilement quand on parle français, même sans les avoir jamais appris, car une grande partie du vocabulaire anglais vient du français et du latin. Ces mots ne montrent pas ce que tu as appris, donc ils ne sont pas dans le test. Méfie-toi quand même des faux amis comme actually ou library\u202f: le quiz plus haut te les fait réviser."
+  ],
+  [
+   "Le test est-il gratuit\u202f?",
+   "Oui, sans inscription et sans limite. Refais-le autant de fois que tu veux\u202f: les mots changent à chaque fois."
+  ]
+ ],
+ "credit": "Niveaux et chiffres\u202f: le paquet d'anglais de Vocab Swiper (niveaux CECRL selon la fréquence d'usage des mots, vérifiés à la main). Équivalences IELTS et Cambridge d'après les tableaux de Cambridge English. Recherches citées\u202f: Nation (2006), How large a vocabulary is needed for reading and listening?\u202f; Brysbaert, Stevens, Mandera et Keuleers (2016), How many words do we know?\u202f; Roediger et Karpicke (2006)\u202f; Cepeda et al. (2006)\u202f; Ebbinghaus (1885).",
+ "more_h": "",
+ "more_all": "",
+ "levels": [
+  [
+   "Débutant",
+   "Tu comprends et utilises des phrases très simples\u202f: te présenter, dire d'où tu viens, commander un café, comprendre les nombres et les prix.",
+   []
+  ],
+  [
+   "Élémentaire",
+   "Tu te débrouilles au quotidien\u202f: faire des courses, demander ton chemin, parler de ta routine, de ton travail et de ta famille.",
+   [
+    "Cambridge A2 Key"
+   ]
+  ],
+  [
+   "Intermédiaire",
+   "Tu peux voyager seul, raconter ce qui s'est passé, donner ton avis et suivre l'essentiel des séries avec sous-titres en anglais.",
+   [
+    "IELTS 4.0–5.0",
+    "Cambridge B1 Preliminary"
+   ]
+  ],
+  [
+   "Intermédiaire supérieur",
+   "Tu parles avec des natifs sans trop d'effort, tu suis l'actualité et les séries sans sous-titres en français et tu peux travailler en anglais.",
+   [
+    "IELTS 5.5–6.5",
+    "Cambridge B2 First"
+   ]
+  ],
+  [
+   "Avancé",
+   "Tu utilises l'anglais au travail et à la fac, tu comprends la plupart des films sans sous-titres et tu t'exprimes avec naturel.",
+   [
+    "IELTS 7.0–8.0",
+    "Cambridge C1 Advanced"
+   ]
+  ],
+  [
+   "Maîtrise",
+   "Tu comprends pratiquement tout, y compris l'humour, l'ironie et les textes techniques, presque comme un natif.",
+   [
+    "IELTS 8.5–9.0",
+    "Cambridge C2 Proficiency"
+   ]
+  ]
+ ],
+ "s": {
+  "hear": "Écouter",
+  "start": "Commencer le test",
+  "ask": "Ça veut dire quoi\u202f?",
+  "dontknow": "Je ne sais pas",
+  "qlevel": "Niveau {level}",
+  "kbd": "Sur ordinateur\u202f: touches 1 à 4 pour répondre, 0 pour «\u202fJe ne sais pas\u202f».",
+  "your_result": "Ton résultat",
+  "pre": "Pré-A1",
+  "pre_label": "Premiers pas",
+  "known": "Environ {n} mots anglais",
+  "line_next": "Ton vocabulaire est au niveau {level}. Prochaine étape\u202f: {next}.",
+  "line_top": "Ton vocabulaire est au plus haut niveau, {level}.",
+  "line_none": "Commence par le A1\u202f: les mots les plus utilisés en anglais.",
+  "missed_h": "Mots à revoir ({n})",
+  "missed_none": "Tu n'as raté ni sauté aucun mot.",
+  "next_h": "Prochains mots à apprendre ({level})",
+  "tap_hint": "Appuie sur un mot pour voir sa traduction.",
+  "share": "Partager le résultat",
+  "again": "Refaire le test",
+  "copied": "Lien copié",
+  "share_text": "Mon vocabulaire anglais est au niveau {level} (environ {n} mots) d'après le test gratuit de Vocab Swiper. Et toi\u202f?",
+  "share_none": "J'ai fait le test gratuit de vocabulaire anglais de Vocab Swiper. Et toi, c'est quoi ton niveau\u202f?",
+  "last": "Ton dernier résultat\u202f: {level} (environ {n} mots). Refais le test\u202f: les mots changent à chaque fois.",
+  "jump_text": "Voir un texte à ton niveau ↓",
+  "jump_calc": "Combien de temps jusqu'au niveau suivant\u202f? ↓",
+  "rcta": "Apprends les mots du niveau {level} dans l'appli, avec l'audio, la traduction en français et des révisions au bon moment.",
+  "text_line": "Au niveau <b>{level}</b>, tu reconnais <b>{pct}\u202f%</b> des mots de ce texte.",
+  "lv_count": "<b>{n}</b> nouveaux mots à ce niveau · <b>{total}</b> avec les niveaux inférieurs",
+  "lv_words": "Mots du niveau {level}",
+  "more_words": "Autres mots",
+  "g_ask": "Comment on le dit en anglais\u202f?",
+  "g_n": "Question {i} sur {n}",
+  "g_score": "Score\u202f: {s}",
+  "g_ok": "Bravo\u202f!",
+  "g_bad": "Raté cette fois.",
+  "g_next": "Suivant",
+  "g_final_btn": "Voir le résultat",
+  "g_final": "Score final\u202f: {s} sur {n}.",
+  "g_v4": "Aucun faux ami ne te piège.",
+  "g_v3": "Très bien. Seuls quelques-uns t'ont eu.",
+  "g_v2": "Ceux-là piègent beaucoup de monde. Ça vaut le coup de les revoir.",
+  "g_v1": "Maintenant, tu connais les pièges. Réessaie.",
+  "g_again": "Rejouer",
+  "pre_calc": "En partant de zéro",
+  "per_day_v": "{n} par jour",
+  "calc_out": "Encore <b>{n}</b> mots avant le niveau {level}. À {d} nouveaux mots par jour, ça fait <b>{time}</b>.",
+  "calc_done": "Choisis un niveau au-dessus du tien.",
+  "days": "{n} jours",
+  "months": "environ {n} mois",
+  "years": "environ {n} ans"
+ },
+ "game": [
+  [
+   "J'ai acheté ce roman dans une librairie.",
+   [
+    "I bought this novel at a bookshop.",
+    "I bought this novel at a library."
+   ],
+   "Library veut dire bibliothèque. Une librairie se dit bookshop (ou bookstore en anglais américain)."
+  ],
+  [
+   "Actuellement, j'habite à Lyon.",
+   [
+    "Currently, I live in Lyon.",
+    "Actually, I live in Lyon."
+   ],
+   "Actually veut dire «\u202fen fait\u202f». Actuellement se dit currently ou at the moment."
+  ],
+  [
+   "Mon fils est très sensible.",
+   [
+    "My son is very sensitive.",
+    "My son is very sensible."
+   ],
+   "Sensible en anglais veut dire raisonnable, plein de bon sens. Sensible en français se dit sensitive."
+  ],
+  [
+   "On pourrait éventuellement se voir demain.",
+   [
+    "We could possibly meet tomorrow.",
+    "We could eventually meet tomorrow."
+   ],
+   "Eventually veut dire «\u202ffinalement\u202f», au bout d'un moment. Éventuellement se dit possibly ou maybe."
+  ],
+  [
+   "Ce film a été une vraie déception.",
+   [
+    "That film was a real disappointment.",
+    "That film was a real deception."
+   ],
+   "Deception veut dire tromperie. Une déception se dit disappointment."
+  ],
+  [
+   "Demain, je passe un examen.",
+   [
+    "Tomorrow I'm taking an exam.",
+    "Tomorrow I'm passing an exam."
+   ],
+   "To pass an exam veut dire le réussir. Passer un examen se dit take an exam."
+  ],
+  [
+   "J'ai assisté à la réunion de lundi.",
+   [
+    "I attended Monday's meeting.",
+    "I assisted Monday's meeting."
+   ],
+   "To assist veut dire aider. Assister à une réunion se dit attend."
+  ],
+  [
+   "Ton collègue est très sympathique.",
+   [
+    "Your colleague is really nice.",
+    "Your colleague is really sympathetic."
+   ],
+   "Sympathetic veut dire compatissant, qui comprend ta peine. Sympathique se dit nice ou friendly."
+  ],
+  [
+   "J'adore la lecture.",
+   [
+    "I love reading.",
+    "I love lectures."
+   ],
+   "A lecture, c'est un cours magistral ou une conférence. La lecture se dit reading."
+  ],
+  [
+   "On a trouvé une location pour l'été.",
+   [
+    "We found a rental for the summer.",
+    "We found a location for the summer."
+   ],
+   "A location, c'est un lieu, un endroit. Un logement en location se dit rental."
+  ],
+  [
+   "Ce soir, je reste à la maison.",
+   [
+    "Tonight I'm staying at home.",
+    "Tonight I'm resting at home."
+   ],
+   "To rest veut dire se reposer. Rester se dit stay."
+  ],
+  [
+   "Tu as de la monnaie\u202f?",
+   [
+    "Do you have any change?",
+    "Do you have any money?"
+   ],
+   "Money, c'est l'argent en général. La monnaie, les petites pièces, se dit change."
+  ]
+ ],
+ "loc": {
+  "get": "Télécharger l'appli",
+  "badge": [
+   [
+    "Download on the App Store",
+    "Télécharger dans l'App Store"
+   ],
+   [
+    "DOWNLOAD ON THE",
+    "TÉLÉCHARGER DANS L'"
+   ],
+   [
+    "Get it on Google Play",
+    "Disponible sur Google Play"
+   ],
+   [
+    "GET IT ON",
+    "DISPONIBLE SUR"
+   ]
+  ],
+  "foot": [
+   [
+    "Flashcard app",
+    "Appli de flashcards"
+   ],
+   [
+    "Languages",
+    "Langues"
+   ],
+   [
+    "Privacy",
+    "Confidentialité"
+   ],
+   [
+    "Support",
+    "Assistance"
+   ]
+  ]
+ },
+ "words": {
+  "day": "jour",
+  "home": "maison",
+  "money": "-",
+  "face": "-",
+  "girl": "fillette",
+  "daughter": "fille",
+  "happy": "heureux",
+  "young": "jeune",
+  "far": "loin",
+  "believe": "croire",
+  "understand": "comprendre",
+  "give": "donner",
+  "come": "venir",
+  "hold": "tenir",
+  "love": "aimer",
+  "talk": "parler",
+  "put": "mettre",
+  "always": "toujours",
+  "today": "aujourd'hui",
+  "name": "-",
+  "job": "-",
+  "end": "fin",
+  "alone": "seul",
+  "three": "trois",
+  "dead": "mort",
+  "door": "porte",
+  "mom": "-",
+  "night": "nuit",
+  "eat": "manger",
+  "water": "eau",
+  "friend": "ami",
+  "sleep": "dormir",
+  "tomorrow": "demain",
+  "week": "semaine",
+  "hand": "main",
+  "morning": "matin",
+  "child": "enfant",
+  "never": "jamais",
+  "old": "vieux",
+  "buy": "acheter",
+  "eye": "œil",
+  "book": "livre",
+  "box": "boîte",
+  "grow": "grandir",
+  "plane": "avion",
+  "smoke": "fumée",
+  "kitchen": "cuisine",
+  "straight": "droit",
+  "joke": "blague",
+  "hungry": "qui a faim",
+  "bird": "oiseau",
+  "address": "-",
+  "nose": "nez",
+  "heavy": "lourd",
+  "birthday": "anniversaire",
+  "cold": "froid",
+  "pull": "tirer",
+  "wild": "sauvage",
+  "sky": "ciel",
+  "star": "-",
+  "eight": "huit",
+  "taste": "goût",
+  "careful": "prudent",
+  "lock": "fermer à clé",
+  "gift": "cadeau",
+  "usually": "d'habitude",
+  "build": "construire",
+  "allow": "permettre",
+  "search": "chercher",
+  "round": "-",
+  "wind": "vent",
+  "dirty": "sale",
+  "busy": "occupé",
+  "tired": "fatigué",
+  "angry": "en colère",
+  "river": "-",
+  "sell": "vendre",
+  "wear": "porter (vêtement)",
+  "throw": "lancer",
+  "lose": "perdre",
+  "proud": "fier",
+  "steal": "voler",
+  "borrow": "emprunter",
+  "cheap": "bon marché",
+  "shoulder": "épaule",
+  "neighbor": "voisin",
+  "hill": "colline",
+  "forest": "-",
+  "weather": "temps (météo)",
+  "hug": "faire un câlin",
+  "rat": "-",
+  "disease": "maladie",
+  "grateful": "-",
+  "ear": "oreille",
+  "earn": "gagner (argent)",
+  "holiday": "jour de congé",
+  "billion": "-",
+  "painful": "douloureux",
+  "refuse": "-",
+  "stairs": "escalier",
+  "flag": "drapeau",
+  "nephew": "-",
+  "treasure": "-",
+  "knight": "chevalier",
+  "coward": "lâche",
+  "scary": "effrayant",
+  "deaf": "sourd",
+  "fox": "renard",
+  "apology": "excuses",
+  "invite": "-",
+  "disgusting": "-",
+  "hopefully": "espérons-le",
+  "expert": "-",
+  "loving": "affectueux",
+  "mighty": "puissant",
+  "shy": "timide",
+  "wallet": "portefeuille",
+  "thief": "voleur",
+  "pocket": "-",
+  "prisoner": "-",
+  "actor": "-",
+  "palace": "-",
+  "explanation": "-",
+  "solution": "-",
+  "genius": "-",
+  "attitude": "-",
+  "bike": "vélo",
+  "wound": "blessure",
+  "bless": "bénir",
+  "sweat": "sueur",
+  "stubborn": "têtu",
+  "cliff": "falaise",
+  "bury": "enterrer",
+  "lazy": "paresseux",
+  "weigh": "peser",
+  "crow": "corbeau",
+  "endless": "interminable",
+  "unemployed": "au chômage",
+  "homemade": "fait maison",
+  "eagle": "-",
+  "grandson": "petit-fils",
+  "carpet": "-",
+  "countless": "innombrable",
+  "predict": "-",
+  "pine": "-",
+  "lamb": "agneau",
+  "blink": "cligner des yeux",
+  "backwards": "en arrière",
+  "unlucky": "malchanceux",
+  "alike": "semblable",
+  "thread": "fil",
+  "drown": "se noyer",
+  "harvest": "récolte",
+  "greed": "avidité",
+  "clumsy": "maladroit",
+  "whisper": "chuchoter",
+  "swallow": "avaler",
+  "carpenter": "-",
+  "marble": "-",
+  "philosophy": "-",
+  "structure": "-",
+  "method": "-",
+  "broom": "balai",
+  "ceiling": "plafond",
+  "cough": "tousser",
+  "crawl": "ramper",
+  "frog": "grenouille",
+  "gossip": "ragots",
+  "kettle": "bouilloire",
+  "scissors": "ciseaux",
+  "sleeve": "manche",
+  "spider": "araignée",
+  "stain": "tache",
+  "stare": "fixer du regard",
+  "swamp": "marais",
+  "wheat": "blé",
+  "sneaky": "sournois",
+  "harsh": "sévère",
+  "donkey": "âne",
+  "sailor": "marin",
+  "orphan": "-",
+  "tidy": "rangé",
+  "numb": "engourdi",
+  "spill": "renverser",
+  "sidewalk": "trottoir",
+  "pencil": "crayon",
+  "shepherd": "berger",
+  "insect": "-",
+  "altercation": "-",
+  "tumble": "-",
+  "firearm": "arme à feu",
+  "cuddle": "câliner",
+  "pup": "chiot",
+  "spokesman": "porte-parole",
+  "shaky": "tremblant",
+  "annoy": "-",
+  "deranged": "-",
+  "stale": "rassis",
+  "uproar": "tumulte",
+  "sesame": "-",
+  "preposterous": "absurde",
+  "unavoidable": "inévitable",
+  "unworthy": "indigne",
+  "ignite": "enflammer",
+  "takeoff": "décollage",
+  "wilt": "se faner",
+  "sparrow": "moineau",
+  "damp": "humide",
+  "seeker": "chercheur",
+  "haystack": "meule de foin",
+  "grumpy": "grincheux",
+  "plump": "dodu",
+  "apron": "tablier",
+  "serenity": "-",
+  "sermon": "-",
+  "revive": "-",
+  "etiquette": "-",
+  "unanimous": "-",
+  "monarchy": "-",
+  "persecution": "-",
+  "sneeze": "éternuer",
+  "rust": "rouiller",
+  "pebble": "caillou",
+  "twig": "brindille",
+  "cockroach": "cafard",
+  "stingy": "radin",
+  "greasy": "-",
+  "nibble": "grignoter",
+  "picky": "difficile (à table)",
+  "wasp": "guêpe",
+  "vinegar": "-",
+  "famished": "-",
+  "outskirts": "périphérie",
+  "sideways": "de côté",
+  "hardship": "épreuve",
+  "boredom": "ennui",
+  "bleak": "sombre",
+  "soak": "tremper",
+  "surmount": "-",
+  "stub": "bout",
+  "cleave": "fendre",
+  "regrettable": "-",
+  "irate": "-",
+  "disbelief": "incrédulité",
+  "snuggle": "se blottir",
+  "commoner": "roturier",
+  "scorching": "brûlant",
+  "affluent": "aisé",
+  "overjoyed": "ravi",
+  "burrow": "terrier",
+  "fondness": "tendresse",
+  "acquittal": "-",
+  "reprimand": "-",
+  "bleachers": "gradins",
+  "measly": "dérisoire",
+  "spineless": "lâche",
+  "unforgiving": "impitoyable",
+  "venomous": "-",
+  "revoke": "-",
+  "prolong": "-",
+  "discord": "-",
+  "sedentary": "-",
+  "apathy": "-",
+  "metamorphosis": "-",
+  "eavesdrop": "écouter aux portes",
+  "locksmith": "serrurier",
+  "shipwreck": "naufrage",
+  "sawdust": "sciure",
+  "soot": "suie",
+  "shudder": "frissonner",
+  "aloof": "distant",
+  "grovel": "s'aplatir",
+  "squirm": "se tortiller",
+  "shears": "cisailles",
+  "firefly": "luciole",
+  "pigsty": "porcherie",
+  "sickle": "faucille"
+ }
+}

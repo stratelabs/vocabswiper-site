@@ -1,0 +1,640 @@
+{
+ "lang": "nl",
+ "hreflang": "nl",
+ "dir": "ltr",
+ "path": "nl/engels/woordenschattest/",
+ "group": ".",
+ "home": "Home",
+ "crumb": "Engelse woordenschattest",
+ "locale": "nl-NL",
+ "title": "Gratis Engelse woordenschattest: wat is je niveau?",
+ "desc": "36 vragen, 4 minuten, zonder account. Ontdek je Engelse niveau (A1 tot C2), hoeveel woorden je kent en hoe lang je nodig hebt voor het volgende niveau.",
+ "h1": "Engelse woordenschattest: wat is je niveau?",
+ "lede": "Ontdek in ongeveer 4 minuten je Engelse niveau (A1 tot C2) en hoeveel woorden je al kent. Daarna zie je welke woorden je fout had, wat je op jouw niveau kunt en hoe lang het volgende niveau duurt.",
+ "chips": [
+  "36 vragen",
+  "Ongeveer 4 minuten",
+  "A1 tot C2",
+  "Gratis, zonder account"
+ ],
+ "how_h": "Zo werkt het",
+ "how": [
+  "Je ziet een Engels woord en kiest de betekenis uit vier opties.",
+  "Het begint makkelijk en wordt steeds moeilijker: 6 woorden per niveau, van A1 tot C2.",
+  "Weet je het niet zeker? Tik op <b>Weet ik niet</b>. Foute gokken verlagen je score.",
+  "De test stopt vanzelf zodra de niveaus te moeilijk worden."
+ ],
+ "note": "Deze test meet alleen je woordenschat. Examens zoals IELTS en Cambridge testen ook grammatica, lezen, luisteren en spreken. Gebruik je uitslag dus als richtlijn voor de woorden die je hierna gaat leren.",
+ "text_h": "Zo ziet een Engelse tekst eruit op jouw niveau",
+ "text_sub": "Woorden boven het niveau dat je kiest zijn wazig. Tik op een wazig woord om het te zien en te horen.",
+ "text_note": "Zelfs op A1 herken je veel woorden, omdat ze in elke zin voorkomen. De woorden die de betekenis dragen, zoals attic, grief en gratitude, komen pas op de hogere niveaus.",
+ "levels_h": "De 6 niveaus van het Engels, van A1 tot C2",
+ "levels_sub": "Tik op een niveau om te zien wat je ermee kunt, hoeveel woorden erbij horen en een paar woorden om meteen te proberen.",
+ "many_h": "Hoeveel Engelse woorden heb je nodig?",
+ "facts": [
+  [
+   "51%",
+   "van de woorden in films en series is een van de 406 A1-woorden, zoals you, the, have en go.",
+   "Woordfrequenties gebruikt in Vocab Swiper"
+  ],
+  [
+   "8.000–9.000",
+   "woordfamilies heb je nodig om een boek zonder woordenboek te lezen en 98% van de woorden te begrijpen. Voor films en gesprekken zijn het er 6.000 tot 7.000.",
+   "Nation (2006)"
+  ],
+  [
+   "42.000",
+   "woorden kent een gemiddelde 20-jarige Amerikaan. Om vloeiend te zijn heb je er veel minder nodig.",
+   "Brysbaert et al. (2016)"
+  ],
+  [
+   "20×",
+   "Voor C1 heb je 20 keer zoveel woorden nodig als voor A1. Alleen al van B1 naar B2 zijn het 2.306 nieuwe woorden. Daarom voelt die fase zo lang.",
+   "Engelse woordenset van Vocab Swiper"
+  ]
+ ],
+ "cum_h": "Woorden per niveau, inclusief de niveaus eronder",
+ "cum_note": "Aantallen uit de Engelse woordenset van Vocab Swiper. Elk niveau telt alle woorden van de niveaus eronder mee.",
+ "game_h": "Valse vrienden en Dunglish: trap jij erin?",
+ "game_sub": "Woorden die op Nederlands lijken maar iets anders betekenen, en zinnen die we te letterlijk vertalen. Kies hoe je de zin goed zegt in het Engels.",
+ "game_more": "",
+ "calc_h": "Hoe lang duurt het tot het volgende niveau?",
+ "calc_from": "Mijn niveau nu",
+ "calc_to": "Ik wil naar",
+ "calc_day": "Nieuwe woorden per dag",
+ "calc_note": "Dit telt alleen nieuwe woorden. Herhalen kost ook tijd, en juist door herhalen blijven woorden hangen.",
+ "tips_h": "Zo leer je woorden en onthoud je ze",
+ "tips_sub": "Wat geheugenonderzoek laat zien, in 4 stappen.",
+ "tips": [
+  [
+   "Probeer het eerst zelf te herinneren",
+   "Een woord uit je geheugen ophalen laat het beter hangen dan de lijst opnieuw lezen. Daarom werken flashcards.",
+   "Roediger en Karpicke (2006)"
+  ],
+  [
+   "Herhaal vlak voordat je het vergeet",
+   "In de eerste dagen vergeten we snel. Elke herhaling op het juiste moment zorgt dat het woord langer blijft hangen. Dit heet gespreid herhalen.",
+   "Ebbinghaus (1885)"
+  ],
+  [
+   "Elke dag een beetje",
+   "10 woorden per dag werkt beter dan 70 op zondag. Leren verspreid over meerdere dagen werkt beter dan alles in één keer.",
+   "Cepeda et al. (2006)"
+  ],
+  [
+   "Hoor het woord in het echt",
+   "Als je een woord hoort in een zin, een video of een serie, zie je hoe het gebruikt wordt en heb je een haakje om het te onthouden.",
+   ""
+  ]
+ ],
+ "cta_h": "Leer de woorden voor jouw niveau met Vocab Swiper",
+ "cta_p": "Meer dan 10.000 Engelse woorden van A1 tot C2, elk met audio en de betekenis in jouw taal. Swipe om te herhalen, en de app laat elk woord terugkomen vlak voordat je het zou vergeten. Je begint gratis.",
+ "faq_h": "Veelgestelde vragen",
+ "faq": [
+  [
+   "Hoe weet ik wat mijn Engelse niveau is?",
+   "Doe de test hierboven. Je krijgt woorden van A1 tot C2 en de test stopt als de niveaus te moeilijk worden. In ongeveer 4 minuten zie je je woordenschatniveau en hoeveel woorden je kent. Voor een officiële score met grammatica, lezen en spreken heb je een examen nodig, zoals IELTS of de Cambridge-examens."
+  ],
+  [
+   "Hoeveel Engelse woorden moet ik kennen?",
+   "Ongeveer 1.100 voor eenvoudige gesprekken in het dagelijks leven (A2), ongeveer 2.600 om je te redden op reis en series met ondertiteling te volgen (B1), en ongeveer 4.900 om makkelijk met moedertaalsprekers te praten (B2). Om boeken zonder woordenboek te lezen, heb je volgens onderzoek 8.000 tot 9.000 woordfamilies nodig."
+  ],
+  [
+   "Wat betekenen A1, A2, B1, B2, C1 en C2?",
+   "Dat zijn de niveaus van het Europees Referentiekader voor Talen (ERK, in het Engels CEFR). Ze worden over de hele wereld gebruikt om te beschrijven hoe goed iemand een taal beheerst. A1 en A2 zijn basisniveaus, B1 en B2 gemiddeld (zelfstandige taalgebruiker) en C1 en C2 gevorderd."
+  ],
+  [
+   "Hoe lang duurt het om een niveau omhoog te gaan?",
+   "Dat hangt af van hoeveel nieuwe woorden je per dag leert. Van B1 naar B2 zijn het 2.306 nieuwe woorden: met 10 per dag ongeveer 8 maanden. Reken het voor jouw niveau uit met de calculator hierboven."
+  ],
+  [
+   "Vervangt deze test IELTS of TOEFL?",
+   "Nee. Hij meet alleen woordenschat, en officiële examens testen ook grammatica, lezen, luisteren en spreken. De IELTS- en Cambridge-niveaus in je uitslag zijn alleen een richtlijn."
+  ],
+  [
+   "Waarom laat de test woorden weg die op het Nederlands lijken?",
+   "Engels en Nederlands zijn verwante talen. Veel woorden raad je dus zonder dat je ze ooit geleerd hebt, zoals water, hand en friend (vriend), of moeilijkere woorden zoals unanimous (unaniem) en metamorphosis (metamorfose). Die laten niet zien wat je geleerd hebt, dus de test laat ze zoveel mogelijk weg."
+  ],
+  [
+   "Is de test gratis?",
+   "Ja, zonder account en zonder limiet. Doe hem zo vaak als je wilt: de woorden zijn elke keer anders."
+  ]
+ ],
+ "credit": "Niveaus en aantallen: de Engelse woordenset van Vocab Swiper (ERK-niveaus op basis van hoe vaak woorden gebruikt worden, met de hand gecontroleerd). IELTS- en Cambridge-niveaus uit de tabellen van Cambridge English. Aangehaald onderzoek: Nation (2006), How large a vocabulary is needed for reading and listening?; Brysbaert, Stevens, Mandera en Keuleers (2016), How many words do we know?; Roediger en Karpicke (2006); Cepeda et al. (2006); Ebbinghaus (1885).",
+ "more_h": "",
+ "more_all": "",
+ "levels": [
+  [
+   "Beginner",
+   "Je begrijpt en gebruikt heel eenvoudige zinnetjes: jezelf voorstellen, zeggen waar je vandaan komt, een koffie bestellen, getallen en prijzen begrijpen.",
+   []
+  ],
+  [
+   "Basis",
+   "Je redt je in het dagelijks leven: boodschappen doen, de weg vragen, vertellen over je dag, je werk en je familie.",
+   [
+    "Cambridge A2 Key"
+   ]
+  ],
+  [
+   "Gemiddeld",
+   "Je kunt zelfstandig reizen, vertellen wat er gebeurd is, je mening geven en de grote lijnen volgen van series met Engelse ondertiteling.",
+   [
+    "IELTS 4.0–5.0",
+    "Cambridge B1 Preliminary"
+   ]
+  ],
+  [
+   "Bovengemiddeld",
+   "Je praat zonder veel moeite met moedertaalsprekers, volgt het nieuws en series zonder Nederlandse ondertiteling, en kunt in het Engels werken.",
+   [
+    "IELTS 5.5–6.5",
+    "Cambridge B2 First"
+   ]
+  ],
+  [
+   "Gevorderd",
+   "Je gebruikt Engels op je werk en aan de universiteit, begrijpt de meeste films zonder ondertiteling en drukt je natuurlijk uit.",
+   [
+    "IELTS 7.0–8.0",
+    "Cambridge C1 Advanced"
+   ]
+  ],
+  [
+   "Zeer gevorderd",
+   "Je begrijpt vrijwel alles, ook grapjes, ironie en technische teksten, bijna zoals een moedertaalspreker.",
+   [
+    "IELTS 8.5–9.0",
+    "Cambridge C2 Proficiency"
+   ]
+  ]
+ ],
+ "s": {
+  "hear": "Luisteren",
+  "start": "Start de test",
+  "ask": "Wat betekent het?",
+  "dontknow": "Weet ik niet",
+  "qlevel": "Niveau {level}",
+  "kbd": "Op een computer: toetsen 1 tot 4 om te antwoorden, 0 voor “Weet ik niet”.",
+  "your_result": "Jouw uitslag",
+  "pre": "Pre-A1",
+  "pre_label": "Eerste stappen",
+  "known": "Ongeveer {n} Engelse woorden",
+  "line_next": "Je woordenschat zit op niveau {level}. Je volgende stap is {next}.",
+  "line_top": "Je woordenschat zit op het hoogste niveau, {level}.",
+  "line_none": "Begin met A1: de meest gebruikte woorden in het Engels.",
+  "missed_h": "Woorden om te herhalen ({n})",
+  "missed_none": "Je hebt geen enkel woord fout gehad of overgeslagen.",
+  "next_h": "Volgende woorden om te leren ({level})",
+  "tap_hint": "Tik op een woord om de betekenis te zien.",
+  "share": "Deel je uitslag",
+  "again": "Opnieuw doen",
+  "copied": "Link gekopieerd",
+  "share_text": "Mijn Engelse woordenschat kwam uit op {level} (ongeveer {n} woorden) in de gratis test van Vocab Swiper. Wat is jouw niveau?",
+  "share_none": "Ik heb de gratis Engelse woordenschattest van Vocab Swiper gedaan. Wat is jouw niveau?",
+  "last": "Je vorige uitslag: {level} (ongeveer {n} woorden). Doe hem nog een keer: de woorden zijn elke keer anders.",
+  "jump_text": "Bekijk een tekst op jouw niveau ↓",
+  "jump_calc": "Hoe lang tot het volgende niveau? ↓",
+  "rcta": "Leer de woorden van {level} in de app, met audio, betekenissen in jouw taal en herhalingen op het juiste moment.",
+  "text_line": "Op niveau <b>{level}</b> herken je <b>{pct}%</b> van de woorden in deze tekst.",
+  "lv_count": "<b>{n}</b> nieuwe woorden op dit niveau · <b>{total}</b> inclusief de niveaus eronder",
+  "lv_words": "Woorden op {level}",
+  "more_words": "Andere woorden",
+  "g_ask": "Hoe zeg je dit in het Engels?",
+  "g_n": "Vraag {i} van {n}",
+  "g_score": "{s} goed",
+  "g_ok": "Goed!",
+  "g_bad": "Deze keer niet.",
+  "g_next": "Volgende",
+  "g_final_btn": "Bekijk je uitslag",
+  "g_final": "Je had er {s} van de {n} goed.",
+  "g_v4": "Geen enkele valse vriend krijgt jou te pakken.",
+  "g_v3": "Heel goed. Er hadden je maar een paar te pakken.",
+  "g_v2": "Hier trappen veel mensen in. Even herhalen loont.",
+  "g_v1": "Nu ken je de valkuilen. Probeer het nog eens.",
+  "g_again": "Nog een keer spelen",
+  "pre_calc": "Vanaf nul",
+  "per_day_v": "{n} per dag",
+  "calc_out": "Nog <b>{n}</b> woorden tot {level}. Met {d} nieuwe woorden per dag is dat <b>{time}</b>.",
+  "calc_done": "Kies een niveau boven het jouwe.",
+  "days": "{n} dagen",
+  "months": "ongeveer {n} maanden",
+  "years": "ongeveer {n} jaar"
+ },
+ "game": [
+  [
+   "Ik kom morgen eventueel even langs.",
+   [
+    "I might drop by tomorrow.",
+    "I'll eventually drop by tomorrow."
+   ],
+   "Eventually betekent uiteindelijk, na een tijd. Voor eventueel zeg je might, maybe of possibly."
+  ],
+  [
+   "Kan ik een biertje krijgen?",
+   [
+    "Can I get a beer?",
+    "Can I become a beer?"
+   ],
+   "Become betekent worden. Je vraagt dan of je zelf een biertje mag worden. Voor krijgen zeg je get of have."
+  ],
+  [
+   "Dat is een heel actueel onderwerp.",
+   [
+    "That's a very current topic.",
+    "That's a very actual topic."
+   ],
+   "Actual betekent echt of werkelijk. Voor actueel zeg je current of topical."
+  ],
+  [
+   "Zal ik een foto van je maken?",
+   [
+    "Shall I take a picture of you?",
+    "Shall I make a picture of you?"
+   ],
+   "Een foto maken is in het Engels take a picture. Make gebruik je wel bij een afspraak: make an appointment."
+  ],
+  [
+   "Hij is echt een sympathieke man.",
+   [
+    "He's a really nice man.",
+    "He's a really sympathetic man."
+   ],
+   "Sympathetic betekent meelevend: iemand die begrip toont als het tegenzit. Voor sympathiek zeg je nice of likeable."
+  ],
+  [
+   "Mijn baas controleert al mijn werk.",
+   [
+    "My boss checks all my work.",
+    "My boss controls all my work."
+   ],
+   "Control betekent besturen of de baas zijn over iets. Voor controleren zeg je check."
+  ],
+  [
+   "Mag ik je pen even lenen?",
+   [
+    "Can I borrow your pen?",
+    "Can I lend your pen?"
+   ],
+   "Lenen heeft in het Engels twee woorden. Borrow is iets van iemand lenen, lend is iets aan iemand uitlenen."
+  ],
+  [
+   "Ik woon hier al drie jaar.",
+   [
+    "I've lived here for three years.",
+    "I live here since three years."
+   ],
+   "Voor iets dat nog doorloopt, gebruik je have + for: I've lived here for three years. Since gebruik je met een beginpunt, zoals since 2020."
+  ],
+  [
+   "Ik moet nog mijn huiswerk maken.",
+   [
+    "I still have to do my homework.",
+    "I still have to make my homework."
+   ],
+   "Huiswerk doe je in het Engels: do your homework. Zo zeg je ook do the dishes en do the shopping."
+  ],
+  [
+   "Mijn zus is heel slim.",
+   [
+    "My sister is very smart.",
+    "My sister is very slim."
+   ],
+   "Slim betekent in het Engels slank. Voor slim zeg je smart of clever."
+  ],
+  [
+   "Ik ben klaar met mijn werk.",
+   [
+    "I've finished my work.",
+    "I'm ready with my work."
+   ],
+   "Ready betekent dat je klaar bent om te beginnen. Is iets af, dan zeg je finished of done."
+  ],
+  [
+   "Wat een brutaal kind!",
+   [
+    "What a cheeky kid!",
+    "What a brutal kid!"
+   ],
+   "Brutal betekent wreed of meedogenloos. Een brutaal kind is in het Engels cheeky."
+  ]
+ ],
+ "loc": {
+  "get": "Download de app",
+  "badge": [
+   [
+    "Download on the App Store",
+    "Download in de App Store"
+   ],
+   [
+    "DOWNLOAD ON THE",
+    "DOWNLOAD IN DE"
+   ],
+   [
+    "Get it on Google Play",
+    "Ontdek het op Google Play"
+   ],
+   [
+    "GET IT ON",
+    "ONTDEK HET OP"
+   ]
+  ],
+  "foot": [
+   [
+    "Flashcard app",
+    "Flashcard-app"
+   ],
+   [
+    "Languages",
+    "Talen"
+   ],
+   [
+    "Privacy",
+    "Privacy"
+   ],
+   [
+    "Support",
+    "Hulp"
+   ]
+  ]
+ },
+ "words": {
+  "day": "dag",
+  "home": "thuis",
+  "money": "geld",
+  "face": "gezicht",
+  "girl": "meisje",
+  "daughter": "-",
+  "happy": "blij",
+  "young": "-",
+  "far": "ver",
+  "believe": "geloven",
+  "understand": "begrijpen",
+  "give": "-",
+  "come": "-",
+  "hold": "vasthouden",
+  "love": "houden van",
+  "talk": "praten",
+  "put": "zetten",
+  "always": "altijd",
+  "today": "vandaag",
+  "name": "-",
+  "job": "baan",
+  "end": "-",
+  "alone": "alleen",
+  "three": "-",
+  "dead": "dood",
+  "door": "deur",
+  "mom": "-",
+  "night": "-",
+  "eat": "-",
+  "water": "-",
+  "friend": "-",
+  "sleep": "-",
+  "tomorrow": "morgen",
+  "week": "-",
+  "hand": "-",
+  "morning": "ochtend",
+  "child": "kind",
+  "never": "nooit",
+  "old": "oud",
+  "buy": "kopen",
+  "eye": "oog",
+  "book": "-",
+  "box": "doos",
+  "grow": "-",
+  "plane": "vliegtuig",
+  "smoke": "rook",
+  "kitchen": "-",
+  "straight": "recht",
+  "joke": "grap",
+  "hungry": "-",
+  "bird": "vogel",
+  "address": "-",
+  "nose": "-",
+  "heavy": "zwaar",
+  "birthday": "verjaardag",
+  "cold": "-",
+  "pull": "trekken",
+  "wild": "-",
+  "sky": "lucht",
+  "star": "-",
+  "eight": "-",
+  "taste": "smaak",
+  "careful": "voorzichtig",
+  "lock": "op slot doen",
+  "gift": "cadeau",
+  "usually": "meestal",
+  "build": "-",
+  "allow": "toestaan",
+  "search": "zoeken",
+  "round": "-",
+  "wind": "-",
+  "dirty": "vies",
+  "busy": "druk",
+  "tired": "moe",
+  "angry": "boos",
+  "river": "-",
+  "sell": "verkopen",
+  "wear": "dragen",
+  "throw": "gooien",
+  "lose": "verliezen",
+  "proud": "trots",
+  "steal": "-",
+  "borrow": "lenen",
+  "cheap": "goedkoop",
+  "shoulder": "-",
+  "neighbor": "buurman",
+  "hill": "-",
+  "forest": "bos",
+  "weather": "-",
+  "hug": "omhelzen",
+  "rat": "-",
+  "disease": "ziekte",
+  "grateful": "dankbaar",
+  "ear": "-",
+  "earn": "verdienen",
+  "holiday": "vrije dag",
+  "billion": "miljard",
+  "painful": "-",
+  "refuse": "weigeren",
+  "stairs": "trap",
+  "flag": "-",
+  "nephew": "-",
+  "treasure": "schat",
+  "knight": "ridder",
+  "coward": "lafaard",
+  "scary": "eng",
+  "deaf": "-",
+  "fox": "-",
+  "apology": "excuses",
+  "invite": "uitnodigen",
+  "disgusting": "walgelijk",
+  "hopefully": "-",
+  "expert": "-",
+  "loving": "liefdevol",
+  "mighty": "-",
+  "shy": "verlegen",
+  "wallet": "portemonnee",
+  "thief": "-",
+  "pocket": "zak",
+  "prisoner": "gevangene",
+  "actor": "-",
+  "palace": "-",
+  "explanation": "uitleg",
+  "solution": "oplossing",
+  "genius": "-",
+  "attitude": "-",
+  "bike": "fiets",
+  "wound": "-",
+  "bless": "zegenen",
+  "sweat": "-",
+  "stubborn": "koppig",
+  "cliff": "-",
+  "bury": "begraven",
+  "lazy": "lui",
+  "weigh": "-",
+  "crow": "-",
+  "endless": "-",
+  "unemployed": "werkloos",
+  "homemade": "zelfgemaakt",
+  "eagle": "adelaar",
+  "grandson": "kleinzoon",
+  "carpet": "tapijt",
+  "countless": "talloos",
+  "predict": "voorspellen",
+  "pine": "den",
+  "lamb": "-",
+  "blink": "knipperen",
+  "backwards": "achteruit",
+  "unlucky": "-",
+  "alike": "-",
+  "thread": "-",
+  "drown": "-",
+  "harvest": "oogst",
+  "greed": "hebzucht",
+  "clumsy": "onhandig",
+  "whisper": "fluisteren",
+  "swallow": "doorslikken",
+  "carpenter": "timmerman",
+  "marble": "-",
+  "philosophy": "-",
+  "structure": "-",
+  "method": "-",
+  "broom": "bezem",
+  "ceiling": "plafond",
+  "cough": "hoesten",
+  "crawl": "kruipen",
+  "frog": "kikker",
+  "gossip": "roddel",
+  "kettle": "-",
+  "scissors": "schaar",
+  "sleeve": "mouw",
+  "spider": "spin",
+  "stain": "vlek",
+  "stare": "-",
+  "swamp": "moeras",
+  "wheat": "tarwe",
+  "sneaky": "stiekem",
+  "harsh": "streng",
+  "donkey": "ezel",
+  "sailor": "matroos",
+  "orphan": "wees",
+  "tidy": "opgeruimd",
+  "numb": "gevoelloos",
+  "spill": "morsen",
+  "sidewalk": "stoep",
+  "pencil": "potlood",
+  "shepherd": "-",
+  "insect": "-",
+  "altercation": "woordenwisseling",
+  "tumble": "-",
+  "firearm": "-",
+  "cuddle": "knuffelen",
+  "pup": "-",
+  "spokesman": "woordvoerder",
+  "shaky": "wankel",
+  "annoy": "ergeren",
+  "deranged": "gestoord",
+  "stale": "oudbakken",
+  "uproar": "-",
+  "sesame": "-",
+  "preposterous": "absurd",
+  "unavoidable": "onvermijdelijk",
+  "unworthy": "-",
+  "ignite": "aansteken",
+  "takeoff": "opstijgen",
+  "wilt": "verwelken",
+  "sparrow": "mus",
+  "damp": "vochtig",
+  "seeker": "-",
+  "haystack": "hooiberg",
+  "grumpy": "chagrijnig",
+  "plump": "mollig",
+  "apron": "schort",
+  "serenity": "-",
+  "sermon": "-",
+  "revive": "doen herleven",
+  "etiquette": "-",
+  "unanimous": "-",
+  "monarchy": "-",
+  "persecution": "vervolging",
+  "sneeze": "-",
+  "rust": "-",
+  "pebble": "kiezelsteen",
+  "twig": "-",
+  "cockroach": "-",
+  "stingy": "gierig",
+  "greasy": "vettig",
+  "nibble": "-",
+  "picky": "kieskeurig",
+  "wasp": "-",
+  "vinegar": "azijn",
+  "famished": "uitgehongerd",
+  "outskirts": "buitenwijken",
+  "sideways": "-",
+  "hardship": "ontbering",
+  "boredom": "verveling",
+  "bleak": "uitzichtloos",
+  "soak": "weken",
+  "surmount": "overwinnen",
+  "stub": "stompje",
+  "cleave": "-",
+  "regrettable": "betreurenswaardig",
+  "irate": "woedend",
+  "disbelief": "ongeloof",
+  "snuggle": "zich nestelen",
+  "commoner": "gewone burger",
+  "scorching": "verzengend",
+  "affluent": "welgesteld",
+  "overjoyed": "dolblij",
+  "burrow": "hol",
+  "fondness": "genegenheid",
+  "acquittal": "vrijspraak",
+  "reprimand": "-",
+  "bleachers": "tribune",
+  "measly": "-",
+  "spineless": "ruggengraatloos",
+  "unforgiving": "meedogenloos",
+  "venomous": "-",
+  "revoke": "intrekken",
+  "prolong": "-",
+  "discord": "onenigheid",
+  "sedentary": "-",
+  "apathy": "-",
+  "metamorphosis": "-",
+  "eavesdrop": "afluisteren",
+  "locksmith": "slotenmaker",
+  "shipwreck": "-",
+  "sawdust": "zaagsel",
+  "soot": "roet",
+  "shudder": "-",
+  "aloof": "afstandelijk",
+  "grovel": "in het stof kruipen",
+  "squirm": "kronkelen",
+  "shears": "-",
+  "firefly": "-",
+  "pigsty": "varkensstal",
+  "sickle": "-"
+ }
+}

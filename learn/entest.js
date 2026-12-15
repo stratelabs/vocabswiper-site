@@ -1,4 +1,4 @@
-/* English vocabulary level test, shared by /pt-br/ingles/teste-de-vocabulario/ and /ja/eigo/tango-test/.
+/* English vocabulary level test, shared by every page _tools/english_test_pages.py writes (one per native language).
    Everything page-specific (words, meanings, levels, strings, the game) comes from <script id="cfg">,
    written by _tools/english_test_pages.py. */
 (function () {
@@ -10,7 +10,14 @@
   function shuffle(a) { for (var j = a.length - 1; j > 0; j--) { var k = Math.floor(Math.random() * (j + 1)), x = a[j]; a[j] = a[k]; a[k] = x; } return a; }
   function fmt(n) { return Number(n).toLocaleString(C.locale); }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
-  function t(key, v) { var s = S[key]; for (var k in v) s = s.split('{' + k + '}').join(v[k]); return s; }
+  /* A string can also be {one, two, few, many, other} forms, picked with the locale's plural rules (v._n, else v.n). */
+  var PR = window.Intl && Intl.PluralRules ? new Intl.PluralRules(C.locale) : null;
+  function t(key, v) {
+    var s = S[key];
+    if (s && typeof s === 'object') { var n = v && '_n' in v ? v._n : +(v && v.n); s = (PR && s[PR.select(n)]) || s.other; }
+    for (var k in v) s = s.split('{' + k + '}').join(v[k]);
+    return s;
+  }
 
   /* ---- speech ---- */
   var canSay = 'speechSynthesis' in window, voice = null;
@@ -34,7 +41,7 @@
     if (u) { u.classList.add('show'); say(u.textContent); }
   });
   function card(w, g, open) {
-    return '<li class="wc' + (open ? ' show' : '') + '"><span class="w" lang="en">' + esc(w) + '</span>' +
+    return '<li class="wc' + (open ? ' show' : '') + '"><span class="w" lang="en" dir="ltr">' + esc(w) + '</span>' +
       '<button class="say" type="button" data-say="' + esc(w) + '" aria-label="' + esc(S.hear) + ': ' + esc(w) + '"></button>' +
       '<span class="g">' + esc(g) + '</span></li>';
   }
@@ -201,7 +208,7 @@
     $('game').innerHTML =
       '<div class="ghead"><span>' + t('g_n', { i: gi + 1, n: G.length }) + '</span><span>' + t('g_score', { s: gs }) + '</span></div>' +
       '<p class="gq">' + esc(q.q) + '</p><p class="gask">' + esc(S.g_ask) + '</p><div class="gopts">' +
-      opts.map(function (o) { return '<button type="button" class="opt" lang="en" data-ok="' + (o.ok ? 1 : 0) + '">' + esc(o.t) + '</button>'; }).join('') +
+      opts.map(function (o) { return '<button type="button" class="opt" lang="en" dir="ltr" data-ok="' + (o.ok ? 1 : 0) + '">' + esc(o.t) + '</button>'; }).join('') +
       '</div><div id="gwhy" class="gwhy" hidden></div>';
   }
   $('game').addEventListener('click', function (e) {
@@ -239,7 +246,8 @@
     if (days <= 60) return t('days', { n: days });
     var m = Math.round(days / 30.4);
     if (m < 24) return t('months', { n: m });
-    return t('years', { n: (Math.round(days / 36.5) / 10).toLocaleString(C.locale) });
+    var y = Math.round(days / 36.5) / 10;
+    return t('years', { n: y.toLocaleString(C.locale), _n: y });
   }
   function calc() {
     var f = +cf.value, to = +ct.value, d = +cd.value, need = 0;

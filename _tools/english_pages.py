@@ -55,6 +55,8 @@ LOC = {
                       ("Get it on Google Play", "Disponível no Google Play"), ("GET IT ON", "DISPONÍVEL NO")),
                foot=(("Flashcard app", "App de flashcards"), ("Languages", "Idiomas"), ("Privacy", "Privacidade"), ("Support", "Suporte"))),
     "es": dict(code="es-419", dir="es", hub="ingles", store_tag="es",
+               test=("test-de-vocabulario", "Test de vocabulario en inglés",
+                     "descubre tu nivel (A1 a C2) y cuántas palabras sabes. 36 preguntas, unos 4 minutos."),
                hub_title="Clases de inglés gratis: palabras, expresiones y errores comunes",
                hub_desc="Listas cortas de inglés para hispanohablantes: palabras del trabajo y de viaje, phrasal verbs, falsos amigos y los errores más comunes, cada una con frases de ejemplo.",
                hub_h1="Inglés para hispanohablantes",

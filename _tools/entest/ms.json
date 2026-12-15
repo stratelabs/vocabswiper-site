@@ -1,0 +1,640 @@
+{
+ "lang": "ms",
+ "hreflang": "ms",
+ "dir": "ltr",
+ "path": "ms/bahasa-inggeris/ujian-kosa-kata/",
+ "group": ",",
+ "home": "Laman Utama",
+ "crumb": "Ujian kosa kata bahasa Inggeris",
+ "locale": "ms-MY",
+ "title": "Ujian kosa kata bahasa Inggeris percuma: apa tahap anda?",
+ "desc": "36 soalan, 4 minit, tanpa daftar. Ketahui tahap bahasa Inggeris anda (A1 hingga C2), jumlah perkataan yang anda tahu dan masa untuk ke tahap seterusnya.",
+ "h1": "Ujian kosa kata bahasa Inggeris: apa tahap anda?",
+ "lede": "Ketahui tahap bahasa Inggeris anda (A1 hingga C2) dan berapa banyak perkataan yang anda sudah tahu dalam kira-kira 4 minit. Kemudian lihat perkataan yang anda terlepas, apa yang anda boleh buat pada tahap anda dan berapa lama untuk sampai ke tahap seterusnya.",
+ "chips": [
+  "36 soalan",
+  "Kira-kira 4 minit",
+  "A1 hingga C2",
+  "Percuma, tanpa daftar"
+ ],
+ "how_h": "Cara ujian ini berfungsi",
+ "how": [
+  "Anda akan nampak satu perkataan Inggeris dan pilih maksudnya daripada empat pilihan.",
+  "Ujian bermula mudah dan makin susah: 6 perkataan bagi setiap tahap, dari A1 hingga C2.",
+  "Tak pasti? Tekan <b>Tak tahu</b>. Tekaan yang salah akan menurunkan markah anda.",
+  "Ujian tamat dengan sendirinya apabila tahapnya sudah terlalu susah."
+ ],
+ "note": "Ujian ini mengukur kosa kata sahaja. Peperiksaan seperti IELTS dan Cambridge turut menguji tatabahasa, bacaan, pendengaran dan pertuturan, jadi gunakan keputusan ini sebagai panduan untuk memilih perkataan yang perlu anda pelajari seterusnya.",
+ "text_h": "Rupa teks bahasa Inggeris pada tahap anda",
+ "text_sub": "Perkataan di atas tahap yang anda pilih akan dikaburkan. Tekan perkataan yang kabur untuk melihat dan mendengarnya.",
+ "text_note": "Walaupun pada tahap A1, anda kenal banyak perkataan kerana ia muncul dalam setiap ayat. Perkataan yang membawa maksud, seperti attic, grief dan gratitude, datang pada tahap yang lebih tinggi.",
+ "levels_h": "6 tahap bahasa Inggeris, dari A1 hingga C2",
+ "levels_sub": "Tekan satu tahap untuk melihat apa yang anda boleh buat, berapa banyak perkataannya dan beberapa perkataan untuk dicuba sekarang.",
+ "many_h": "Berapa banyak perkataan Inggeris yang anda perlukan?",
+ "facts": [
+  [
+   "51%",
+   "perkataan dalam filem dan rancangan TV ialah salah satu daripada 406 perkataan A1, seperti you, the, have dan go.",
+   "Kekerapan perkataan yang digunakan dalam Vocab Swiper"
+  ],
+  [
+   "8,000–9,000",
+   "keluarga perkataan diperlukan untuk membaca buku tanpa kamus, dengan memahami 98% perkataannya. Untuk filem dan perbualan, 6,000 hingga 7,000.",
+   "Nation (2006)"
+  ],
+  [
+   "42,000",
+   "perkataan ialah purata yang diketahui oleh orang Amerika berumur 20 tahun. Untuk fasih, anda perlukan jauh lebih sedikit.",
+   "Brysbaert et al. (2016)"
+  ],
+  [
+   "20×",
+   "Untuk sampai ke C1, anda perlukan 20 kali ganda perkataan berbanding A1. Dari B1 ke B2 sahaja ada 2,306 perkataan baharu, sebab itulah peringkat ini terasa begitu panjang.",
+   "Dek bahasa Inggeris Vocab Swiper"
+  ]
+ ],
+ "cum_h": "Perkataan untuk sampai ke setiap tahap, termasuk tahap di bawahnya",
+ "cum_note": "Jumlah daripada dek bahasa Inggeris Vocab Swiper. Setiap tahap merangkumi semua perkataan tahap di bawahnya.",
+ "game_h": "Perangkap Manglish: anda terkena tak?",
+ "game_sub": "Kebiasaan Manglish dan terjemahan terus dari bahasa Melayu yang sering terbawa-bawa ke dalam bahasa Inggeris. Pilih ayat bahasa Inggeris yang betul dan semula jadi.",
+ "game_more": "",
+ "calc_h": "Berapa lama lagi ke tahap seterusnya?",
+ "calc_from": "Tahap saya sekarang",
+ "calc_to": "Saya mahu sampai ke",
+ "calc_day": "Perkataan baharu sehari",
+ "calc_note": "Kiraan ini untuk perkataan baharu sahaja. Mengulang kaji perkataan lama juga mengambil masa, dan ulang kaji itulah yang membuatkan perkataan melekat di kepala.",
+ "tips_h": "Cara belajar perkataan dan terus mengingatnya",
+ "tips_sub": "Apa yang ditunjukkan oleh kajian tentang ingatan, dalam 4 langkah.",
+ "tips": [
+  [
+   "Cuba ingat dulu sebelum melihat",
+   "Memanggil semula perkataan dari ingatan membuatkannya lebih melekat berbanding membaca semula senarai. Sebab itulah kad imbas berkesan.",
+   "Roediger dan Karpicke (2006)"
+  ],
+  [
+   "Ulang kaji sebelum anda terlupa",
+   "Kita cepat lupa dalam beberapa hari pertama. Setiap ulang kaji pada masa yang tepat membuatkan perkataan itu kekal lebih lama. Ini dipanggil ulangan berjarak (spaced repetition).",
+   "Ebbinghaus (1885)"
+  ],
+  [
+   "Sedikit setiap hari",
+   "10 perkataan sehari lebih berkesan daripada 70 perkataan pada hari Ahad. Belajar sedikit demi sedikit selama beberapa hari lebih baik berbanding belajar semuanya sekali gus.",
+   "Cepeda et al. (2006)"
+  ],
+  [
+   "Dengar perkataan dalam situasi sebenar",
+   "Mendengar perkataan dalam ayat, video atau rancangan TV menunjukkan cara ia digunakan dan memudahkan anda mengingatnya.",
+   ""
+  ]
+ ],
+ "cta_h": "Belajar perkataan untuk tahap anda dengan Vocab Swiper",
+ "cta_p": "Lebih 10,000 perkataan Inggeris dari A1 hingga C2, setiap satu dengan audio dan maksudnya dalam bahasa anda. Leret untuk mengulang kaji, dan aplikasi ini akan membawa semula setiap perkataan tepat sebelum anda terlupa. Percuma untuk bermula.",
+ "faq_h": "Soalan lazim",
+ "faq": [
+  [
+   "Bagaimana nak tahu tahap bahasa Inggeris saya?",
+   "Ambil ujian di atas. Ujian ini menunjukkan perkataan dari A1 hingga C2 dan tamat apabila tahapnya terlalu susah. Dalam kira-kira 4 minit, anda akan nampak tahap kosa kata anda dan berapa banyak perkataan yang anda tahu. Untuk markah rasmi yang merangkumi tatabahasa, bacaan dan pertuturan, anda perlukan peperiksaan seperti IELTS atau peperiksaan Cambridge."
+  ],
+  [
+   "Berapa banyak perkataan Inggeris yang saya perlu tahu?",
+   "Kira-kira 1,100 untuk perbualan harian yang asas (A2), kira-kira 2,600 untuk berurusan semasa melancong dan mengikuti rancangan dengan sari kata (B1), dan kira-kira 4,900 untuk bercakap dengan selesa bersama penutur asli (B2). Untuk membaca buku tanpa kamus, kajian menyebut 8,000 hingga 9,000 keluarga perkataan."
+  ],
+  [
+   "Apa maksud A1, A2, B1, B2, C1 dan C2?",
+   "Ini ialah tahap dalam Common European Framework of Reference for Languages (CEFR), rangka kerja yang digunakan di seluruh dunia untuk menerangkan sejauh mana seseorang menguasai sesuatu bahasa. A1 dan A2 ialah tahap asas, B1 dan B2 pertengahan (pengguna berdikari), manakala C1 dan C2 lanjutan."
+  ],
+  [
+   "Berapa lama masa untuk naik satu tahap?",
+   "Bergantung pada berapa banyak perkataan baharu yang anda belajar sehari. Dari B1 ke B2 ada 2,306 perkataan baharu: pada kadar 10 sehari, kira-kira 8 bulan. Gunakan kalkulator di atas untuk mengiranya bagi tahap anda."
+  ],
+  [
+   "Bolehkah ujian ini menggantikan IELTS atau TOEFL?",
+   "Tidak. Ujian ini mengukur kosa kata sahaja, manakala peperiksaan rasmi turut menguji tatabahasa, bacaan, pendengaran dan pertuturan. Kesetaraan IELTS dan Cambridge dalam keputusan anda hanyalah panduan."
+  ],
+  [
+   "Kenapa ujian ini tidak memasukkan perkataan yang mirip bahasa Melayu?",
+   "Bahasa Melayu meminjam banyak perkataan Inggeris, seperti pensel (pencil) dan struktur (structure). Perkataan begini mudah diteka walaupun anda tidak pernah mempelajarinya. Ia tidak menunjukkan apa yang anda sudah pelajari, jadi ia dikeluarkan daripada ujian."
+  ],
+  [
+   "Adakah ujian ini percuma?",
+   "Ya, tanpa daftar dan tanpa had. Ambil seberapa kerap yang anda mahu: perkataannya berubah setiap kali."
+  ]
+ ],
+ "credit": "Tahap dan jumlah: dek bahasa Inggeris Vocab Swiper (tahap CEFR mengikut kekerapan penggunaan perkataan, disemak secara manual). Kesetaraan IELTS dan Cambridge daripada jadual Cambridge English. Kajian yang dirujuk: Nation (2006), How large a vocabulary is needed for reading and listening?; Brysbaert, Stevens, Mandera dan Keuleers (2016), How many words do we know?; Roediger dan Karpicke (2006); Cepeda et al. (2006); Ebbinghaus (1885).",
+ "more_h": "",
+ "more_all": "",
+ "levels": [
+  [
+   "Pemula",
+   "Anda faham dan boleh guna frasa yang sangat mudah: memperkenalkan diri, menyebut asal anda, memesan kopi, memahami nombor dan harga.",
+   []
+  ],
+  [
+   "Asas",
+   "Anda boleh berurusan dalam kehidupan harian: membeli-belah, bertanya arah, bercakap tentang rutin, kerja dan keluarga anda.",
+   [
+    "Cambridge A2 Key"
+   ]
+  ],
+  [
+   "Pertengahan",
+   "Anda boleh melancong sendiri, menceritakan apa yang berlaku, memberi pendapat dan mengikuti isi utama rancangan dengan sari kata Inggeris.",
+   [
+    "IELTS 4.0–5.0",
+    "Cambridge B1 Preliminary"
+   ]
+  ],
+  [
+   "Pertengahan atas",
+   "Anda boleh bercakap dengan penutur asli tanpa banyak usaha, mengikuti berita dan rancangan tanpa sari kata dalam bahasa anda, dan bekerja dalam bahasa Inggeris.",
+   [
+    "IELTS 5.5–6.5",
+    "Cambridge B2 First"
+   ]
+  ],
+  [
+   "Lanjutan",
+   "Anda menggunakan bahasa Inggeris di tempat kerja dan universiti, memahami kebanyakan filem tanpa sari kata dan meluahkan diri dengan lancar.",
+   [
+    "IELTS 7.0–8.0",
+    "Cambridge C1 Advanced"
+   ]
+  ],
+  [
+   "Mahir",
+   "Anda memahami hampir semua perkara, termasuk jenaka, sindiran dan teks teknikal, hampir seperti penutur asli.",
+   [
+    "IELTS 8.5–9.0",
+    "Cambridge C2 Proficiency"
+   ]
+  ]
+ ],
+ "s": {
+  "hear": "Dengar",
+  "start": "Mula ujian",
+  "ask": "Apa maksudnya?",
+  "dontknow": "Tak tahu",
+  "qlevel": "Tahap {level}",
+  "kbd": "Di komputer: tekan 1 hingga 4 untuk menjawab, 0 untuk “Tak tahu”.",
+  "your_result": "Keputusan anda",
+  "pre": "Pra-A1",
+  "pre_label": "Langkah pertama",
+  "known": "Kira-kira {n} perkataan Inggeris",
+  "line_next": "Kosa kata anda berada pada tahap {level}. Langkah seterusnya ialah {next}.",
+  "line_top": "Kosa kata anda berada pada tahap tertinggi, {level}.",
+  "line_none": "Mulakan dengan A1: perkataan yang paling banyak digunakan dalam bahasa Inggeris.",
+  "missed_h": "Perkataan untuk diulang kaji ({n})",
+  "missed_none": "Anda tidak salah atau melangkau walau satu perkataan pun.",
+  "next_h": "Perkataan seterusnya untuk dipelajari ({level})",
+  "tap_hint": "Tekan perkataan untuk melihat maksudnya.",
+  "share": "Kongsi keputusan",
+  "again": "Cuba lagi",
+  "copied": "Pautan disalin",
+  "share_text": "Kosa kata bahasa Inggeris saya berada pada tahap {level} (kira-kira {n} perkataan) dalam ujian percuma Vocab Swiper. Anda pula?",
+  "share_none": "Saya baru ambil ujian kosa kata bahasa Inggeris percuma Vocab Swiper. Apa tahap anda?",
+  "last": "Keputusan terakhir anda: {level} (kira-kira {n} perkataan). Cuba lagi: perkataannya berubah setiap kali.",
+  "jump_text": "Lihat teks pada tahap anda ↓",
+  "jump_calc": "Berapa lama lagi ke tahap seterusnya? ↓",
+  "rcta": "Belajar perkataan {level} dalam aplikasi, dengan audio, maksud dalam bahasa anda dan ulang kaji pada masa yang tepat.",
+  "text_line": "Pada tahap <b>{level}</b>, anda kenal <b>{pct}%</b> perkataan dalam teks ini.",
+  "lv_count": "<b>{n}</b> perkataan baharu pada tahap ini · <b>{total}</b> termasuk tahap di bawahnya",
+  "lv_words": "Perkataan {level}",
+  "more_words": "Perkataan lain",
+  "g_ask": "Apa ayatnya dalam bahasa Inggeris?",
+  "g_n": "Soalan {i} daripada {n}",
+  "g_score": "{s} betul",
+  "g_ok": "Betul!",
+  "g_bad": "Kali ini tak kena.",
+  "g_next": "Seterusnya",
+  "g_final_btn": "Lihat keputusan",
+  "g_final": "Anda dapat {s} daripada {n} betul.",
+  "g_v4": "Tiada perangkap Manglish yang dapat menipu anda.",
+  "g_v3": "Bagus sekali. Hanya sedikit yang menjerat anda.",
+  "g_v2": "Ramai orang terkena perangkap ini. Elok diulang kaji.",
+  "g_v1": "Sekarang anda tahu perangkapnya. Cuba lagi.",
+  "g_again": "Main lagi",
+  "pre_calc": "Bermula dari kosong",
+  "per_day_v": "{n} sehari",
+  "calc_out": "Tinggal <b>{n}</b> perkataan lagi untuk ke {level}. Dengan {d} perkataan baharu sehari, anda perlukan <b>{time}</b>.",
+  "calc_done": "Pilih tahap yang lebih tinggi daripada tahap anda.",
+  "days": "{n} hari",
+  "months": "kira-kira {n} bulan",
+  "years": "kira-kira {n} tahun"
+ },
+ "game": [
+  [
+   "Tolong pasang lampu.",
+   [
+    "Please turn on the light.",
+    "Please on the light."
+   ],
+   "On tidak digunakan sebagai kata kerja dalam bahasa Inggeris. Sebut turn on atau switch on the light."
+  ],
+  [
+   "Tutup kipas sebelum keluar.",
+   [
+    "Turn off the fan before you go out.",
+    "Close the fan before you go out."
+   ],
+   "Close digunakan untuk pintu, tingkap atau kedai. Untuk kipas, lampu dan TV, sebut turn off atau switch off."
+  ],
+  [
+   "Buka kasut sebelum masuk rumah.",
+   [
+    "Take off your shoes before coming in.",
+    "Open your shoes before coming in."
+   ],
+   "Untuk kasut dan pakaian, buka ialah take off. Open digunakan untuk pintu, kotak atau botol."
+  ],
+  [
+   "Saya dah makan.",
+   [
+    "I've already eaten.",
+    "I eat already."
+   ],
+   "Dalam Manglish, already ditambah untuk menunjukkan perkara yang sudah berlaku. Dalam bahasa Inggeris, bentuk kata kerja itu yang berubah: I've eaten atau I ate."
+  ],
+  [
+   "Bos saya outstation minggu ini.",
+   [
+    "My boss is away on business this week.",
+    "My boss is outstation this week."
+   ],
+   "Outstation dengan makna ini hanya biasa di Malaysia dan India. Di tempat lain, orang sebut away on business, on a business trip atau out of town."
+  ],
+  [
+   "Boleh hantar saya ke lapangan terbang?",
+   [
+    "Can you take me to the airport?",
+    "Can you send me to the airport?"
+   ],
+   "Send digunakan untuk barang, surat atau mesej. Untuk menghantar orang dengan kereta, sebut take me, drive me atau give me a lift."
+  ],
+  [
+   "Jangan lupa makan ubat.",
+   [
+    "Don't forget to take your medicine.",
+    "Don't forget to eat your medicine."
+   ],
+   "Untuk ubat, bahasa Inggeris guna take: take your medicine. Eat digunakan untuk makanan."
+  ],
+  [
+   "Boleh pinjamkan saya pen awak?",
+   [
+    "Can you lend me your pen?",
+    "Can you borrow me your pen?"
+   ],
+   "Borrow bermaksud meminjam daripada orang lain. Untuk memberi pinjam, sebut lend. Anda juga boleh tanya: Can I borrow your pen?"
+  ],
+  [
+   "Boleh saya ikut awak ke pasar?",
+   [
+    "Can I come with you to the market?",
+    "Can I follow you to the market?"
+   ],
+   "Follow bermaksud berjalan di belakang atau mengekori seseorang. Untuk pergi bersama, sebut come with you atau tag along."
+  ],
+  [
+   "Kereta saya rosak.",
+   [
+    "My car broke down.",
+    "My car is spoilt."
+   ],
+   "Spoilt digunakan untuk makanan yang sudah rosak atau budak yang terlalu dimanjakan. Untuk kereta yang rosak, sebut broke down. Untuk barang yang rosak, sebut broken."
+  ],
+  [
+   "Kita bincang tentang projek itu esok.",
+   [
+    "Let's discuss the project tomorrow.",
+    "Let's discuss about the project tomorrow."
+   ],
+   "Discuss terus diikuti perkaranya: discuss the project. Kalau mahu guna about, sebut talk about the project."
+  ],
+  [
+   "Saya akan maklumkan semula esok.",
+   [
+    "I'll get back to you tomorrow.",
+    "I'll revert to you tomorrow."
+   ],
+   "Revert bermaksud kembali kepada keadaan asal. Untuk membalas atau memberi jawapan kemudian, sebut get back to you atau reply."
+  ]
+ ],
+ "loc": {
+  "get": "Dapatkan aplikasi",
+  "badge": [
+   [
+    "Download on the App Store",
+    "Muat turun di App Store"
+   ],
+   [
+    "DOWNLOAD ON THE",
+    "MUAT TURUN DI"
+   ],
+   [
+    "Get it on Google Play",
+    "Dapatkannya di Google Play"
+   ],
+   [
+    "GET IT ON",
+    "DAPATKANNYA DI"
+   ]
+  ],
+  "foot": [
+   [
+    "Flashcard app",
+    "Aplikasi kad imbas"
+   ],
+   [
+    "Languages",
+    "Bahasa"
+   ],
+   [
+    "Privacy",
+    "Privasi"
+   ],
+   [
+    "Support",
+    "Sokongan"
+   ]
+  ]
+ },
+ "words": {
+  "day": "hari",
+  "home": "rumah",
+  "money": "wang",
+  "face": "muka",
+  "girl": "budak perempuan",
+  "daughter": "anak perempuan",
+  "happy": "gembira",
+  "young": "muda",
+  "far": "jauh",
+  "believe": "percaya",
+  "understand": "faham",
+  "give": "beri",
+  "come": "datang",
+  "hold": "pegang",
+  "love": "sayang",
+  "talk": "bercakap",
+  "put": "letak",
+  "always": "selalu",
+  "today": "hari ini",
+  "name": "-",
+  "job": "kerja",
+  "end": "akhir",
+  "alone": "seorang diri",
+  "three": "tiga",
+  "dead": "mati",
+  "door": "pintu",
+  "mom": "emak",
+  "night": "malam",
+  "eat": "makan",
+  "water": "air",
+  "friend": "kawan",
+  "sleep": "tidur",
+  "tomorrow": "esok",
+  "week": "minggu",
+  "hand": "tangan",
+  "morning": "pagi",
+  "child": "kanak-kanak",
+  "never": "tidak pernah",
+  "old": "lama",
+  "buy": "beli",
+  "eye": "mata",
+  "book": "-",
+  "box": "kotak",
+  "grow": "membesar",
+  "plane": "kapal terbang",
+  "smoke": "asap",
+  "kitchen": "dapur",
+  "straight": "lurus",
+  "joke": "jenaka",
+  "hungry": "lapar",
+  "bird": "burung",
+  "address": "alamat",
+  "nose": "hidung",
+  "heavy": "berat",
+  "birthday": "hari jadi",
+  "cold": "sejuk",
+  "pull": "tarik",
+  "wild": "liar",
+  "sky": "langit",
+  "star": "bintang",
+  "eight": "lapan",
+  "taste": "rasa",
+  "careful": "berhati-hati",
+  "lock": "mengunci",
+  "gift": "hadiah",
+  "usually": "biasanya",
+  "build": "membina",
+  "allow": "membenarkan",
+  "search": "mencari",
+  "round": "bulat",
+  "wind": "angin",
+  "dirty": "kotor",
+  "busy": "sibuk",
+  "tired": "penat",
+  "angry": "marah",
+  "river": "sungai",
+  "sell": "jual",
+  "wear": "pakai",
+  "throw": "baling",
+  "lose": "kehilangan",
+  "proud": "bangga",
+  "steal": "curi",
+  "borrow": "pinjam",
+  "cheap": "murah",
+  "shoulder": "bahu",
+  "neighbor": "jiran",
+  "hill": "bukit",
+  "forest": "hutan",
+  "weather": "cuaca",
+  "hug": "peluk",
+  "rat": "tikus",
+  "disease": "penyakit",
+  "grateful": "bersyukur",
+  "ear": "telinga",
+  "earn": "memperoleh (wang)",
+  "holiday": "cuti",
+  "billion": "-",
+  "painful": "menyakitkan",
+  "refuse": "menolak",
+  "stairs": "tangga",
+  "flag": "bendera",
+  "nephew": "anak saudara lelaki",
+  "treasure": "harta karun",
+  "knight": "kesatria",
+  "coward": "pengecut",
+  "scary": "menakutkan",
+  "deaf": "pekak",
+  "fox": "rubah",
+  "apology": "permohonan maaf",
+  "invite": "jemput",
+  "disgusting": "menjijikkan",
+  "hopefully": "harap-harap",
+  "expert": "pakar",
+  "loving": "penyayang",
+  "mighty": "perkasa",
+  "shy": "pemalu",
+  "wallet": "dompet",
+  "thief": "pencuri",
+  "pocket": "-",
+  "prisoner": "banduan",
+  "actor": "pelakon",
+  "palace": "istana",
+  "explanation": "penjelasan",
+  "solution": "penyelesaian",
+  "genius": "-",
+  "attitude": "sikap",
+  "bike": "basikal",
+  "wound": "luka",
+  "bless": "memberkati",
+  "sweat": "peluh",
+  "stubborn": "degil",
+  "cliff": "tebing curam",
+  "bury": "menanam (dalam tanah)",
+  "lazy": "malas",
+  "weigh": "menimbang",
+  "crow": "burung gagak",
+  "endless": "tidak berkesudahan",
+  "unemployed": "menganggur",
+  "homemade": "buatan sendiri",
+  "eagle": "burung helang",
+  "grandson": "cucu lelaki",
+  "carpet": "-",
+  "countless": "tidak terkira",
+  "predict": "meramal",
+  "pine": "-",
+  "lamb": "anak biri-biri",
+  "blink": "berkelip mata",
+  "backwards": "ke belakang",
+  "unlucky": "malang",
+  "alike": "serupa",
+  "thread": "benang",
+  "drown": "lemas",
+  "harvest": "menuai",
+  "greed": "ketamakan",
+  "clumsy": "kekok",
+  "whisper": "berbisik",
+  "swallow": "menelan",
+  "carpenter": "tukang kayu",
+  "marble": "-",
+  "philosophy": "-",
+  "structure": "-",
+  "method": "kaedah",
+  "broom": "penyapu",
+  "ceiling": "-",
+  "cough": "batuk",
+  "crawl": "merangkak",
+  "frog": "katak",
+  "gossip": "-",
+  "kettle": "cerek",
+  "scissors": "gunting",
+  "sleeve": "lengan baju",
+  "spider": "labah-labah",
+  "stain": "kesan kotoran",
+  "stare": "merenung",
+  "swamp": "paya",
+  "wheat": "gandum",
+  "sneaky": "licik",
+  "harsh": "keras",
+  "donkey": "keldai",
+  "sailor": "kelasi",
+  "orphan": "anak yatim",
+  "tidy": "kemas",
+  "numb": "kebas",
+  "spill": "tumpah",
+  "sidewalk": "laluan pejalan kaki",
+  "pencil": "-",
+  "shepherd": "gembala",
+  "insect": "serangga",
+  "altercation": "pertengkaran",
+  "tumble": "jatuh tergolek",
+  "firearm": "senjata api",
+  "cuddle": "mendakap",
+  "pup": "anak anjing",
+  "spokesman": "jurucakap",
+  "shaky": "goyah",
+  "annoy": "menjengkelkan",
+  "deranged": "tidak siuman",
+  "stale": "basi",
+  "uproar": "kekecohan",
+  "sesame": "bijan",
+  "preposterous": "tidak masuk akal",
+  "unavoidable": "tidak dapat dielakkan",
+  "unworthy": "tidak layak",
+  "ignite": "menyalakan",
+  "takeoff": "berlepas (pesawat)",
+  "wilt": "layu",
+  "sparrow": "burung pipit",
+  "damp": "lembap",
+  "seeker": "pencari",
+  "haystack": "timbunan jerami",
+  "grumpy": "pemarah",
+  "plump": "montel",
+  "apron": "-",
+  "serenity": "ketenangan",
+  "sermon": "khutbah",
+  "revive": "menghidupkan semula",
+  "etiquette": "adab",
+  "unanimous": "sebulat suara",
+  "monarchy": "sistem beraja",
+  "persecution": "penganiayaan",
+  "sneeze": "bersin",
+  "rust": "berkarat",
+  "pebble": "batu kelikir",
+  "twig": "ranting",
+  "cockroach": "lipas",
+  "stingy": "kedekut",
+  "greasy": "berminyak",
+  "nibble": "menggigit sedikit",
+  "picky": "cerewet",
+  "wasp": "tebuan",
+  "vinegar": "cuka",
+  "famished": "sangat lapar",
+  "outskirts": "pinggir bandar",
+  "sideways": "ke sisi",
+  "hardship": "kesusahan",
+  "boredom": "kebosanan",
+  "bleak": "suram",
+  "soak": "rendam",
+  "surmount": "mengatasi",
+  "stub": "puntung",
+  "cleave": "membelah",
+  "regrettable": "patut dikesali",
+  "irate": "berang",
+  "disbelief": "rasa tidak percaya",
+  "snuggle": "berdakapan",
+  "commoner": "rakyat jelata",
+  "scorching": "panas terik",
+  "affluent": "kaya-raya",
+  "overjoyed": "teramat gembira",
+  "burrow": "liang haiwan",
+  "fondness": "rasa sayang",
+  "acquittal": "pembebasan (mahkamah)",
+  "reprimand": "menegur keras",
+  "bleachers": "tempat duduk penonton",
+  "measly": "sangat sedikit",
+  "spineless": "pengecut",
+  "unforgiving": "tidak berbelas kasihan",
+  "venomous": "berbisa",
+  "revoke": "membatalkan",
+  "prolong": "memanjangkan",
+  "discord": "perselisihan",
+  "sedentary": "kurang bergerak",
+  "apathy": "sikap tidak peduli",
+  "metamorphosis": "-",
+  "eavesdrop": "mencuri dengar",
+  "locksmith": "tukang kunci",
+  "shipwreck": "kapal karam",
+  "sawdust": "habuk kayu",
+  "soot": "jelaga",
+  "shudder": "menggigil",
+  "aloof": "bersikap dingin",
+  "grovel": "menyembah-nyembah",
+  "squirm": "menggeliat",
+  "shears": "gunting besar",
+  "firefly": "kelip-kelip",
+  "pigsty": "kandang babi",
+  "sickle": "sabit"
+ }
+}

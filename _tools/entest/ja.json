@@ -1,0 +1,647 @@
+{
+ "lang": "ja",
+ "hreflang": "ja",
+ "dir": "ltr",
+ "path": "ja/eigo/tango-test/",
+ "group": ",",
+ "home": "ホーム",
+ "crumb": "英単語テスト",
+ "locale": "ja-JP",
+ "title": "無料の英単語テスト：あなたの語彙レベルは？（CEFR・英検・TOEICの目安つき）",
+ "desc": "4択の英単語テスト36問（約4分・登録不要）で、あなたの語彙レベル（CEFR A1〜C2）と知っている単語数がわかります。英検・TOEICの目安、間違えた単語の復習、次のレベルまでの日数計算つき。",
+ "h1": "英単語テスト：あなたの語彙レベルは？",
+ "h1_html": "英単語テスト：<br>あなたの語彙レベルは？",
+ "lede": "約4分で、英語の語彙レベル（CEFR A1〜C2）と知っている単語数の目安がわかります。英検・TOEICの目安、間違えた単語の復習、次のレベルまでの日数もチェックできます。",
+ "chips": [
+  "36問",
+  "約4分",
+  "CEFR A1〜C2",
+  "無料・登録不要"
+ ],
+ "how_h": "テストのしくみ",
+ "how": [
+  "英単語を見て、4つの中から正しい意味を選びます。",
+  "やさしい単語から始まり、だんだん難しくなります（各レベル6問、A1〜C2）。",
+  "わからないときは<b>わからない</b>を押してください。当てずっぽうで間違えると点数が下がります。",
+  "難しすぎるレベルに来たら、テストはそこで終わります。"
+ ],
+ "note": "このテストは語彙だけを測ります。英検やTOEICは文法・読解・リスニングなども測るので、結果は「次に覚えるべき単語」の目安として使ってください。",
+ "text_h": "あなたのレベルだと、英文はこう見える",
+ "text_sub": "選んだレベルより上の単語はぼかしてあります。ぼかした単語をタップすると、単語と発音がわかります。",
+ "text_note": "A1でも多くの単語がわかるのは、どの文にも出てくる基本語だからです。文章の意味を決める単語（attic, grief, gratitude など）は、上のレベルで出てきます。",
+ "levels_h": "英語のレベル6段階（A1〜C2）",
+ "levels_sub": "レベルをタップすると、そのレベルでできること、単語数、単語の例が見られます。",
+ "many_h": "英単語はいくつ覚えればいい？",
+ "facts": [
+  [
+   "51%",
+   "映画やドラマに出てくる単語の半分以上は、A1の406語（you, the, have, go など）のどれかです。",
+   "Vocab Swiperの単語頻度データで計算"
+  ],
+  [
+   "8,000〜9,000",
+   "洋書を辞書なしで読む（単語の98%がわかる）のに必要な語族の数。映画や会話なら6,000〜7,000。",
+   "Nation (2006)"
+  ],
+  [
+   "4,000〜5,000",
+   "小学校から高校までに学校で習う英単語の数。このテストではB1とB2のあいだにあたります。",
+   "文部科学省 学習指導要領"
+  ],
+  [
+   "42,000",
+   "20歳のアメリカ人が知っている単語の平均。流暢に話すのに、ここまでは必要ありません。",
+   "Brysbaert ほか (2016)"
+  ]
+ ],
+ "cum_h": "各レベルに必要な単語数（下のレベルの単語を含む）",
+ "cum_note": "Vocab Swiperの英単語デッキの単語数です。上のレベルほど、新しく覚える単語が一気に増えます。B1からB2へは2,306語、B2からC1へは3,162語です。",
+ "game_h": "和製英語クイズ：その英語、通じる？",
+ "game_sub": "日本では英語のつもりで使っているのに、英語圏では通じない、または意味が変わる言葉があります。自然な英語を選んでください。",
+ "game_more": "",
+ "calc_h": "次のレベルまで、あとどれくらい？",
+ "calc_from": "今のレベル",
+ "calc_to": "目標",
+ "calc_day": "1日に覚える新しい単語",
+ "calc_note": "新しい単語だけで計算しています。覚えた単語の復習にも時間がかかりますが、記憶に残るのは復習のおかげです。",
+ "tips_h": "忘れない英単語の覚え方",
+ "tips_sub": "記憶の研究からわかっていること、4つ。",
+ "tips": [
+  [
+   "答えを見る前に思い出す",
+   "リストを読み返すより、思い出そうとするほうが記憶に残ります。単語カードが効くのはこのためです。",
+   "Roediger & Karpicke (2006)"
+  ],
+  [
+   "忘れる直前に復習する",
+   "人は最初の数日で一気に忘れます。ちょうどいいタイミングで復習するたびに、長く覚えていられるようになります。これを間隔反復といいます。",
+   "エビングハウス (1885)"
+  ],
+  [
+   "毎日少しずつ",
+   "日曜日にまとめて70語より、毎日10語のほうが身につきます。一度に詰め込むより、間隔をあけて学ぶほうが効果的です。",
+   "Cepeda ほか (2006)"
+  ],
+  [
+   "本物の英語で出会う",
+   "文や動画の中で単語を聞くと、使い方がわかり、思い出すきっかけにもなります。",
+   ""
+  ]
+ ],
+ "cta_h": "あなたのレベルの単語を、Vocab Swiperで",
+ "cta_p": "A1〜C2の英単語1万語以上。どの単語にも音声と日本語の意味がついています。スワイプで復習でき、忘れそうなタイミングでアプリが単語を出してくれます。無料で始められます。",
+ "faq_h": "よくある質問",
+ "faq": [
+  [
+   "自分の英語レベルを知るには？",
+   "上のテストを受けてみてください。A1〜C2の単語が出題され、難しすぎるレベルに来たら終わります。約4分で語彙レベルと知っている単語数の目安がわかります。文法や会話も含めた公式な結果が必要なら、英検やTOEIC、IELTSなどの試験を受けてください。"
+  ],
+  [
+   "英検だと何級くらい？",
+   "文部科学省の対照表では、A1が3級、A2が準2級、B1が2級、B2が準1級、C1が1級にあたります。このテストは語彙だけを測るので、あくまで目安です。"
+  ],
+  [
+   "英単語はいくつ覚えればいい？",
+   "日常会話の基本なら約1,100語（A2）、旅行や英語字幕つきのドラマなら約2,600語（B1）、ネイティブと無理なく話すなら約4,900語（B2）が目安です。洋書を辞書なしで読むには、8,000〜9,000語族が必要という研究があります。"
+  ],
+  [
+   "CEFRとは？",
+   "ヨーロッパ言語共通参照枠（CEFR）は、外国語のレベルをA1〜C2の6段階で表す国際的な基準です。A1・A2が基礎段階、B1・B2が自立した言語使用者、C1・C2が熟達した言語使用者とされています。"
+  ],
+  [
+   "TOEICの点数との関係は？",
+   "ETSの公表値では、TOEIC L&Rで550点以上がB1、785点以上がB2、945点以上がC1の目安です。"
+  ],
+  [
+   "なぜカタカナ語（camera など）は出ないの？",
+   "「camera＝カメラ」のように、音で答えがわかってしまうからです。カタカナ語は日本人にとって心強い味方ですが、和製英語には注意が必要です（上のクイズで確認できます）。"
+  ],
+  [
+   "無料ですか？",
+   "はい、登録不要で何度でも受けられます。毎回ちがう単語が出ます。"
+  ]
+ ],
+ "credit": "レベルと単語数：Vocab Swiperの英単語デッキ（使用頻度にもとづくCEFRレベル、手作業で確認）。英検とCEFRの対応は文部科学省「各資格・検定試験とCEFRとの対照表」、TOEIC L&RはETSの公表値、IELTSはCambridge Englishの対照表による目安です。引用した研究：Nation (2006)、Brysbaert, Stevens, Mandera & Keuleers (2016)、Roediger & Karpicke (2006)、Cepeda ほか (2006)、Ebbinghaus (1885)。",
+ "more_h": "",
+ "more_all": "",
+ "levels": [
+  [
+   "入門",
+   "自己紹介や買い物など、ごく簡単なやりとりができます。ゆっくり話してもらえれば、身近な表現がわかります。",
+   [
+    "英検 3級",
+    "TOEIC L&R 120〜"
+   ]
+  ],
+  [
+   "初級",
+   "買い物や道案内、仕事の簡単な話など、日常のよくある場面で短い会話ができます。",
+   [
+    "英検 準2級",
+    "TOEIC L&R 225〜"
+   ]
+  ],
+  [
+   "中級",
+   "一人で海外旅行ができます。経験や意見を簡単に説明でき、英語字幕があれば海外ドラマの大筋がわかります。",
+   [
+    "英検 2級",
+    "TOEIC L&R 550〜",
+    "IELTS 4.0〜5.0"
+   ]
+  ],
+  [
+   "中上級",
+   "ネイティブとそれほど苦労せずに会話でき、ニュースや日本語字幕なしのドラマもかなり理解できます。",
+   [
+    "英検 準1級",
+    "TOEIC L&R 785〜",
+    "IELTS 5.5〜6.5"
+   ]
+  ],
+  [
+   "上級",
+   "仕事や大学で英語を使いこなせます。映画も字幕なしでほとんどわかります。",
+   [
+    "英検 1級",
+    "TOEIC L&R 945〜",
+    "IELTS 7.0〜8.0"
+   ]
+  ],
+  [
+   "最上級",
+   "冗談や皮肉、専門的な文章まで、ほぼすべて理解できます。",
+   [
+    "IELTS 8.5〜9.0"
+   ]
+  ]
+ ],
+ "s": {
+  "hear": "発音を聞く",
+  "start": "テストを始める",
+  "ask": "意味は？",
+  "dontknow": "わからない",
+  "qlevel": "レベル {level}",
+  "kbd": "パソコンでは 1〜4 のキーで回答、0 で「わからない」。",
+  "your_result": "あなたの結果",
+  "pre": "A1未満",
+  "pre_label": "これから",
+  "known": "知っている英単語：約{n}語",
+  "line_next": "あなたの語彙は{level}レベルです。次の目標は{next}です。",
+  "line_top": "あなたの語彙は最上級の{level}レベルです。",
+  "line_none": "まずはA1から。英語でいちばんよく使われる単語です。",
+  "missed_h": "復習する単語（{n}）",
+  "missed_none": "間違えた単語も、わからなかった単語もありません。",
+  "next_h": "次に覚える単語（{level}）",
+  "tap_hint": "単語をタップすると意味が表示されます。",
+  "share": "結果をシェア",
+  "again": "もう一度",
+  "copied": "リンクをコピーしました",
+  "share_text": "英単語テストの結果は{level}（約{n}語）でした。あなたは？",
+  "share_none": "Vocab Swiperの無料英単語テストをやってみました。あなたのレベルは？",
+  "last": "前回の結果：{level}（約{n}語）。毎回ちがう単語が出るので、もう一度どうぞ。",
+  "jump_text": "あなたのレベルで英文がどう見えるか ↓",
+  "jump_calc": "次のレベルまでの日数を計算 ↓",
+  "rcta": "{level}の単語をアプリで覚えよう。音声と日本語の意味つきで、忘れる前に復習できます。",
+  "text_line": "<b>{level}</b>レベルでは、この文章の単語の<b>{pct}%</b>がわかります。",
+  "lv_count": "このレベルの新しい単語 <b>{n}</b>語 ・ 累計 <b>{total}</b>語",
+  "lv_words": "{level}の単語",
+  "more_words": "ほかの単語",
+  "g_ask": "英語で言うと？",
+  "g_n": "{i} / {n}問",
+  "g_score": "正解 {s}",
+  "g_ok": "正解！",
+  "g_bad": "残念！",
+  "g_next": "次へ",
+  "g_final_btn": "結果を見る",
+  "g_final": "{n}問中{s}問正解！",
+  "g_v4": "和製英語マスターです。",
+  "g_v3": "かなり詳しいですね。",
+  "g_v2": "間違えやすいものばかりです。もう一度確認を。",
+  "g_v1": "これで落とし穴がわかりました。もう一度挑戦！",
+  "g_again": "もう一度",
+  "pre_calc": "ゼロから",
+  "per_day_v": "1日{n}語",
+  "calc_out": "{level}まであと<b>{n}</b>語。1日{d}語なら<b>{time}</b>です。",
+  "calc_done": "今より上のレベルを選んでください。",
+  "days": "{n}日",
+  "months": "約{n}か月",
+  "years": "約{n}年"
+ },
+ "game": [
+  [
+   "マンションに住んでいます。",
+   [
+    "I live in an apartment.",
+    "I live in a mansion."
+   ],
+   "mansion は「大豪邸」。日本のマンションは apartment（アメリカ）や flat（イギリス）、分譲なら condo です。"
+  ],
+  [
+   "お店にクレームを言った。",
+   [
+    "I complained to the store.",
+    "I made a claim to the store."
+   ],
+   "claim は「主張する」。苦情は complaint、苦情を言うは complain です。"
+  ],
+  [
+   "彼女はスマートだね。（細いという意味で）",
+   [
+    "She's slim.",
+    "She's smart."
+   ],
+   "smart は「頭がいい」。細いは slim や slender です。"
+  ],
+  [
+   "コンセントはどこ？",
+   [
+    "Where's the outlet?",
+    "Where's the consent?"
+   ],
+   "consent は「同意」。コンセントは outlet（アメリカ）や socket（イギリス）です。"
+  ],
+  [
+   "ノートパソコンを買った。",
+   [
+    "I bought a laptop.",
+    "I bought a note PC."
+   ],
+   "note PC は通じません。ふつうは laptop です。notebook は紙のノートのこと。"
+  ],
+  [
+   "サインください！（有名人に）",
+   [
+    "Can I have your autograph?",
+    "Can I have your sign?"
+   ],
+   "有名人のサインは autograph、書類の署名は signature。sign は「看板・標識」や「署名する」です。"
+  ],
+  [
+   "今日はテンション高いね。",
+   [
+    "You're really excited today.",
+    "Your tension is high today."
+   ],
+   "tension は「緊張・張りつめた状態」。気分が上がっているなら excited や in a great mood です。"
+  ],
+  [
+   "ガソリンスタンドに寄ろう。",
+   [
+    "Let's stop at a gas station.",
+    "Let's stop at a gasoline stand."
+   ],
+   "アメリカでは gas station、イギリスでは petrol station です。"
+  ],
+  [
+   "フライドポテトください。",
+   [
+    "Fries, please.",
+    "Fried potato, please."
+   ],
+   "アメリカでは (French) fries、イギリスでは chips です。"
+  ],
+  [
+   "ペットボトルの水を買った。",
+   [
+    "I bought a plastic bottle of water.",
+    "I bought a pet bottle of water."
+   ],
+   "pet bottle は通じません。plastic bottle と言います。"
+  ],
+  [
+   "シャーペン貸して。",
+   [
+    "Can I borrow your mechanical pencil?",
+    "Can I borrow your sharp pen?"
+   ],
+   "シャープペンシルは mechanical pencil（イギリスでは propelling pencil）です。"
+  ],
+  [
+   "彼はナイーブだ。（繊細という意味で）",
+   [
+    "He's sensitive.",
+    "He's naive."
+   ],
+   "naive は「世間知らず、考えが甘い」。繊細なら sensitive です。"
+  ]
+ ],
+ "loc": {
+  "get": "アプリを入手",
+  "badge": [
+   [
+    "Download on the App Store",
+    "App Storeからダウンロード"
+   ],
+   [
+    "DOWNLOAD ON THE",
+    "iPhone版"
+   ],
+   [
+    "Get it on Google Play",
+    "Google Playで手に入れよう"
+   ],
+   [
+    "GET IT ON",
+    "Android版"
+   ]
+  ],
+  "foot": [
+   [
+    "Flashcard app",
+    "単語帳アプリ"
+   ],
+   [
+    "Languages",
+    "言語"
+   ],
+   [
+    "Privacy",
+    "プライバシー"
+   ],
+   [
+    "Support",
+    "サポート"
+   ]
+  ]
+ },
+ "words": {
+  "day": "日",
+  "home": "家",
+  "money": "お金",
+  "face": "顔",
+  "girl": "女の子",
+  "daughter": "娘",
+  "happy": "幸せな",
+  "young": "若い",
+  "far": "遠い",
+  "believe": "信じる",
+  "understand": "理解する",
+  "give": "与える",
+  "come": "来る",
+  "hold": "持つ",
+  "love": "愛する",
+  "talk": "話す",
+  "put": "置く",
+  "always": "いつも",
+  "today": "今日",
+  "name": "名前",
+  "job": "仕事",
+  "end": "終わり",
+  "alone": "一人で",
+  "three": "三",
+  "dead": "死んだ",
+  "door": "-",
+  "mom": "お母さん",
+  "night": "夜",
+  "eat": "食べる",
+  "water": "水",
+  "friend": "友達",
+  "sleep": "眠る",
+  "tomorrow": "明日",
+  "week": "週",
+  "hand": "手",
+  "morning": "朝",
+  "child": "子ども",
+  "never": "一度も〜ない",
+  "old": "古い",
+  "buy": "買う",
+  "eye": "目",
+  "book": "本",
+  "box": "箱",
+  "grow": "育つ",
+  "plane": "飛行機",
+  "smoke": "煙",
+  "kitchen": "台所",
+  "straight": "まっすぐな",
+  "joke": "冗談",
+  "hungry": "お腹がすいた",
+  "bird": "鳥",
+  "address": "住所",
+  "nose": "鼻",
+  "heavy": "重い",
+  "birthday": "誕生日",
+  "cold": "寒い",
+  "pull": "引く",
+  "wild": "野生の",
+  "sky": "空",
+  "star": "星",
+  "eight": "八",
+  "taste": "味",
+  "careful": "注意深い",
+  "lock": "鍵をかける",
+  "gift": "贈り物",
+  "usually": "ふだんは",
+  "build": "建てる",
+  "allow": "許す",
+  "search": "探す",
+  "round": "丸い",
+  "wind": "風",
+  "dirty": "汚い",
+  "busy": "忙しい",
+  "tired": "疲れた",
+  "angry": "怒った",
+  "river": "川",
+  "sell": "売る",
+  "wear": "着る",
+  "throw": "投げる",
+  "lose": "失う",
+  "proud": "誇りに思う",
+  "steal": "盗む",
+  "borrow": "借りる",
+  "cheap": "安い",
+  "shoulder": "肩",
+  "neighbor": "隣人",
+  "hill": "丘",
+  "forest": "森",
+  "weather": "天気",
+  "hug": "抱きしめる",
+  "rat": "ネズミ",
+  "disease": "病気",
+  "grateful": "感謝している",
+  "ear": "耳",
+  "earn": "稼ぐ",
+  "holiday": "休日",
+  "billion": "十億",
+  "painful": "痛い",
+  "refuse": "断る",
+  "stairs": "階段",
+  "flag": "旗",
+  "nephew": "甥",
+  "treasure": "宝物",
+  "knight": "騎士",
+  "coward": "臆病者",
+  "scary": "怖い",
+  "deaf": "耳が聞こえない",
+  "fox": "キツネ",
+  "apology": "謝罪",
+  "invite": "招待する",
+  "disgusting": "気持ち悪い",
+  "hopefully": "うまくいけば",
+  "expert": "専門家",
+  "loving": "愛情深い",
+  "mighty": "強大な",
+  "shy": "恥ずかしがりの",
+  "wallet": "財布",
+  "thief": "泥棒",
+  "pocket": "-",
+  "prisoner": "囚人",
+  "actor": "俳優",
+  "palace": "宮殿",
+  "explanation": "説明",
+  "solution": "解決策",
+  "genius": "天才",
+  "attitude": "態度",
+  "bike": "自転車",
+  "wound": "傷",
+  "bless": "祝福する",
+  "sweat": "汗",
+  "stubborn": "頑固な",
+  "cliff": "崖",
+  "bury": "埋める",
+  "lazy": "怠けた",
+  "weigh": "重さを量る",
+  "crow": "カラス",
+  "endless": "果てしない",
+  "unemployed": "無職の",
+  "homemade": "手作りの",
+  "eagle": "ワシ",
+  "grandson": "孫",
+  "carpet": "じゅうたん",
+  "countless": "数えきれない",
+  "predict": "予測する",
+  "pine": "松",
+  "lamb": "子羊",
+  "blink": "まばたきする",
+  "backwards": "後ろ向きに",
+  "unlucky": "運の悪い",
+  "alike": "似ている",
+  "thread": "糸",
+  "drown": "溺れる",
+  "harvest": "収穫",
+  "greed": "強欲",
+  "clumsy": "不器用な",
+  "whisper": "ささやく",
+  "swallow": "飲み込む",
+  "carpenter": "大工",
+  "marble": "大理石",
+  "philosophy": "哲学",
+  "structure": "構造",
+  "method": "方法",
+  "broom": "ほうき",
+  "ceiling": "天井",
+  "cough": "せき",
+  "crawl": "はう",
+  "frog": "カエル",
+  "gossip": "うわさ話",
+  "kettle": "やかん",
+  "scissors": "はさみ",
+  "sleeve": "袖",
+  "spider": "クモ",
+  "stain": "しみ",
+  "stare": "じっと見る",
+  "swamp": "沼",
+  "wheat": "小麦",
+  "sneaky": "こそこそした",
+  "harsh": "厳しい",
+  "donkey": "ロバ",
+  "sailor": "船乗り",
+  "orphan": "孤児",
+  "tidy": "片付いた",
+  "numb": "しびれた",
+  "spill": "こぼす",
+  "sidewalk": "歩道",
+  "pencil": "鉛筆",
+  "shepherd": "羊飼い",
+  "insect": "昆虫",
+  "altercation": "口論",
+  "tumble": "転倒",
+  "firearm": "銃器",
+  "cuddle": "抱きしめる",
+  "pup": "子犬",
+  "spokesman": "広報担当者",
+  "shaky": "ぐらぐらする",
+  "annoy": "いらいらさせる",
+  "deranged": "錯乱した",
+  "stale": "新鮮でない",
+  "uproar": "大騒ぎ",
+  "sesame": "ゴマ",
+  "preposterous": "ばかげた",
+  "unavoidable": "避けられない",
+  "unworthy": "値しない",
+  "ignite": "点火する",
+  "takeoff": "離陸",
+  "wilt": "しおれる",
+  "sparrow": "スズメ",
+  "damp": "湿った",
+  "seeker": "探し求める人",
+  "haystack": "干し草の山",
+  "grumpy": "不機嫌な",
+  "plump": "ふっくらした",
+  "apron": "-",
+  "serenity": "落ち着き",
+  "sermon": "説教",
+  "revive": "復活させる",
+  "etiquette": "作法",
+  "unanimous": "全会一致の",
+  "monarchy": "君主制",
+  "persecution": "迫害",
+  "sneeze": "くしゃみをする",
+  "rust": "さび",
+  "pebble": "小石",
+  "twig": "小枝",
+  "cockroach": "ゴキブリ",
+  "stingy": "けちな",
+  "greasy": "脂っこい",
+  "nibble": "少しずつかじる",
+  "picky": "好みにうるさい",
+  "wasp": "ハチ",
+  "vinegar": "酢",
+  "famished": "腹ぺこの",
+  "outskirts": "郊外",
+  "sideways": "横向きに",
+  "hardship": "苦難",
+  "boredom": "退屈",
+  "bleak": "希望のない",
+  "soak": "浸す",
+  "surmount": "克服する",
+  "stub": "切れ端",
+  "cleave": "割る",
+  "regrettable": "遺憾な",
+  "irate": "激怒した",
+  "disbelief": "信じられない気持ち",
+  "snuggle": "寄り添う",
+  "commoner": "平民",
+  "scorching": "焼けつくような",
+  "affluent": "裕福な",
+  "overjoyed": "大喜びの",
+  "burrow": "巣穴",
+  "fondness": "好意",
+  "acquittal": "無罪判決",
+  "reprimand": "叱責",
+  "bleachers": "観覧席",
+  "measly": "ほんのわずかな",
+  "spineless": "意気地のない",
+  "unforgiving": "容赦ない",
+  "venomous": "毒のある",
+  "revoke": "取り消す",
+  "prolong": "延長する",
+  "discord": "不和",
+  "sedentary": "座りがちの",
+  "apathy": "無関心",
+  "metamorphosis": "変態",
+  "eavesdrop": "盗み聞きする",
+  "locksmith": "鍵屋",
+  "shipwreck": "難破",
+  "sawdust": "おがくず",
+  "soot": "すす",
+  "shudder": "身震いする",
+  "aloof": "よそよそしい",
+  "grovel": "ぺこぺこする",
+  "squirm": "もじもじする",
+  "shears": "大ばさみ",
+  "firefly": "ホタル",
+  "pigsty": "豚小屋",
+  "sickle": "鎌"
+ }
+}
