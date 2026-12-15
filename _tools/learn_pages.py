@@ -778,6 +778,8 @@ def main():
                                             "PLAY_STORE": PLAY_STORE, "foot_langs": foot_langs, "ALL_LANGS": langs})
     import english_pages  # /pt-br/ingles/… and /es/ingles/…, English lessons from the English carousels
     TOPIC_PATHS += english_pages.write_all(dict(english_pages.helpers()))
+    import english_test_pages  # /pt-br/ingles/teste-de-vocabulario/ and /ja/eigo/tango-test/
+    TOPIC_PATHS += english_test_pages.write_all(dict(english_pages.helpers()))
     os.makedirs(os.path.join(ROOT, "learn"), exist_ok=True)
     for l in langs:
         d = os.path.join(ROOT, "learn", l["slug"])

@@ -1,0 +1,111 @@
+/* English level test pages (/pt-br/ingles/teste-de-vocabulario/, /ja/eigo/tango-test/), on top of learn.css. */
+.et .hero{padding-bottom:20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:18px}
+.chip{display:inline-block;font-size:12.5px;font-weight:700;padding:6px 12px;border-radius:999px;background:var(--bg2);
+  color:var(--accent2);border:1px solid var(--line)}
+.last{margin-top:16px;font-size:14px;padding:11px 14px;border-radius:12px;background:var(--bg2);color:rgba(11,18,32,.86)}
+.kbd{font-size:12.5px;color:var(--muted);margin-top:14px}
+@media (hover:none){.kbd{display:none}.opt .k{display:none}}
+
+/* quiz */
+.et .qword{flex-direction:row;align-items:center;justify-content:center;gap:12px;padding:30px 0 4px}
+.et #qword{font-size:clamp(36px,8vw,52px)}
+.qask{text-align:center;color:var(--muted);font-size:14px;margin:0 0 18px}
+.opt .k{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:6px;background:var(--bg2);color:var(--muted);
+  font-size:11px;font-weight:800;margin-right:8px;vertical-align:1px}
+
+/* result */
+.rname{font-size:16px;font-weight:800;color:var(--accent2);margin-top:2px}
+.rcan{color:rgba(11,18,32,.84);font-size:15px;line-height:1.6;margin-top:10px}
+.req{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.req:empty{display:none}
+.rsec{margin-top:26px;border-top:1px solid var(--line);padding-top:18px}
+.rsec h3,.lpanel h3{font-size:16px;font-weight:800;letter-spacing:-.2px}
+.hint{font-size:13px;color:var(--muted);margin-top:4px}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.jump a{font-size:13.5px;font-weight:700;text-decoration:none;padding:8px 14px;border-radius:999px;border:1px solid var(--line);color:var(--accent2)}
+.jump a:hover{border-color:var(--accent)}
+.rcta{margin-top:22px;padding:18px 18px 16px;border-radius:16px;background:linear-gradient(135deg,#2F6FD6,#1F55B0);color:#fff}
+.rcta p{font-size:15px;font-weight:600;line-height:1.55}
+.rcta .sl{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.rcta .sl a{font-size:13.5px;font-weight:800;text-decoration:none;padding:9px 16px;border-radius:999px;background:#fff;color:#1F55B0}
+
+/* word cards: tap to see the meaning */
+.wcs{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:12px}
+.wc{display:grid;grid-template-columns:1fr 34px;align-items:center;gap:2px 8px;padding:10px 10px 10px 13px;border:1px solid var(--line);
+  border-radius:12px;background:var(--bg);cursor:pointer;min-width:0}
+.wc .w{font-weight:700;font-size:16.5px;word-break:break-word}
+.wc .g{grid-column:1;font-size:14px;color:var(--muted);transition:filter .2s;word-break:break-word}
+.wc .say{grid-row:1/span 2;grid-column:2}
+.wc:not(.show) .g{filter:blur(6px);user-select:none}
+@media (min-width:700px){.wcs{grid-template-columns:repeat(3,1fr)}}
+
+/* sections */
+.sec{margin-top:40px}
+.card.sec{margin-top:40px}
+.ltabs{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+.ltab{font:inherit;font-size:14px;font-weight:800;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);
+  color:var(--muted);cursor:pointer}
+.ltab:hover{color:var(--text)}
+.ltab[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.tline{margin-top:16px;font-size:15.5px}
+.tline b{color:var(--accent2)}
+.ptext{font-size:clamp(16.5px,2.2vw,19px);line-height:1.95;margin-top:12px;padding:18px 20px;border-radius:16px;background:var(--bg2)}
+.unk{filter:blur(5px);background:rgba(47,111,214,.14);border-radius:6px;cursor:pointer;padding:0 2px;transition:filter .2s}
+.unk.show{filter:none;background:rgba(255,184,0,.25)}
+.unk.show::after{content:attr(data-l);font-size:10px;font-weight:800;color:var(--accent2);vertical-align:super;margin-left:3px}
+.lpanel{margin-top:14px}
+.lp-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.lp-name{font-size:42px;font-weight:900;letter-spacing:-1.4px;line-height:1}
+.lp-label{font-size:17px;font-weight:800;color:var(--accent2)}
+.lp-count{margin-top:10px;font-size:14.5px;color:var(--muted)}
+.lp-count b{color:var(--text)}
+.lp-can{margin:10px 0 0;font-size:15.5px;line-height:1.65}
+.lpanel h3{margin-top:22px}
+.lp-more{margin-top:14px}
+
+.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:18px}
+.fact{border:1px solid var(--line);border-radius:16px;padding:18px;background:var(--bg)}
+.fact b{display:block;font-size:30px;font-weight:900;letter-spacing:-1px;color:var(--accent2);line-height:1.1}
+.fact p{font-size:14.5px;color:rgba(11,18,32,.84);margin-top:6px;line-height:1.55}
+.fact small{display:block;font-size:12px;color:var(--muted);margin-top:8px}
+.et h3.ch{font-size:15.5px;font-weight:800;margin-top:26px}
+.cum .lvl{grid-template-columns:44px 1fr 64px}
+
+.ghead{display:flex;justify-content:space-between;font-size:12px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:var(--muted);margin-top:18px}
+.gq{font-size:clamp(19px,3vw,23px);font-weight:800;margin-top:14px;text-align:center;text-wrap:balance}
+.gask{text-align:center;color:var(--muted);font-size:14px;margin:4px 0 14px}
+.gopts{display:grid;gap:10px}
+.gopts .opt{text-align:left;padding:14px 16px}
+.gwhy{margin-top:14px;padding:14px 16px;border-radius:14px;background:var(--bg2);font-size:14.5px;line-height:1.65}
+.gwhy .go-btn{margin-top:12px;padding:10px 22px;font-size:14.5px}
+.gend{text-align:center;padding:24px 0 6px}
+.gend b{display:block;font-size:26px;font-weight:900;letter-spacing:-.6px}
+.gend p{color:var(--muted);margin:6px 0 16px}
+.more-link{margin-top:16px;font-size:14.5px}
+.more-link a{color:var(--accent2);font-weight:700;text-decoration:none}
+
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.calc label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:700;color:var(--muted)}
+.calc select{font:inherit;font-size:15px;font-weight:700;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--text)}
+.calc .full{grid-column:1/-1}
+.calc .full span{display:flex;justify-content:space-between}
+.calc .full b{color:var(--text)}
+.calc input[type=range]{width:100%;accent-color:var(--accent)}
+.cout{margin-top:16px;font-size:16.5px;line-height:1.6;padding:16px 18px;border-radius:14px;background:rgba(47,111,214,.08);border:1px solid rgba(47,111,214,.25)}
+.cout b{color:var(--accent2)}
+.steps.s4{grid-template-columns:repeat(2,1fr)}
+.step small{display:block;font-size:12px;color:var(--muted);margin-top:8px}
+.et .faq{margin-top:40px}
+@media (max-width:640px){
+  .facts,.steps.s4{grid-template-columns:1fr}
+  .calc{grid-template-columns:1fr}
+  .ptext{padding:14px 16px}
+}
+.et .ractions{margin-top:18px}
+.et .ractions .go-btn{margin-top:0}
+.et .test{max-width:680px}
+.et .sec,.et .faq{max-width:780px;margin-left:auto;margin-right:auto}
+.et .cta .free{font-size:15px;line-height:1.6;max-width:620px;margin:14px auto 0}
+:lang(ja) h1,:lang(ja) h2,:lang(ja) .gq{word-break:auto-phrase}
+.et [id]{scroll-margin-top:76px}

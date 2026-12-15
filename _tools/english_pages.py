@@ -32,11 +32,16 @@ def _content_dir():
         if os.path.isdir(c):
             return c
         d = os.path.dirname(d)
+    c = os.path.expanduser("~/Desktop/vocabswiper-content/carousels")  # from a worktree elsewhere
+    if os.path.isdir(c):
+        return c
     raise SystemExit("vocabswiper-content/carousels not found")
 
 
 LOC = {
     "pt": dict(code="pt-BR", dir="pt-br", hub="ingles", store_tag="ptbr",
+               test=("teste-de-vocabulario", "Teste de vocabulário em inglês",
+                     "descubra seu nível (A1 a C2) e quantas palavras você sabe. 36 perguntas, uns 4 minutos."),
                hub_title="Aulas de inglês grátis: palavras, expressões e erros comuns",
                hub_desc="Listas curtas de inglês pra quem fala português: palavras do trabalho e de viagem, phrasal verbs, falsos cognatos e os erros mais comuns, cada uma com frases de exemplo.",
                hub_h1="Inglês pra quem fala português",
@@ -219,6 +224,14 @@ def localise(s, L, H):
     return s
 
 
+def test_line(L, up):
+    """The vocabulary level test (english_test_pages.py), where the language has one."""
+    if "test" not in L:
+        return ""
+    slug, title, desc = L["test"]
+    return f'<a class="testlink" href="{up}{slug}/"><b>{esc(title)}</b>: {esc(desc)}</a>'
+
+
 def alternates(paths):
     return "".join(f'<link rel="alternate" hreflang="{LOC[k]["code"]}" href="{SITE}/{p}">' for k, p in paths.items())
 
@@ -258,7 +271,7 @@ def lesson(k, spec, meta, others, alt, H):
 
 <nav class="more" aria-label="{L['more']}">
   <h2>{L['more']}</h2>
-  <div class="related">{more}</div>
+  <div class="related">{more}</div>{test_line(L, "../")}
   <p style="margin-top:18px"><a class="all" href="../">{L['all']}</a></p>
 </nav>
 </main>
@@ -283,7 +296,7 @@ def hub(k, items, H):
   <h1>{L['hub_h1']}</h1>
   <p class="lede">{L['hub_lede']}</p>
 </header>
-<section class="card">
+{test_line(L, "")}<section class="card">
   <ul style="list-style:none;display:grid;gap:16px;margin-top:6px">{links}</ul>
 </section>
 <section class="cta">
