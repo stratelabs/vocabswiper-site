@@ -1,0 +1,789 @@
+{
+ "k": "ja",
+ "code": "ja",
+ "path": "ja/",
+ "dir": "ltr",
+ "endonym": "日本語",
+ "store_tag": "ja",
+ "own_clip": "jp",
+ "english": "英語",
+ "caption_en": true,
+ "text": [
+  [
+   "<title>Vocab Swiper: Learn Languages with Short Videos &amp; Flashcards</title>",
+   "<title>Vocab Swiper：英語 動画 学習アプリ｜本物の動画で英語を学ぶ</title>"
+  ],
+  [
+   "Scroll short videos in the language you're learning, tap any word in the captions to see what it means, then swipe flashcards to remember it. 56 languages. Free on iPhone and Android.",
+   "本物の動画で英語を学べます。わからない単語をタップすると日本語の意味がわかり、そのまま単語カードに保存できます。iPhoneとAndroidで無料。"
+  ],
+  [
+   "Vocab Swiper: Learn a language by watching videos",
+   "Vocab Swiper：本物の動画で英語を学ぶ"
+  ],
+  [
+   "Short videos in the language you're learning, captions you can tap word by word, and flashcards that make it stick.",
+   "英語の短い動画、1語ずつタップできる字幕、しっかり覚えられる単語カードがそろっています。"
+  ],
+  [
+   "<nav aria-label=\"Main\">",
+   "<nav aria-label=\"メイン\">"
+  ],
+  [
+   ">Features</a>",
+   ">機能</a>"
+  ],
+  [
+   "<a href=\"#pro\">Free vs Pro</a>",
+   "<a href=\"#pro\">無料版とPro</a>"
+  ],
+  [
+   "<a href=\"#languages\">Languages</a>",
+   "<a href=\"#languages\">言語</a>"
+  ],
+  [
+   "<a href=\"#faq\">FAQ</a>",
+   "<a href=\"#faq\">よくある質問</a>"
+  ],
+  [
+   ">Get the app</a>",
+   ">アプリを入手</a>"
+  ],
+  [
+   "<h1>Learn a language by watching videos</h1>",
+   "<h1>本物の動画で英語を学ぶ</h1>"
+  ],
+  [
+   "Real short videos in the language you're learning. Tap any word to see what it means.",
+   "わからない単語をタップすると、日本語の意味がわかります。"
+  ],
+  [
+   "aria-label=\"Download on the App Store\"",
+   "aria-label=\"App Storeからダウンロード\""
+  ],
+  [
+   "<small>DOWNLOAD ON THE</small>",
+   "<small>iPhone版</small>"
+  ],
+  [
+   "aria-label=\"Get it on Google Play\"",
+   "aria-label=\"Google Playで手に入れよう\""
+  ],
+  [
+   "<small>GET IT ON</small>",
+   "<small>Android版</small>"
+  ],
+  [
+   "Free · 56 languages · No account needed",
+   "無料 · 広告なし · 登録不要"
+  ],
+  [
+   "aria-label=\"Demo: a video with captions you can tap\"",
+   "aria-label=\"デモ：タップできる字幕つきの動画\""
+  ],
+  [
+   "aria-label=\"Sound\"",
+   "aria-label=\"音声\""
+  ],
+  [
+   "<span id=\"pill-name\">Spanish</span>",
+   "<span id=\"pill-name\">英語</span>"
+  ],
+  [
+   "<button type=\"button\" id=\"wc-add\">Add</button>",
+   "<button type=\"button\" id=\"wc-add\">保存</button>"
+  ],
+  [
+   "A real video from the feed. Tap any word.",
+   "アプリのフィードにある本物の動画です。好きな単語をタップしてみてください。"
+  ],
+  [
+   "<p class=\"credit\">Video by ",
+   "<p class=\"credit\">動画："
+  ],
+  [
+   "</a> on YouTube</p>",
+   "</a>（YouTube）</p>"
+  ],
+  [
+   "The video feed",
+   "動画フィード"
+  ],
+  [
+   "<h2>Short videos in the language you're learning</h2>",
+   "<h2>学んでいる言語の短い動画</h2>"
+  ],
+  [
+   "Real people talking at real speed",
+   "ふつうの速さで話す、本物の人たち"
+  ],
+  [
+   "Every video checked to be in your language",
+   "どの動画も、選んだ言語かどうか確認しています"
+  ],
+  [
+   "New videos daily in 30+ languages",
+   "30以上の言語で、毎日新しい動画"
+  ],
+  [
+   "aria-label=\"Languages with a video feed\"",
+   "aria-label=\"動画フィードのある言語\""
+  ],
+  [
+   "aria-label=\"Example captions: an English sentence with a word looked up\"",
+   "aria-label=\"字幕の例：単語を調べた英語の文\""
+  ],
+  [
+   "<b>baker</b><span>baker</span>",
+   "<b>baker</b><span>パン職人</span>"
+  ],
+  [
+   "aria-hidden=\"true\">Add</button>",
+   "aria-hidden=\"true\">保存</button>"
+  ],
+  [
+   "I've been a baker for ten years.",
+   "私はパン職人として10年働いています。"
+  ],
+  [
+   "Tappable captions",
+   "タップできる字幕"
+  ],
+  [
+   "Tap any word while you watch",
+   "見ながら、気になる単語をタップ"
+  ],
+  [
+   "Words light up as they're said",
+   "話されるのに合わせて単語が光ります"
+  ],
+  [
+   "Tap one to pause and see what it means",
+   "タップすると一時停止して、意味が表示されます"
+  ],
+  [
+   "Save it to your flashcards in one tap",
+   "ワンタップで単語カードに保存できます"
+  ],
+  [
+   "Works for Japanese, Chinese and Korean too",
+   "日本語、中国語、韓国語にも対応しています"
+  ],
+  [
+   "Vocab swiping",
+   "スワイプで単語学習"
+  ],
+  [
+   "Swipe flashcards so the words stick",
+   "単語カードをスワイプして、しっかり覚える"
+  ],
+  [
+   "Swipe right if you knew it, left if you didn't",
+   "知っていたら右、知らなかったら左にスワイプ"
+  ],
+  [
+   "Spaced repetition brings each word back just in time",
+   "間隔反復で、忘れそうなタイミングに単語が戻ってきます"
+  ],
+  [
+   "Thousands of ready-made words per language",
+   "言語ごとに数千語が最初から入っています"
+  ],
+  [
+   "More about the flashcard app →",
+   "単語帳アプリについてもっと見る（英語）→"
+  ],
+  [
+   "A quiz question: pick the picture that matches the Spanish word rey",
+   "クイズの問題：スペイン語の単語 rey に合う絵を選ぶ"
+  ],
+  [
+   "A Spanish flashcard for copa with its meaning and an example sentence",
+   "スペイン語の単語 copa の単語カード。意味と例文つき"
+  ],
+  [
+   "The dictionary: every word in the language, lighting up as you learn it",
+   "辞書：その言語のすべての単語が、覚えるたびに光ります"
+  ],
+  [
+   "<h3>Graded decks</h3><p>Levelled to JLPT, CEFR and HSK.</p>",
+   "<h3>レベル別デッキ</h3><p>JLPT、CEFR、HSKのレベルに対応しています。</p>"
+  ],
+  [
+   "<h3>Hear every word</h3><p>Audio for words and sentences.</p>",
+   "<h3>どの単語も音声つき</h3><p>単語も文も聞けます。</p>"
+  ],
+  [
+   "<h3>Spell it, type it, say it</h3><p>Harder practice as a word sticks.</p>",
+   "<h3>つづる、打つ、話す</h3><p>覚えるにつれて練習が難しくなります。</p>"
+  ],
+  [
+   "<h3>Read it in context</h3><p>Stories and sentences at your level.</p>",
+   "<h3>文脈の中で読む</h3><p>あなたのレベルの物語や文章を読めます。</p>"
+  ],
+  [
+   "<h3>Add your own words</h3><p>From a video, a lesson or a menu.</p>",
+   "<h3>自分の単語を追加</h3><p>動画、授業、メニューで出会った単語を追加できます。</p>"
+  ],
+  [
+   "<h3>Lock screen widget</h3><p>A new word through the day.</p>",
+   "<h3>ロック画面ウィジェット</h3><p>1日を通して、新しい単語が表示されます。</p>"
+  ],
+  [
+   "A chat with Kito the fox in Spanish, with a correction under the learner's message",
+   "キツネのキトとスペイン語でチャットしている画面。学習者のメッセージの下に訂正が表示されている"
+  ],
+  [
+   "Meet Kito",
+   "キトを紹介します"
+  ],
+  [
+   "Practise talking with Kito the fox",
+   "キツネのキトと会話の練習"
+  ],
+  [
+   "Chat or call in the language you're learning",
+   "学んでいる言語で、チャットや通話ができます"
+  ],
+  [
+   "He fixes your mistakes as you go",
+   "間違いはその場で直してくれます"
+  ],
+  [
+   "Roleplays: order a coffee, check in at the airport",
+   "ロールプレイ：コーヒーを注文する、空港でチェックインする"
+  ],
+  [
+   "Tap any message to see what it means",
+   "メッセージをタップすると意味がわかります"
+  ],
+  [
+   "<p class=\"eyebrow\">Free vs Pro</p>",
+   "<p class=\"eyebrow\">無料版とPro</p>"
+  ],
+  [
+   "Free gets you a long way",
+   "無料版でも、しっかり学べます"
+  ],
+  [
+   "<h3>Free<small>No account needed</small></h3>",
+   "<h3>無料版<small>登録不要</small></h3>"
+  ],
+  [
+   "Every deck in all 56 languages",
+   "56言語すべてのデッキ"
+  ],
+  [
+   "<li><div>100 flashcards a day</div></li>",
+   "<li><div>1日100枚の単語カード</div></li>"
+  ],
+  [
+   "Spaced repetition, streaks and quizzes",
+   "間隔反復、連続記録、クイズ"
+  ],
+  [
+   "<li><div>Your own words</div></li>",
+   "<li><div>自分の単語</div></li>"
+  ],
+  [
+   "<small>For when you're hooked</small>",
+   "<small>もっと使いたくなったら</small>"
+  ],
+  [
+   "<li><div>Unlimited swiping</div></li>",
+   "<li><div>スワイプし放題</div></li>"
+  ],
+  [
+   "<li><div>Natural-sounding voices</div></li>",
+   "<li><div>自然な音声</div></li>"
+  ],
+  [
+   "Any word in three real sentences",
+   "どの単語も3つの実際の例文で確認"
+  ],
+  [
+   "Custom decks on any topic",
+   "どんなテーマでもオリジナルデッキを作成"
+  ],
+  [
+   "<p class=\"eyebrow\">56 languages</p>",
+   "<p class=\"eyebrow\">56言語</p>"
+  ],
+  [
+   "<h2>Pick yours</h2>",
+   "<h2>学びたい言語を選ぶ</h2>"
+  ],
+  [
+   "All 56 languages and word lists",
+   "56言語と単語リストをすべて見る（英語）"
+  ],
+  [
+   "How the flashcards work",
+   "単語カードのしくみ（英語）"
+  ],
+  [
+   "Vocab Swiper vs Quizlet",
+   "Vocab SwiperとQuizletの比較（英語）"
+  ],
+  [
+   "<li><a href=\"privacy/\">Privacy</a></li>",
+   "<li><a href=\"privacy/\">プライバシー（英語）</a></li>"
+  ],
+  [
+   "<h2>Questions</h2>",
+   "<h2>よくある質問</h2>"
+  ],
+  [
+   "alt=\"Vocab Swiper app icon\"",
+   "alt=\"Vocab Swiperのアプリアイコン\""
+  ],
+  [
+   "Learn your first word in a minute",
+   "最初の1語を1分で覚えよう"
+  ],
+  [
+   "<p>Free on iPhone and Android.</p>",
+   "<p>iPhoneとAndroidで無料。</p>"
+  ],
+  [
+   "Free to download · Pro unlocks premium voices and more",
+   "ダウンロードは無料 · Proでプレミアム音声などが使えます"
+  ],
+  [
+   "aria-label=\"Languages\"><b>Learn a language</b>",
+   "aria-label=\"言語\"><b>言語を学ぶ</b>"
+  ],
+  [
+   "<a href=\"flashcards/\">Flashcard app</a>",
+   "<a href=\"flashcards/\">単語帳アプリ</a>"
+  ],
+  [
+   "<a href=\"learn/\">Languages</a>",
+   "<a href=\"learn/\">言語</a>"
+  ],
+  [
+   "<a href=\"privacy/\">Privacy</a> &nbsp;",
+   "<a href=\"privacy/\">プライバシー</a> &nbsp;"
+  ],
+  [
+   "<a href=\"terms/\">Terms</a>",
+   "<a href=\"terms/\">利用規約</a>"
+  ],
+  [
+   "<a href=\"support/\">Support</a>",
+   "<a href=\"support/\">サポート</a>"
+  ],
+  [
+   "<a href=\"affiliates/\">Earn with us</a>",
+   "<a href=\"affiliates/\">紹介プログラム</a>"
+  ],
+  [
+   "inDeck ? 'In deck' : 'Add'",
+   "inDeck ? '追加済み' : '保存'"
+  ],
+  [
+   "textContent = 'Saved'",
+   "textContent = '保存しました'"
+  ]
+ ],
+ "faq": [
+  [
+   "Vocab Swiperで英語を学べますか？",
+   "はい。フィードには、英語を話す人たちが作った短い動画と長い動画があります。字幕の好きな単語をタップすると、日本語の意味と発音を確認して保存できます。保存した単語は単語カードとして復習でき、A1からC2までのレベルに対応しています。"
+  ],
+  [
+   "短い動画を見るだけで、本当に言語を学べますか？",
+   "短い動画なら、ふだんの速さの音声で、実際によく使われる単語を聞いて練習できます。Vocab Swiperでは字幕を1語ずつタップでき、保存した単語は覚えるまで単語カードとして何度も出てきます。"
+  ],
+  [
+   "タップできる字幕はどう使いますか？",
+   "字幕は動画の下に表示され、話されている単語が光って、その下に訳が出ます。単語をタップすると動画が一時停止して意味が表示されます。もう一度タップすると、その単語がデッキに入ります。"
+  ],
+  [
+   "どんな言語を学べますか？",
+   "単語カードのデッキは56言語に対応していて、英語、日本語、韓国語、中国語、スペイン語、フランス語、ドイツ語、イタリア語、ロシア語、アラビア語、ヒンディー語などがあります。動画フィードは30以上の言語で見られます。<a href=\"learn/\">すべての言語と単語を見る（英語）→</a>"
+  ],
+  [
+   "Vocab Swiperは無料ですか？",
+   "はい。iPhoneでもAndroidでも無料でダウンロードでき、すべてのデッキ、間隔反復、連続記録、クイズを無料で使えます。無料版では1日100枚の単語カードを学べます。任意のProプランでは、単語カードが無制限になり、自然な音声、例文、AIによる読み物（回数無制限）、好きなテーマのデッキが使えます。"
+  ],
+  [
+   "ほかの語学アプリと何が違いますか？",
+   "Vocab Swiperは、ネイティブスピーカーが作った動画から始めて、FSRSという間隔反復の単語カードで単語を定着させます。単語帳アプリからの乗り換えをお考えですか？<a href=\"compare/quizlet-alternative/\">Quizletとの比較を見る（英語）→</a>"
+  ],
+  [
+   "オフラインでも使えますか？",
+   "単語カードのデッキと復習はスマートフォンの中に入っているので、機内でも学習できます。動画、AIの例文、プレミアム音声には通信が必要です。"
+  ]
+ ],
+ "ld_desc": "本物の動画で英語を学べるアプリです。わからない単語をタップすると日本語の意味がわかり、スワイプ式の単語カードとFSRS間隔反復で覚えられます。ほかの55言語も学べます。",
+ "names": {
+  "Albanian": "アルバニア語",
+  "Amharic": "アムハラ語",
+  "Arabic": "アラビア語",
+  "Armenian": "アルメニア語",
+  "Bengali": "ベンガル語",
+  "Bulgarian": "ブルガリア語",
+  "Chinese": "中国語",
+  "Croatian": "クロアチア語",
+  "Czech": "チェコ語",
+  "Danish": "デンマーク語",
+  "Dutch": "オランダ語",
+  "Estonian": "エストニア語",
+  "Filipino": "フィリピン語",
+  "Finnish": "フィンランド語",
+  "French": "フランス語",
+  "Georgian": "ジョージア語",
+  "German": "ドイツ語",
+  "Greek": "ギリシャ語",
+  "Gujarati": "グジャラート語",
+  "Hebrew": "ヘブライ語",
+  "Hindi": "ヒンディー語",
+  "Hungarian": "ハンガリー語",
+  "Icelandic": "アイスランド語",
+  "Indonesian": "インドネシア語",
+  "Irish": "アイルランド語",
+  "Italian": "イタリア語",
+  "Japanese": "日本語",
+  "Korean": "韓国語",
+  "Latvian": "ラトビア語",
+  "Lithuanian": "リトアニア語",
+  "Malay": "マレー語",
+  "Marathi": "マラーティー語",
+  "Norwegian": "ノルウェー語",
+  "Persian": "ペルシア語",
+  "Polish": "ポーランド語",
+  "Portuguese": "ポルトガル語",
+  "Punjabi": "パンジャブ語",
+  "Romanian": "ルーマニア語",
+  "Russian": "ロシア語",
+  "Samoan": "サモア語",
+  "Serbian": "セルビア語",
+  "Slovak": "スロバキア語",
+  "Slovenian": "スロベニア語",
+  "Spanish": "スペイン語",
+  "Swahili": "スワヒリ語",
+  "Swedish": "スウェーデン語",
+  "Tamil": "タミル語",
+  "Thai": "タイ語",
+  "Turkish": "トルコ語",
+  "Ukrainian": "ウクライナ語",
+  "Urdu": "ウルドゥー語",
+  "Vietnamese": "ベトナム語",
+  "Welsh": "ウェールズ語",
+  "Yoruba": "ヨルバ語",
+  "Zulu": "ズールー語",
+  "Māori": "マオリ語"
+ },
+ "en_lines": [
+  {
+   "tr": "朝食に、カプチーノとコルネットを買いました。",
+   "w": [
+    [
+     "For",
+     "〜に、〜として"
+    ],
+    [
+     "breakfast,*",
+     "朝食"
+    ],
+    [
+     "I",
+     "私は"
+    ],
+    [
+     "grabbed",
+     "手に取った、買った"
+    ],
+    [
+     "a",
+     "1つの"
+    ],
+    [
+     "cappuccino",
+     "カプチーノ"
+    ],
+    [
+     "and*",
+     "と"
+    ],
+    [
+     "a",
+     "1つの"
+    ],
+    [
+     "cornetto.",
+     "コルネット（イタリアの菓子パン）"
+    ]
+   ]
+  },
+  {
+   "tr": "それからこのオレンジの木のそばを通ったので、1つ摘みました。",
+   "w": [
+    [
+     "Then",
+     "それから"
+    ],
+    [
+     "I",
+     "私は"
+    ],
+    [
+     "passed",
+     "通った"
+    ],
+    [
+     "by",
+     "そばを"
+    ],
+    [
+     "this*",
+     "この"
+    ],
+    [
+     "orange*",
+     "オレンジ"
+    ],
+    [
+     "tree,*",
+     "木"
+    ],
+    [
+     "so",
+     "だから"
+    ],
+    [
+     "I",
+     "私は"
+    ],
+    [
+     "picked",
+     "摘んだ"
+    ],
+    [
+     "one,",
+     "1つ"
+    ]
+   ]
+  },
+  {
+   "tr": "でも、中身が少し変でした。",
+   "w": [
+    [
+     "but*",
+     "でも"
+    ],
+    [
+     "it",
+     "それ（オレンジ）"
+    ],
+    [
+     "looked",
+     "〜に見えた"
+    ],
+    [
+     "a",
+     "ちょっと"
+    ],
+    [
+     "little",
+     "少し"
+    ],
+    [
+     "weird",
+     "変な"
+    ],
+    [
+     "on",
+     "〜の"
+    ],
+    [
+     "the",
+     "その"
+    ],
+    [
+     "inside,",
+     "中身"
+    ]
+   ]
+  },
+  {
+   "tr": "だから歩き続けて、しぼりたてのザクロジュースが飲める店を見つけました。",
+   "w": [
+    [
+     "so",
+     "だから"
+    ],
+    [
+     "I",
+     "私は"
+    ],
+    [
+     "kept",
+     "〜し続けた"
+    ],
+    [
+     "walking*",
+     "歩くこと"
+    ],
+    [
+     "and",
+     "そして"
+    ],
+    [
+     "found*",
+     "見つけた"
+    ],
+    [
+     "this",
+     "この"
+    ],
+    [
+     "place*",
+     "場所、店"
+    ],
+    [
+     "to",
+     "〜するための"
+    ],
+    [
+     "get",
+     "手に入れる、飲む"
+    ],
+    [
+     "fresh*",
+     "新鮮な、しぼりたての"
+    ],
+    [
+     "pomegranate",
+     "ザクロ"
+    ],
+    [
+     "juice,*",
+     "ジュース"
+    ]
+   ]
+  }
+ ],
+ "lines": {
+  "I want you to tell me three sources of energy.": "エネルギー源を3つ教えてほしいのですが。",
+  "Three sources of energy. Uh, you got me there.": "エネルギー源を3つですか。うーん、これは参りました。",
+  "And what's that, so fast?": "それは何ですか、そんなに速くて。",
+  "Tell me three sources of energy.": "エネルギー源を3つ教えてください。",
+  "And at home, my parents speak English to each other.": "家では、両親は英語で話します。",
+  "We speak French between brothers and sisters.": "きょうだいの間ではフランス語を話します。",
+  "We speak Swedish to my mum.": "母にはスウェーデン語で話します。",
+  "We don't speak to my dad.": "父とは話しません。",
+  "What nagging do you hate hearing at Chuseok?": "チュソクに言われたくない小言は何ですか。",
+  "Are you dating? When will you get a boyfriend?": "付き合ってる人はいる？ いつ彼氏ができるの？",
+  "Got a girlfriend yet?": "彼女はまだできないの？",
+  "When are you going to date?": "いつ恋愛するの？",
+  "As you can see, people here are so hot": "ご覧のとおり、ここの人たちはとても暑くて",
+  "that they've started speaking \"sweaty German\".": "「汗だくのドイツ語」を話し始めています。",
+  "What else do you call a heatwave?": "ほかに、熱波をどう呼びますか。",
+  "No idea.": "さあ、わかりません。"
+ },
+ "mean": {
+  "I": "私",
+  "I want": "私は〜したい",
+  "that": "〜ということ",
+  "you": "あなた",
+  "me": "私に",
+  "tell (after \"quiero que\")": "教える（quiero que の後）",
+  "three": "3つ",
+  "sources": "源",
+  "of": "〜の",
+  "energy": "エネルギー",
+  "uh": "えーと",
+  "me, myself": "私",
+  "I got burned": "やられた",
+  "there": "そこで",
+  "and": "と",
+  "what": "何",
+  "is": "です",
+  "so": "そんなに",
+  "fast": "速い",
+  "tell me": "教えて",
+  "my": "私の",
+  "parents": "両親",
+  "at home": "家では",
+  "they": "彼ら",
+  "speak": "話す",
+  "English": "英語",
+  "between": "〜の間",
+  "them": "彼ら",
+  "us": "私たち",
+  "we (everyday)": "私たち（ふだん使い）",
+  "French": "フランス語",
+  "brothers": "兄弟",
+  "sisters": "姉妹",
+  "Swedish": "スウェーデン語",
+  "to": "〜に",
+  "mother": "母",
+  "not": "〜ない",
+  "father": "父",
+  "as": "〜のとおり",
+  "you (formal)": "あなた（丁寧）",
+  "see": "見る",
+  "the": "その",
+  "people": "人々",
+  "here": "ここ",
+  "hot": "暑い",
+  "start": "始める",
+  "a pun: schwitzen (to sweat) + Swiss German": "言葉遊び：schwitzen（汗をかく）＋スイスドイツ語",
+  "how": "どう",
+  "calls": "呼ぶ",
+  "one, you": "人は、あなたは",
+  "a": "1つの",
+  "heatwave": "熱波",
+  "else": "ほかに",
+  "no": "なし",
+  "idea": "考え",
+  "when": "いつ",
+  "Chuseok, the harvest holiday": "チュソク（韓国の秋の祝日）",
+  "at the time of": "〜のとき",
+  "hearing": "聞くこと",
+  "hated, unwanted": "言われたくない",
+  "nagging": "小言",
+  "if there is": "あれば",
+  "are you dating?": "付き合ってる？",
+  "boyfriend": "彼氏",
+  "will you make": "作る（できる）",
+  "girlfriend": "彼女",
+  "got one?": "できた？",
+  "dating": "恋愛",
+  "will you do": "するの"
+ },
+ "mean_at": [
+  [
+   "eso",
+   "that",
+   "それ"
+  ],
+  [
+   "ist",
+   "is",
+   "です、ある"
+  ],
+  [
+   "parlent",
+   "speak",
+   "話す"
+  ],
+  [
+   "ma",
+   "my",
+   "私の"
+  ],
+  [
+   "mon",
+   "my",
+   "私の"
+  ],
+  [
+   "zu",
+   "to",
+   "〜へ、〜に"
+  ]
+ ]
+}

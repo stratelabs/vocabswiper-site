@@ -1,0 +1,192 @@
+{
+  "deck": "tl",
+  "code": "tl",
+  "dir": "ltr",
+  "folder": "tl",
+  "hub": "ingles",
+  "home": true,
+  "store_tag": "tl",
+  "ui": {
+    "get": "Kunin ang app",
+    "badge": [
+      [
+        "Download on the App Store",
+        "I-download sa App Store"
+      ],
+      [
+        "DOWNLOAD ON THE",
+        "I-DOWNLOAD SA"
+      ],
+      [
+        "Get it on Google Play",
+        "Kunin ito sa Google Play"
+      ],
+      [
+        "GET IT ON",
+        "KUNIN ITO SA"
+      ]
+    ],
+    "foot": [
+      [
+        "Flashcard app",
+        "Flashcard app"
+      ],
+      [
+        "Languages",
+        "Mga wika"
+      ],
+      [
+        "Privacy",
+        "Privacy"
+      ],
+      [
+        "Support",
+        "Suporta"
+      ]
+    ]
+  },
+  "common": {
+    "slug": "1000-english-words-na-pinakaginagamit",
+    "title": "1000 Pinakaginagamit na English Words (may Tagalog)",
+    "desc": "Ang 1000 English words na pinakamadalas sabihin sa pelikula at TV show, in order, may pronunciation, Tagalog na kahulugan at level mula A1 hanggang C2.",
+    "h1": "Ang 1000 pinakaginagamit na English words",
+    "lede": "Sa order kung gaano kadalas sabihin sa mga pelikula at TV show, bawat isa may pronunciation, kahulugan at level. I-tap ang speaker para marinig.",
+    "home": "Home",
+    "hub_crumb": "Ingles",
+    "crumb": "1000 pinakaginagamit na words",
+    "facts": [
+      [
+        "{p100}%",
+        "ng mga salitang sinasabi sa mga pelikula at TV show ay kabilang sa unang 100 words sa listahang ito."
+      ],
+      [
+        "{p1000}%",
+        "ay kabilang sa 1000 words na ito. Aralin muna ang mga ito at maiintindihan mo na ang malaking bahagi ng pang-araw-araw na English."
+      ],
+      [
+        "10,000+",
+        "English words sa Vocab Swiper deck, mula A1 hanggang C2, para sa susunod na hakbang kapag alam mo na ang mga ito."
+      ]
+    ],
+    "hide": "Itago ang mga kahulugan at subukan ang sarili",
+    "tap": "Kapag nakatago ang mga kahulugan, mag-tap ng isa para i-check.",
+    "jump": "Pumunta sa",
+    "col_word": "Word",
+    "col_ipa": "Pronunciation",
+    "col_mean": "Kahulugan",
+    "col_level": "Level",
+    "hear": "Pakinggan",
+    "how_h": "Paano aralin ang mga words na ito",
+    "how": [
+      [
+        "Aralin ayon sa order",
+        "Nagsisimula ang listahan sa mga words na pinakamadalas mong marinig. Ang unang 100 ay mga {p100}% ng lahat ng sinasabi, kaya ito ang pinakamabilis magkaroon ng resulta."
+      ],
+      [
+        "Subukan ang sarili bago tumingin",
+        "Itago ang mga kahulugan, basahin ang bawat word at sabihin kung ano ang ibig sabihin bago mag-check. Mas tumatatak ang word kapag hinugot mo sa memorya kaysa kapag binasa mo ulit."
+      ],
+      [
+        "Pakinggan sa totoong mga sentence",
+        "Mas madaling tandaan ang word na narinig mo sa totoong sentence. Ipinapakita ng maiikling video na may caption ang bawat word nang maraming beses, may context."
+      ]
+    ],
+    "faq_h": "Mga tanong",
+    "faq": [
+      [
+        "Ano ang mga pinakaginagamit na words sa English?",
+        "Ang mga pinakaginagamit na English words ay maiikli at pang-araw-araw: you, the, to, it, and, of, is, in. Inayos ng listahang ito ang mga ito ayon sa kung gaano kadalas sabihin sa mga pelikula at TV show, kaya sinasalamin nito ang sinasalitang English."
+      ],
+      [
+        "Ilang English words ang kailangan kong malaman?",
+        "Ang unang 1000 words sa listahang ito ay mga {p1000}% ng mga salitang sinasabi sa mga pelikula at TV show. Para maintindihan ang karamihan ng usapan, kailangan mo ng ilang libo. Ayon sa mga mananaliksik, 6,000 hanggang 7,000 word families ang kailangan para sa pelikula at usapan (Nation, 2006)."
+      ],
+      [
+        "Paano ginawa ang listahang ito?",
+        "Galing ang mga words sa Vocab Swiper English deck, ang parehong 10,000+ words na itinuturo ng app. Nakaayos ang mga ito ayon sa kung gaano kadalas sabihin ang bawat isa sa mga subtitle ng pelikula at TV show. Hindi isinama ang mga phrase na may hyphen, mga pangalan at sound label tulad ng [tawa]."
+      ],
+      [
+        "Paano matutunan nang mabilis ang mga words na ito?",
+        "Aralin ang ilan bawat araw at subukan ang sarili sa halip na magbasa ulit. Ipinapakita ng Vocab Swiper app ang mga English words sa maiikling video na may caption na pwedeng i-tap, tapos ibinabalik ang mga ito bilang flashcard bago mo makalimutan."
+      ]
+    ],
+    "cta_h": "Aralin ang mga words na ito gamit ang Vocab Swiper",
+    "cta_p": "Manood ng maiikling video sa English, i-tap ang word na hindi mo alam, at i-swipe ang mga flashcard para tandaan ito. Libre sa iPhone at Android.",
+    "more_h": "Mas marami pang libreng English practice",
+    "lessons": "Mga aralin sa English: words, phrasal verbs at idioms",
+    "home_link": "",
+    "credit": "Words, pronunciation at levels: Vocab Swiper English deck. Order: kung gaano kadalas sabihin ang bawat word sa mga subtitle ng pelikula at TV show."
+  },
+  "en_lessons": {
+    "crumbs": [
+      "Home",
+      "English"
+    ],
+    "hub_title": "Libreng English lessons: salita, parirala, karaniwang mali",
+    "hub_desc": "Maiikling listahan ng English para sa mga Pilipino: mga salita para sa trabaho at biyahe, phrasal verbs, idioms at karaniwang mali, may example sentences.",
+    "hub_h1": "English para sa mga Pilipino",
+    "hub_lede": "Maiikling listahan, bawat salita may example sentence sa English. I-tap ang speaker para marinig.",
+    "hear": "Pakinggan",
+    "mean": "Kahulugan sa simpleng English:",
+    "wrong": "Mali",
+    "right": "Tama",
+    "cta_h": "Matuto ng English gamit ang totoong videos",
+    "cta_p": "I-tap ang salitang hindi mo alam at tingnan ang kahulugan nito sa Tagalog. Bawat salitang sine-save mo ay babalik bilang flashcard. Libre, walang ads at hindi kailangan ng account.",
+    "more": "Iba pang English lists",
+    "all": "Lahat ng English lists →",
+    "test": [
+      "English vocabulary test",
+      "alamin ang level mo (A1 hanggang C2) at kung ilang salita ang alam mo. 36 na tanong, mga 4 na minuto."
+    ],
+    "lessons": {
+      "job-interview-en": [
+        "english-words-job-interview",
+        "8 English words para sa job interview",
+        "Mga English word na maririnig mo sa job interview, tulad ng hire, skills at salary, may example sentence ang bawat isa.",
+        "Pag-aralan ito bago ka pumasok. May kahulugan at example sentence ang bawat salita."
+      ],
+      "phrasal-verbs-daily-en": [
+        "phrasal-verbs-araw-araw",
+        "8 phrasal verbs na naririnig mo araw-araw",
+        "Wake up, give up, find out, hang out: ang pinakakaraniwang phrasal verbs sa English, may kahulugan at example sentences.",
+        "Ang verb at isang maliit na salita ay nagiging bagong kahulugan. Lumalabas ang mga ito sa bawat usapan."
+      ],
+      "airport-en": [
+        "english-sa-airport",
+        "8 English words para sa airport",
+        "Check in, boarding pass, gate, delay: ang English na kailangan mo sa airport, may example sentences.",
+        "Mula check-in hanggang gate. May kasamang pangungusap ang bawat salita na magagamit mo sa biyahe."
+      ],
+      "ordering-food-en": [
+        "pag-order-ng-pagkain-sa-english",
+        "8 English phrases sa pag-order ng pagkain",
+        "A table for two, menu, the bill: mga English phrase sa pag-order ng pagkain sa restaurant, may mga halimbawa.",
+        "Mula pagdating hanggang pagbabayad ng bill. Maiikling parirala na magagamit mo sa restaurant ngayon."
+      ],
+      "idioms-1-en": [
+        "english-idioms-meaning",
+        "8 English idioms at ang ibig sabihin ng mga ito",
+        "A piece of cake, break the ice at iba pang English idioms, may kahulugan at example sentence.",
+        "Mga expression na lagi nang ginagamit ng native speakers. Kapag isinalin nang salita por salita, walang saysay."
+      ],
+      "uk-vs-us-en": [
+        "british-vs-american-english",
+        "8 salitang iba sa British at American English",
+        "Flat o apartment, lift o elevator: mga salitang magkaiba sa British at American English, may mga halimbawa.",
+        "Iisang bagay na may dalawang pangalan. Alamin kung alin ang gamit sa UK at alin sa US."
+      ],
+      "say-or-tell-en": [
+        "say-o-tell",
+        "Say o tell? 6 na mali na dapat mong tigilan",
+        "Kailan gagamitin ang say at kailan ang tell sa English: 6 na karaniwang mali, bawat isa may tamang pangungusap.",
+        "Sa Tagalog, iisang salita ang “sabihin” para sa dalawa, pero magkaiba ang gamit ng say at tell sa English. Kasya sa isang linya ang rule."
+      ],
+      "since-for-ago-en": [
+        "since-for-ago",
+        "Since, for o ago? 6 na mali na dapat ayusin",
+        "Paano gamitin ang since, for at ago sa English: 6 na karaniwang mali, bawat isa may tamang pangungusap.",
+        "Madalas magkahalo ang tatlong salitang ito. May sariling rule ang bawat isa, at madali itong tandaan."
+      ]
+    }
+  }
+}

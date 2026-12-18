@@ -8,6 +8,12 @@ changes:
     python3 _tools/learn_pages.py                       # decks next door
     python3 _tools/learn_pages.py --decks path/to/decks
 
+It also writes the word lists, the English lessons, the English tests and the
+homepage in each app language (see the modules main() imports). Commit
+_tools/sitemap_state.json with the pages: it keeps each page's lastmod at the
+day it last changed. Once a push is live, run _tools/indexnow.py to tell Bing,
+Yandex and Naver what changed.
+
 Reads ../vocabswiper_ios/decks/words_<code>_en.json,
 ../vocabswiper_ios/assets/languages.json and the core words in
 ../vocabswiper_ios/assets/words.json by default.
@@ -266,6 +272,9 @@ def lang_page(lang, all_langs):
         + (f'<span class="r">{esc(r)}</span>' if r and r.lower() != w.lower() else "")
         + f'<span class="g">{esc(g)}</span></li>' for w, r, g in words)
     first_level = lv[0][0] if lv else ""
+    wp = WORD_PAGES.get(lang["slug"])
+    words_link = (f'<a class="testlink" href="{wp[0].split("/")[-2]}/"><b>{esc(wp[1])}</b>, in order, '
+                  f'each with its English meaning and level →</a>' if wp else "")
     others = [o for o in all_langs if o["code"] != code]
     others = sorted(others, key=lambda o: -len(o["rows"]))[:10]
     other_html = "".join(f'<a href="../{o["slug"]}/">{esc(o["name"])}</a>' for o in others)
@@ -293,6 +302,7 @@ def lang_page(lang, all_langs):
   <h2>Start with these {len(words)} {esc(name)} words</h2>
   <p class="sub">Some of the most common {esc(first_level)} words in the deck. In the app, each one is a card you recall, hear and practise.</p>
   <ul class="words">{word_html}</ul>
+  {words_link}
 </section>
 
 
@@ -678,6 +688,9 @@ def test_page(lang):
 
 
 ALL_LANGS = []  # set in main(); every page's footer links them all
+WORD_PAGES = {}  # lang slug -> (path, label) of its most-common-words page, from learn_words.py
+ENGLISH_WORDS = "english/1000-most-common-words/"  # the English list (common_words.py, l10n/en.json)
+ENGLISH_LISTS = 48  # how many languages explain it; set in main()
 TOPIC_LINKS = {}  # lang slug -> [(topic slug, label)], from topic_pages.py
 TOPIC_PATHS = []  # sitemap entries for the topic pages
 
@@ -734,6 +747,7 @@ def hub_page(all_langs):
   <p class="lede">Every language has its own graded deck of real words, with native audio and spaced repetition. Pick one to see its words and levels.</p>
 </header>
 <div class="grid">{cards}</div>
+<a class="testlink" href="../{ENGLISH_WORDS}"><b>Learning English?</b> The 1000 most common English words, with meanings in {ENGLISH_LISTS} languages →</a>
 <section class="cta">
   <h2>All {len(all_langs)} languages are in one app</h2>
   {BADGE.format(store=APP_STORE, play=PLAY_STORE)}
@@ -744,9 +758,14 @@ def hub_page(all_langs):
     return "".join(out)
 
 
-def sitemap(all_langs):
+SITEMAP_STATE = os.path.join(HERE, "sitemap_state.json")
+
+
+def sitemap(all_langs, homes):
+    """Every page, each with the date its content last changed (kept in sitemap_state.json), so
+    lastmod only moves when a page does and search engines can trust it."""
     today = date.today().isoformat()
-    urls = ["", "pt-br/", "es/", "learn/", "support/", "privacy/"] + [f"learn/{l['slug']}/" for l in all_langs]
+    urls = ["", *homes, "learn/", "support/", "privacy/", "affiliates/"] + [f"learn/{l['slug']}/" for l in all_langs]
     for l in all_langs:
         if l["code"] in LEVEL_PAGES:
             tags = SCALES.get(l["code"], CEFR)[1]
@@ -754,7 +773,21 @@ def sitemap(all_langs):
                      if any(t in r.get("tags", []) for r in listed(l))]
             urls.append(f"learn/{l['slug']}/{SCALES.get(l['code'], CEFR)[0].lower()}-test/")
     urls += TOPIC_PATHS
-    body = "".join(f"  <url><loc>{SITE}/{u}</loc><lastmod>{today}</lastmod></url>\n" for u in urls)
+    import hashlib
+    state = json.load(open(SITEMAP_STATE, encoding="utf-8")) if os.path.exists(SITEMAP_STATE) else {}
+    seen, new_state, body = set(), {}, []
+    for u in urls:
+        if u in seen:
+            continue
+        seen.add(u)
+        f = os.path.join(ROOT, u, "index.html")
+        h = hashlib.sha1(open(f, "rb").read()).hexdigest() if os.path.exists(f) else ""
+        old = state.get(u)
+        day = old[1] if old and old[0] == h else today
+        new_state[u] = [h, day]
+        body.append(f"  <url><loc>{SITE}/{u}</loc><lastmod>{day}</lastmod></url>\n")
+    json.dump(new_state, open(SITEMAP_STATE, "w", encoding="utf-8"), indent=0, sort_keys=True)
+    body = "".join(body)
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + body + "</urlset>\n")
 
@@ -780,6 +813,15 @@ def main():
     TOPIC_PATHS += english_pages.write_all(dict(english_pages.helpers()))
     import english_test_pages  # /pt-br/ingles/teste-de-vocabulario/ and /ja/eigo/tango-test/
     TOPIC_PATHS += english_test_pages.write_all(dict(english_pages.helpers()))
+    import common_words  # the 1000 most common English words, explained in each language (after the lessons it links)
+    TOPIC_PATHS += common_words.write_all(dict(english_pages.helpers(), foot_langs=foot_langs, ALL_LANGS=langs))
+    global WORD_PAGES, ENGLISH_LISTS
+    ENGLISH_LISTS = len(common_words.languages()) - 1
+    import learn_words  # /learn/<lang>/1000-most-common-words/, linked from each language page
+    WORD_PAGES = learn_words.write_all(langs, a.decks, dict(
+        english_pages.helpers(), SCALES=SCALES, CEFR=CEFR, RTL=RTL, SPEECH_LANG=SPEECH_LANG, LEVEL_PAGES=LEVEL_PAGES,
+        level_slug=level_slug, foot_langs=foot_langs, ALL_LANGS=langs))
+    TOPIC_PATHS += [p for p, _ in WORD_PAGES.values()]
     os.makedirs(os.path.join(ROOT, "learn"), exist_ok=True)
     for l in langs:
         d = os.path.join(ROOT, "learn", l["slug"])
@@ -793,9 +835,11 @@ def main():
             os.makedirs(tdir, exist_ok=True)
             open(os.path.join(tdir, "index.html"), "w", encoding="utf-8").write(test_page(l))
     open(os.path.join(ROOT, "learn", "index.html"), "w", encoding="utf-8").write(hub_page(langs))
-    open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8").write(sitemap(langs))
     stamp_hand_pages(langs)
-    print(f"{len(langs)} language pages, {len(TOPIC_PATHS)} topic pages, hub and sitemap written")
+    import home_l10n  # the homepage in every app language, from index.html as it now stands
+    homes = home_l10n.build_all()
+    open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8").write(sitemap(langs, homes))
+    print(f"{len(langs)} language pages, {len(TOPIC_PATHS)} topic pages, {len(homes)} homepages, hub and sitemap written")
 
 
 if __name__ == "__main__":

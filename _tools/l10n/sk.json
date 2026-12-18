@@ -1,0 +1,120 @@
+{
+ "deck": "sk",
+ "code": "sk",
+ "dir": "ltr",
+ "folder": "sk",
+ "hub": "",
+ "home": false,
+ "store_tag": "sk",
+ "ui": {
+  "get": "Stiahnuť aplikáciu",
+  "badge": [
+   [
+    "Download on the App Store",
+    "Stiahnuť z App Store"
+   ],
+   [
+    "DOWNLOAD ON THE",
+    "STIAHNUŤ Z"
+   ],
+   [
+    "Get it on Google Play",
+    "Stiahnuť z Google Play"
+   ],
+   [
+    "GET IT ON",
+    "STIAHNUŤ Z"
+   ]
+  ],
+  "foot": [
+   [
+    "Flashcard app",
+    "Aplikácia s kartičkami"
+   ],
+   [
+    "Languages",
+    "Jazyky"
+   ],
+   [
+    "Privacy",
+    "Súkromie"
+   ],
+   [
+    "Support",
+    "Podpora"
+   ]
+  ]
+ },
+ "common": {
+  "slug": "najcastejsie-anglicke-slovicka",
+  "title": "1000 najčastejších anglických slovíčok (s prekladom)",
+  "desc": "1000 anglických slov, ktoré sa najčastejšie hovoria vo filmoch a seriáloch, v poradí, s výslovnosťou, prekladom do slovenčiny a úrovňou od A1 do C2.",
+  "h1": "1000 najčastejších anglických slovíčok",
+  "lede": "V poradí, v akom odznievajú vo filmoch a seriáloch, každé s výslovnosťou, prekladom a úrovňou. Klepni na reproduktor a započuješ slovo.",
+  "home": "Domov",
+  "hub_crumb": "",
+  "crumb": "1000 najčastejších slov",
+  "facts": [
+   [
+    "{p100} %",
+    "slov, ktoré odznejú vo filmoch a seriáloch, patrí medzi prvých 100 slov tohto zoznamu."
+   ],
+   [
+    "{p1000} %",
+    "patrí medzi týchto 1000 slov. Nauč sa ich ako prvé a budeš rozumieť veľkej časti bežnej angličtiny."
+   ],
+   [
+    "10 000+",
+    "anglických slov v balíku Vocab Swiper, od A1 do C2, s prekladom do slovenčiny."
+   ]
+  ],
+  "hide": "Skryť preklady a otestovať sa",
+  "tap": "Keď sú preklady skryté, klepnutím na slovo si ho overíš.",
+  "jump": "Prejsť na",
+  "col_word": "Slovo",
+  "col_ipa": "Výslovnosť",
+  "col_mean": "Preklad",
+  "col_level": "Úroveň",
+  "hear": "Vypočuť",
+  "how_h": "Ako sa tieto slová učiť",
+  "how": [
+   [
+    "Uč sa ich v poradí",
+    "Zoznam začína slovami, ktoré počuješ najčastejšie. Prvých 100 tvorí asi {p100} % všetkého, čo ľudia hovoria, takže sa vyplatia najrýchlejšie."
+   ],
+   [
+    "Otestuj sa skôr, než sa pozrieš",
+    "Skry preklady, prečítaj si každé slovo a povedz, čo znamená, kým si to overíš. Vybavovanie slova z pamäti ho zafixuje oveľa lepšie než ďalšie čítanie."
+   ],
+   [
+    "Počúvaj ich v skutočných vetách",
+    "Slovo, ktoré si počul v skutočnej vete, si zapamätáš ľahšie. Krátke videá s titulkami ti ukážu každé slovo veľakrát, v súvislostiach."
+   ]
+  ],
+  "faq_h": "Otázky",
+  "faq": [
+   [
+    "Aké sú najčastejšie slová v angličtine?",
+    "Najčastejšie anglické slová sú krátke a každodenné: you, the, to, it, and, of, is, in. Tento zoznam ich radí podľa toho, ako často odznievajú vo filmoch a seriáloch, takže odráža hovorenú angličtinu."
+   ],
+   [
+    "Koľko anglických slov potrebujem poznať?",
+    "Prvých 1000 slov z tohto zoznamu tvorí asi {p1000} % slov, ktoré odznejú vo filmoch a seriáloch. Na porozumenie väčšine rozhovorov potrebuješ niekoľko tisíc slov. Vedci uvádzajú 6 000 až 7 000 slovných rodín pre filmy a konverzáciu (Nation, 2006)."
+   ],
+   [
+    "Ako vznikol tento zoznam?",
+    "Slová pochádzajú z anglického balíka Vocab Swiper, teda z tých istých viac než 10 000 slov, ktoré aplikácia učí. Poradie určuje, ako často sa každé slovo objavuje v titulkoch k filmom a seriálom. Spojenia so spojovníkom, mená a popisy zvukov ako [smiech] sme vynechali."
+   ],
+   [
+    "Ako sa tieto slová naučiť rýchlo?",
+    "Uč sa každý deň niekoľko slov a testuj sa namiesto opakovaného čítania. Aplikácia Vocab Swiper ukazuje anglické slová v krátkych videách s titulkami, na ktoré môžeš klepnúť, a potom ich vracia ako kartičky tesne predtým, než by si ich zabudol."
+   ]
+  ],
+  "cta_h": "Uč sa tieto slová s Vocab Swiper",
+  "cta_p": "Pozeraj krátke videá v angličtine, klepni na slovo, ktoré nepoznáš, a potiahnutím kartičiek si ho ulož. Zadarmo pre iPhone a Android.",
+  "more_h": "Ďalšie bezplatné precvičovanie angličtiny",
+  "lessons": "",
+  "home_link": "",
+  "credit": "Slová, výslovnosť a úrovne: anglický balík Vocab Swiper. Poradie: početnosť v titulkoch k filmom a seriálom."
+ }
+}

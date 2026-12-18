@@ -1,0 +1,813 @@
+{
+ "k": "nl",
+ "code": "nl",
+ "path": "nl/",
+ "dir": "ltr",
+ "endonym": "Nederlands",
+ "store_tag": "nl",
+ "own_clip": "",
+ "english": "Engels",
+ "caption_en": true,
+ "text": [
+  [
+   "<title>Vocab Swiper: Learn Languages with Short Videos &amp; Flashcards</title>",
+   "<title>Vocab Swiper: leer Engels met echte video’s</title>"
+  ],
+  [
+   "Scroll short videos in the language you're learning, tap any word in the captions to see what it means, then swipe flashcards to remember it. 56 languages. Free on iPhone and Android.",
+   "Leer Engels met echte video’s. Tik op het woord dat je niet kent om te zien wat het in het Nederlands betekent en bewaar het als flashcard. Gratis op iPhone en Android."
+  ],
+  [
+   "Vocab Swiper: Learn a language by watching videos",
+   "Vocab Swiper: leer Engels met echte video’s"
+  ],
+  [
+   "Short videos in the language you're learning, captions you can tap word by word, and flashcards that make it stick.",
+   "Korte video’s in het Engels, ondertitels waar je woord voor woord op tikt en flashcards waardoor het blijft hangen."
+  ],
+  [
+   "<nav aria-label=\"Main\">",
+   "<nav aria-label=\"Hoofdmenu\">"
+  ],
+  [
+   ">Features</a>",
+   ">Functies</a>"
+  ],
+  [
+   "<a href=\"#pro\">Free vs Pro</a>",
+   "<a href=\"#pro\">Gratis en Pro</a>"
+  ],
+  [
+   "<a href=\"#languages\">Languages</a>",
+   "<a href=\"#languages\">Talen</a>"
+  ],
+  [
+   "<a href=\"#faq\">FAQ</a>",
+   "<a href=\"#faq\">Veelgestelde vragen</a>"
+  ],
+  [
+   ">Get the app</a>",
+   ">Download de app</a>"
+  ],
+  [
+   "<h1>Learn a language by watching videos</h1>",
+   "<h1>Leer Engels met echte video’s</h1>"
+  ],
+  [
+   "Real short videos in the language you're learning. Tap any word to see what it means.",
+   "Tik op het woord dat je niet kent en zie wat het in het Nederlands betekent."
+  ],
+  [
+   "aria-label=\"Download on the App Store\"",
+   "aria-label=\"Download in de App Store\""
+  ],
+  [
+   "<small>DOWNLOAD ON THE</small>",
+   "<small>DOWNLOAD IN DE</small>"
+  ],
+  [
+   "aria-label=\"Get it on Google Play\"",
+   "aria-label=\"Ontdek het op Google Play\""
+  ],
+  [
+   "<small>GET IT ON</small>",
+   "<small>ONTDEK HET OP</small>"
+  ],
+  [
+   "Free · 56 languages · No account needed",
+   "Gratis · Geen advertenties · Geen account nodig"
+  ],
+  [
+   "aria-label=\"Demo: a video with captions you can tap\"",
+   "aria-label=\"Demo: een video met ondertitels waar je op kunt tikken\""
+  ],
+  [
+   "aria-label=\"Sound\"",
+   "aria-label=\"Geluid\""
+  ],
+  [
+   "<span id=\"pill-name\">Spanish</span>",
+   "<span id=\"pill-name\">Engels</span>"
+  ],
+  [
+   "<button type=\"button\" id=\"wc-add\">Add</button>",
+   "<button type=\"button\" id=\"wc-add\">Toevoegen</button>"
+  ],
+  [
+   "A real video from the feed. Tap any word.",
+   "Een echte video uit de feed. Tik op een willekeurig woord."
+  ],
+  [
+   "<p class=\"credit\">Video by ",
+   "<p class=\"credit\">Video van "
+  ],
+  [
+   "</a> on YouTube</p>",
+   "</a> op YouTube</p>"
+  ],
+  [
+   "The video feed",
+   "De videofeed"
+  ],
+  [
+   "<h2>Short videos in the language you're learning</h2>",
+   "<h2>Korte video’s in de taal die je leert</h2>"
+  ],
+  [
+   "Real people talking at real speed",
+   "Echte mensen die op normaal tempo praten"
+  ],
+  [
+   "Every video checked to be in your language",
+   "Elke video is gecontroleerd op de juiste taal"
+  ],
+  [
+   "New videos daily in 30+ languages",
+   "Elke dag nieuwe video’s in meer dan 30 talen"
+  ],
+  [
+   "aria-label=\"Languages with a video feed\"",
+   "aria-label=\"Talen met een videofeed\""
+  ],
+  [
+   "aria-label=\"Example captions: an English sentence with a word looked up\"",
+   "aria-label=\"Voorbeeld van ondertitels: een Engelse zin met een opgezocht woord\""
+  ],
+  [
+   "<b>baker</b><span>baker</span>",
+   "<b>baker</b><span>bakker</span>"
+  ],
+  [
+   "aria-hidden=\"true\">Add</button>",
+   "aria-hidden=\"true\">Toevoegen</button>"
+  ],
+  [
+   "I've been a baker for ten years.",
+   "Ik ben al tien jaar bakker."
+  ],
+  [
+   "Tappable captions",
+   "Ondertitels waar je op kunt tikken"
+  ],
+  [
+   "Tap any word while you watch",
+   "Tik op elk woord terwijl je kijkt"
+  ],
+  [
+   "Words light up as they're said",
+   "Woorden lichten op terwijl ze worden gezegd"
+  ],
+  [
+   "Tap one to pause and see what it means",
+   "Tik op een woord om te pauzeren en te zien wat het betekent"
+  ],
+  [
+   "Save it to your flashcards in one tap",
+   "Bewaar het met één tik in je flashcards"
+  ],
+  [
+   "Works for Japanese, Chinese and Korean too",
+   "Werkt ook voor Japans, Chinees en Koreaans"
+  ],
+  [
+   "Vocab swiping",
+   "Vocab swiping"
+  ],
+  [
+   "Swipe flashcards so the words stick",
+   "Swipe flashcards zodat de woorden blijven hangen"
+  ],
+  [
+   "Swipe right if you knew it, left if you didn't",
+   "Swipe naar rechts als je het wist, naar links als je het niet wist"
+  ],
+  [
+   "Spaced repetition brings each word back just in time",
+   "Spaced repetition brengt elk woord net op tijd terug"
+  ],
+  [
+   "Thousands of ready-made words per language",
+   "Duizenden kant-en-klare woorden per taal"
+  ],
+  [
+   "More about the flashcard app →",
+   "Meer over de flashcard-app (in het Engels) →"
+  ],
+  [
+   "A quiz question: pick the picture that matches the Spanish word rey",
+   "Een quizvraag: kies de afbeelding die past bij het Spaanse woord rey"
+  ],
+  [
+   "A Spanish flashcard for copa with its meaning and an example sentence",
+   "Een Spaanse flashcard voor copa, met de betekenis en een voorbeeldzin"
+  ],
+  [
+   "The dictionary: every word in the language, lighting up as you learn it",
+   "Het woordenboek: alle woorden van de taal, die oplichten naarmate je ze leert"
+  ],
+  [
+   "<h3>Graded decks</h3><p>Levelled to JLPT, CEFR and HSK.</p>",
+   "<h3>Decks per niveau</h3><p>Ingedeeld volgens JLPT, CEFR en HSK.</p>"
+  ],
+  [
+   "<h3>Hear every word</h3><p>Audio for words and sentences.</p>",
+   "<h3>Hoor elk woord</h3><p>Audio bij woorden en zinnen.</p>"
+  ],
+  [
+   "<h3>Spell it, type it, say it</h3><p>Harder practice as a word sticks.</p>",
+   "<h3>Spel het, typ het, zeg het</h3><p>De oefening wordt moeilijker naarmate het woord blijft hangen.</p>"
+  ],
+  [
+   "<h3>Read it in context</h3><p>Stories and sentences at your level.</p>",
+   "<h3>Lees het in context</h3><p>Verhalen en zinnen op jouw niveau.</p>"
+  ],
+  [
+   "<h3>Add your own words</h3><p>From a video, a lesson or a menu.</p>",
+   "<h3>Voeg je eigen woorden toe</h3><p>Uit een video, een les of een menukaart.</p>"
+  ],
+  [
+   "<h3>Lock screen widget</h3><p>A new word through the day.</p>",
+   "<h3>Widget op het vergrendelscherm</h3><p>Een nieuw woord door de dag heen.</p>"
+  ],
+  [
+   "A chat with Kito the fox in Spanish, with a correction under the learner's message",
+   "Een chat met Kito de vos in het Spaans, met een verbetering onder het bericht van de leerling"
+  ],
+  [
+   "Meet Kito",
+   "Maak kennis met Kito"
+  ],
+  [
+   "Practise talking with Kito the fox",
+   "Oefen met praten met Kito de vos"
+  ],
+  [
+   "Chat or call in the language you're learning",
+   "Chat of bel in de taal die je leert"
+  ],
+  [
+   "He fixes your mistakes as you go",
+   "Hij verbetert je fouten onderweg"
+  ],
+  [
+   "Roleplays: order a coffee, check in at the airport",
+   "Rollenspellen: een koffie bestellen, inchecken op het vliegveld"
+  ],
+  [
+   "Tap any message to see what it means",
+   "Tik op een bericht om te zien wat het betekent"
+  ],
+  [
+   "<p class=\"eyebrow\">Free vs Pro</p>",
+   "<p class=\"eyebrow\">Gratis en Pro</p>"
+  ],
+  [
+   "Free gets you a long way",
+   "Met gratis kom je al een eind"
+  ],
+  [
+   "<h3>Free<small>No account needed</small></h3>",
+   "<h3>Gratis<small>Geen account nodig</small></h3>"
+  ],
+  [
+   "Every deck in all 56 languages",
+   "Alle decks in alle 56 talen"
+  ],
+  [
+   "<li><div>100 flashcards a day</div></li>",
+   "<li><div>100 flashcards per dag</div></li>"
+  ],
+  [
+   "Spaced repetition, streaks and quizzes",
+   "Spaced repetition, streaks en quizzen"
+  ],
+  [
+   "<li><div>Your own words</div></li>",
+   "<li><div>Je eigen woorden</div></li>"
+  ],
+  [
+   "<small>For when you're hooked</small>",
+   "<small>Voor als je verslaafd raakt</small>"
+  ],
+  [
+   "<li><div>Unlimited swiping</div></li>",
+   "<li><div>Onbeperkt swipen</div></li>"
+  ],
+  [
+   "<li><div>Natural-sounding voices</div></li>",
+   "<li><div>Natuurlijk klinkende stemmen</div></li>"
+  ],
+  [
+   "Any word in three real sentences",
+   "Elk woord in drie echte zinnen"
+  ],
+  [
+   "Custom decks on any topic",
+   "Eigen decks over elk onderwerp"
+  ],
+  [
+   "<p class=\"eyebrow\">56 languages</p>",
+   "<p class=\"eyebrow\">56 talen</p>"
+  ],
+  [
+   "<h2>Pick yours</h2>",
+   "<h2>Kies de jouwe</h2>"
+  ],
+  [
+   "All 56 languages and word lists",
+   "Alle 56 talen en woordenlijsten (in het Engels)"
+  ],
+  [
+   "How the flashcards work",
+   "Hoe de flashcards werken (in het Engels)"
+  ],
+  [
+   "Vocab Swiper vs Quizlet",
+   "Vocab Swiper vs Quizlet (in het Engels)"
+  ],
+  [
+   "<li><a href=\"privacy/\">Privacy</a></li>",
+   "<li><a href=\"privacy/\">Privacy (in het Engels)</a></li>"
+  ],
+  [
+   "<h2>Questions</h2>",
+   "<h2>Vragen</h2>"
+  ],
+  [
+   "alt=\"Vocab Swiper app icon\"",
+   "alt=\"Pictogram van de Vocab Swiper-app\""
+  ],
+  [
+   "Learn your first word in a minute",
+   "Leer je eerste woord in een minuut"
+  ],
+  [
+   "<p>Free on iPhone and Android.</p>",
+   "<p>Gratis op iPhone en Android.</p>"
+  ],
+  [
+   "Free to download · Pro unlocks premium voices and more",
+   "Gratis te downloaden · Met Pro krijg je premium stemmen en meer"
+  ],
+  [
+   "aria-label=\"Languages\"><b>Learn a language</b>",
+   "aria-label=\"Talen\"><b>Leer een taal</b>"
+  ],
+  [
+   "<a href=\"flashcards/\">Flashcard app</a>",
+   "<a href=\"flashcards/\">Flashcard-app</a>"
+  ],
+  [
+   "<a href=\"learn/\">Languages</a>",
+   "<a href=\"learn/\">Talen</a>"
+  ],
+  [
+   "<a href=\"privacy/\">Privacy</a> &nbsp;",
+   "<a href=\"privacy/\">Privacy</a> &nbsp;"
+  ],
+  [
+   "<a href=\"terms/\">Terms</a>",
+   "<a href=\"terms/\">Voorwaarden</a>"
+  ],
+  [
+   "<a href=\"support/\">Support</a>",
+   "<a href=\"support/\">Hulp</a>"
+  ],
+  [
+   "<a href=\"affiliates/\">Earn with us</a>",
+   "<a href=\"affiliates/\">Verdien met ons mee</a>"
+  ],
+  [
+   "inDeck ? 'In deck' : 'Add'",
+   "inDeck ? 'In deck' : 'Toevoegen'"
+  ],
+  [
+   "textContent = 'Saved'",
+   "textContent = 'Opgeslagen'"
+  ]
+ ],
+ "faq": [
+  [
+   "Kan ik Engels leren met Vocab Swiper?",
+   "Ja. In de feed staan korte en lange video’s in het Engels, gemaakt door mensen die echt Engels spreken. Tik op een willekeurig woord in de ondertitels om te zien wat het in het Nederlands betekent, de uitspraak te horen en het te bewaren. Bewaarde woorden komen terug als flashcards, van niveau A1 tot C2."
+  ],
+  [
+   "Kun je echt een taal leren met korte video’s?",
+   "Korte video’s laten je luisteren op normaal tempo, met de woorden die mensen elke dag gebruiken. Vocab Swiper voegt ondertitels toe waar je woord voor woord op tikt, en elk woord dat je bewaart wordt een flashcard die terugkomt tot je het kent."
+  ],
+  [
+   "Hoe werken de ondertitels waar je op kunt tikken?",
+   "De ondertitels lopen onderaan elke video mee: elk woord licht op als het wordt gezegd en de vertaling verschijnt er vlak onder. Tik op een woord en de video pauzeert om de betekenis te laten zien. Nog een tik en het woord komt in je deck."
+  ],
+  [
+   "Welke talen kan ik leren?",
+   "De flashcarddecks beslaan zesenvijftig talen, waaronder Engels, Japans, Koreaans, Chinees, Spaans, Frans, Duits, Italiaans, Russisch, Arabisch en Hindi. De videofeed beslaat er meer dan dertig. <a href=\"learn/\">Bekijk alle talen en hun woorden (in het Engels) →</a>"
+  ],
+  [
+   "Is Vocab Swiper gratis?",
+   "Ja. Je downloadt de app gratis op iPhone en Android, en alle decks, spaced repetition, streaks en quizzen zijn gratis. In het gratis plan krijg je 100 flashcards per dag. Het optionele Pro-abonnement geeft onbeperkt flashcards, natuurlijk klinkende stemmen, onbeperkt voorbeeldzinnen en AI-leesstukken en eigen decks over elk onderwerp."
+  ],
+  [
+   "Wat is er anders dan bij andere taal-apps?",
+   "Vocab Swiper begint bij video’s van moedertaalsprekers en gebruikt daarna flashcards met FSRS spaced repetition, zodat de woorden blijven hangen. Kom je van een flashcard-app? <a href=\"compare/quizlet-alternative/\">Bekijk de vergelijking met Quizlet (in het Engels) →</a>"
+  ],
+  [
+   "Werkt het offline?",
+   "De flashcarddecks en je herhalingen staan op je telefoon, dus je kunt ook in het vliegtuig oefenen. Video’s, AI-voorbeeldzinnen en premium stemmen hebben een verbinding nodig."
+  ]
+ ],
+ "ld_desc": "Een app om Engels te leren met echte video’s: tik op het woord dat je niet kent om te zien wat het in het Nederlands betekent en onthoud het met flashcards om te swipen en FSRS spaced repetition. Je kunt er ook 55 andere talen mee leren.",
+ "names": {
+  "Albanian": "Albanees",
+  "Amharic": "Amhaars",
+  "Arabic": "Arabisch",
+  "Armenian": "Armeens",
+  "Bengali": "Bengaals",
+  "Bulgarian": "Bulgaars",
+  "Chinese": "Chinees",
+  "Croatian": "Kroatisch",
+  "Czech": "Tsjechisch",
+  "Danish": "Deens",
+  "Dutch": "Nederlands",
+  "Estonian": "Estisch",
+  "Filipino": "Filipijns",
+  "Finnish": "Fins",
+  "French": "Frans",
+  "Georgian": "Georgisch",
+  "German": "Duits",
+  "Greek": "Grieks",
+  "Gujarati": "Gujarati",
+  "Hebrew": "Hebreeuws",
+  "Hindi": "Hindi",
+  "Hungarian": "Hongaars",
+  "Icelandic": "IJslands",
+  "Indonesian": "Indonesisch",
+  "Irish": "Iers",
+  "Italian": "Italiaans",
+  "Japanese": "Japans",
+  "Korean": "Koreaans",
+  "Latvian": "Lets",
+  "Lithuanian": "Litouws",
+  "Malay": "Maleis",
+  "Marathi": "Marathi",
+  "Persian": "Perzisch",
+  "Polish": "Pools",
+  "Portuguese": "Portugees",
+  "Punjabi": "Punjabi",
+  "Romanian": "Roemeens",
+  "Russian": "Russisch",
+  "Samoan": "Samoaans",
+  "Serbian": "Servisch",
+  "Slovak": "Slowaaks",
+  "Slovenian": "Sloveens",
+  "Spanish": "Spaans",
+  "Swahili": "Swahili",
+  "Swedish": "Zweeds",
+  "Tamil": "Tamil",
+  "Thai": "Thai",
+  "Turkish": "Turks",
+  "Ukrainian": "Oekraïens",
+  "Urdu": "Urdu",
+  "Vietnamese": "Vietnamees",
+  "Welsh": "Welsh",
+  "Yoruba": "Yoruba",
+  "Zulu": "Zoeloe",
+  "Māori": "Maori",
+  "Norwegian": "Noors"
+ },
+ "en_lines": [
+  {
+   "tr": "Als ontbijt pakte ik een cappuccino en een cornetto.",
+   "w": [
+    [
+     "For",
+     "als, voor"
+    ],
+    [
+     "breakfast,*",
+     "ontbijt"
+    ],
+    [
+     "I",
+     "ik"
+    ],
+    [
+     "grabbed",
+     "pakte"
+    ],
+    [
+     "a",
+     "een"
+    ],
+    [
+     "cappuccino",
+     "cappuccino"
+    ],
+    [
+     "and*",
+     "en"
+    ],
+    [
+     "a",
+     "een"
+    ],
+    [
+     "cornetto.",
+     "Italiaanse croissant"
+    ]
+   ]
+  },
+  {
+   "tr": "Daarna kwam ik langs deze sinaasappelboom, dus ik plukte er een,",
+   "w": [
+    [
+     "Then",
+     "daarna"
+    ],
+    [
+     "I",
+     "ik"
+    ],
+    [
+     "passed",
+     "kwam"
+    ],
+    [
+     "by",
+     "langs"
+    ],
+    [
+     "this*",
+     "deze"
+    ],
+    [
+     "orange*",
+     "sinaasappel"
+    ],
+    [
+     "tree,*",
+     "boom"
+    ],
+    [
+     "so",
+     "dus"
+    ],
+    [
+     "I",
+     "ik"
+    ],
+    [
+     "picked",
+     "plukte"
+    ],
+    [
+     "one,",
+     "een"
+    ]
+   ]
+  },
+  {
+   "tr": "maar hij zag er van binnen een beetje raar uit,",
+   "w": [
+    [
+     "but*",
+     "maar"
+    ],
+    [
+     "it",
+     "hij (de sinaasappel)"
+    ],
+    [
+     "looked",
+     "zag eruit"
+    ],
+    [
+     "a",
+     "een"
+    ],
+    [
+     "little",
+     "beetje"
+    ],
+    [
+     "weird",
+     "raar"
+    ],
+    [
+     "on",
+     "van, op"
+    ],
+    [
+     "the",
+     "de"
+    ],
+    [
+     "inside,",
+     "binnenkant"
+    ]
+   ]
+  },
+  {
+   "tr": "dus ik liep door en vond deze plek voor verse granaatappelsap,",
+   "w": [
+    [
+     "so",
+     "dus"
+    ],
+    [
+     "I",
+     "ik"
+    ],
+    [
+     "kept",
+     "bleef"
+    ],
+    [
+     "walking*",
+     "lopen"
+    ],
+    [
+     "and",
+     "en"
+    ],
+    [
+     "found*",
+     "vond"
+    ],
+    [
+     "this",
+     "deze"
+    ],
+    [
+     "place*",
+     "plek"
+    ],
+    [
+     "to",
+     "om"
+    ],
+    [
+     "get",
+     "halen, nemen"
+    ],
+    [
+     "fresh*",
+     "vers"
+    ],
+    [
+     "pomegranate",
+     "granaatappel"
+    ],
+    [
+     "juice,*",
+     "sap"
+    ]
+   ]
+  }
+ ],
+ "lines": {
+  "I want you to tell me three sources of energy.": "Ik wil dat je me drie energiebronnen noemt.",
+  "Three sources of energy. Uh, you got me there.": "Drie energiebronnen. Eh, daar heb je me te pakken.",
+  "And what's that, so fast?": "En wat is dat, zo snel?",
+  "Tell me three sources of energy.": "Noem me drie energiebronnen.",
+  "Five of the newest street food picks in Kawagoe.": "Vijf van de nieuwste streetfoodtips in Kawagoe.",
+  "First, a place that only just opened": "Eerst een plek die net open is",
+  "with crêpes that are a hit all over Japan.": "met crêpes die in heel Japan een hit zijn.",
+  "\"Crêpe and Espresso and\".": "\"Crêpe and Espresso and\".",
+  "The one you can only get in Kawagoe…": "Die je alleen in Kawagoe kunt krijgen…",
+  "And at home, my parents speak English to each other.": "En thuis praten mijn ouders Engels met elkaar.",
+  "We speak French between brothers and sisters.": "Tussen broers en zussen praten we Frans.",
+  "We speak Swedish to my mum.": "Met mijn moeder praten we Zweeds.",
+  "We don't speak to my dad.": "Met mijn vader praten we niet.",
+  "What nagging do you hate hearing at Chuseok?": "Welk gezeur haat je te horen met Chuseok?",
+  "Are you dating? When will you get a boyfriend?": "Date je? Wanneer krijg je een vriend?",
+  "Got a girlfriend yet?": "Al een vriendin?",
+  "When are you going to date?": "Wanneer ga je daten?",
+  "As you can see, people here are so hot": "Zoals je ziet, hebben de mensen hier het zo warm",
+  "that they've started speaking \"sweaty German\".": "dat ze \"bezweet Duits\" zijn gaan praten.",
+  "What else do you call a heatwave?": "Hoe noem je een hittegolf nog meer?",
+  "No idea.": "Geen idee."
+ },
+ "mean": {
+  "I": "ik",
+  "I want": "ik wil",
+  "that": "dat",
+  "you": "je",
+  "me": "me",
+  "tell (after \"quiero que\")": "noemt (na \"quiero que\")",
+  "three": "drie",
+  "sources": "bronnen",
+  "of": "van",
+  "energy": "energie",
+  "uh": "eh…",
+  "me, myself": "me",
+  "I got burned": "ik werd erbij gelokt",
+  "there": "daar",
+  "and": "en",
+  "what": "wat",
+  "is": "is",
+  "so": "zo",
+  "fast": "snel",
+  "tell me": "zeg me",
+  "Kawagoe, a town near Tokyo": "Kawagoe, een stad bij Tokio",
+  "newest": "nieuwste",
+  "eating as you walk around": "eten terwijl je rondloopt",
+  "recommended": "aanbevolen",
+  "five picks": "vijf tips",
+  "first of all": "allereerst",
+  "recently": "onlangs",
+  "opened": "geopend",
+  "only just (casual)": "net (informeel)",
+  "all over Japan": "in heel Japan",
+  "hugely popular": "enorm populair",
+  "crêpes": "crêpes",
+  "can eat": "kun je eten",
+  "crêpe and": "crêpe en",
+  "espresso and": "espresso en",
+  "in Kawagoe": "in Kawagoe",
+  "only (with a negative)": "alleen (met ontkenning)",
+  "can't eat": "kun je niet eten",
+  "the one that": "degene die",
+  "my": "mijn",
+  "parents": "ouders",
+  "at home": "thuis",
+  "they": "ze",
+  "speak": "praten",
+  "English": "Engels",
+  "between": "tussen",
+  "them": "hen",
+  "us": "ons",
+  "we (everyday)": "wij",
+  "French": "Frans",
+  "brothers": "broers",
+  "sisters": "zussen",
+  "Swedish": "Zweeds",
+  "to": "met",
+  "mother": "moeder",
+  "not": "niet",
+  "father": "vader",
+  "Chuseok, the harvest holiday": "Chuseok, het oogstfeest",
+  "at the time of": "rond de tijd van",
+  "hearing": "horen",
+  "hated, unwanted": "gehaat, ongewenst",
+  "nagging": "gezeur",
+  "if there is": "als er is",
+  "are you dating?": "date je?",
+  "boyfriend": "vriend",
+  "when": "wanneer",
+  "will you make": "ga je krijgen",
+  "girlfriend": "vriendin",
+  "got one?": "al een?",
+  "dating": "daten",
+  "will you do": "ga je doen",
+  "as": "zoals",
+  "you (formal)": "u",
+  "see": "zien",
+  "the": "de",
+  "people": "mensen",
+  "here": "hier",
+  "hot": "warm",
+  "start": "beginnen",
+  "a pun: schwitzen (to sweat) + Swiss German": "woordspeling: schwitzen (zweten) + Zwitsers Duits",
+  "how": "hoe",
+  "calls": "noemt",
+  "one, you": "men, je",
+  "a": "een",
+  "heatwave": "hittegolf",
+  "else": "nog",
+  "no": "geen",
+  "idea": "idee"
+ },
+ "mean_at": [
+  [
+   "eso",
+   "that",
+   "dat"
+  ],
+  [
+   "ist",
+   "is",
+   "is"
+  ],
+  [
+   "parlent",
+   "speak",
+   "praten"
+  ],
+  [
+   "ma",
+   "my",
+   "mijn"
+  ],
+  [
+   "mon",
+   "my",
+   "mijn"
+  ],
+  [
+   "zu",
+   "to",
+   "tegen"
+  ]
+ ]
+}

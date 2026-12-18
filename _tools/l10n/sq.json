@@ -1,0 +1,120 @@
+{
+  "deck": "sq",
+  "code": "sq",
+  "dir": "ltr",
+  "folder": "sq",
+  "hub": "",
+  "home": false,
+  "store_tag": "sq",
+  "ui": {
+    "get": "Shkarko aplikacionin",
+    "badge": [
+      [
+        "Download on the App Store",
+        "Shkarkoje nga App Store"
+      ],
+      [
+        "DOWNLOAD ON THE",
+        "SHKARKOJE NGA"
+      ],
+      [
+        "Get it on Google Play",
+        "Merre në Google Play"
+      ],
+      [
+        "GET IT ON",
+        "MERRE NË"
+      ]
+    ],
+    "foot": [
+      [
+        "Flashcard app",
+        "Aplikacion me karta"
+      ],
+      [
+        "Languages",
+        "Gjuhët"
+      ],
+      [
+        "Privacy",
+        "Privatësia"
+      ],
+      [
+        "Support",
+        "Mbështetja"
+      ]
+    ]
+  },
+  "common": {
+    "slug": "fjalet-me-te-perdorura-ne-anglisht",
+    "title": "1000 fjalët më të përdorura në anglisht (me përkthim)",
+    "desc": "1000 fjalët angleze që dëgjohen më shpesh në filma dhe seriale, me radhë: me shqiptim, përkthim në shqip dhe nivelin nga A1 në C2.",
+    "h1": "1000 fjalët më të përdorura në anglisht",
+    "lede": "Sipas radhës ku dëgjohen në filma dhe seriale, secila me shqiptim, përkthim dhe nivel. Prek altoparlantin për të dëgjuar fjalën.",
+    "home": "Kreu",
+    "hub_crumb": "",
+    "crumb": "1000 fjalët më të përdorura",
+    "facts": [
+      [
+        "{p100}%",
+        "e fjalëve që thuhen në filma dhe seriale janë ndër 100 fjalët e para të kësaj liste."
+      ],
+      [
+        "{p1000}%",
+        "janë ndër këto 1000 fjalë. Mësoji së pari dhe do të kuptosh shumë nga anglishtja e përditshme."
+      ],
+      [
+        "10 000+",
+        "fjalë angleze në pakon e Vocab Swiper, nga A1 në C2, me përkthim në shqip."
+      ]
+    ],
+    "hide": "Fshih përkthimet dhe provo veten",
+    "tap": "Kur përkthimet janë të fshehura, prek një për ta kontrolluar.",
+    "jump": "Shko te",
+    "col_word": "Fjala",
+    "col_ipa": "Shqiptimi",
+    "col_mean": "Përkthimi",
+    "col_level": "Niveli",
+    "hear": "Dëgjo",
+    "how_h": "Si t'i mësosh këto fjalë",
+    "how": [
+      [
+        "Mësoji me radhë",
+        "Lista fillon me fjalët që dëgjon më shpesh. 100 të parat përbëjnë rreth {p100}% të gjithçkaje që thonë njerëzit, ndaj japin rezultat më shpejt."
+      ],
+      [
+        "Provo veten para se të shikosh",
+        "Fshih përkthimet, lexo çdo fjalë dhe thuaj çfarë do të thotë para se ta kontrollosh. Kur e nxjerr një fjalë nga kujtesa, ajo mbahet mend shumë më mirë se kur e lexon sërish."
+      ],
+      [
+        "Dëgjoji në fjali të vërteta",
+        "Një fjalë që e ke dëgjuar në një fjali të vërtetë mbahet mend më lehtë. Videot e shkurtra me titra të tregojnë çdo fjalë shumë herë, brenda kontekstit."
+      ]
+    ],
+    "faq_h": "Pyetje",
+    "faq": [
+      [
+        "Cilat janë fjalët më të përdorura në anglisht?",
+        "Janë fjalë të shkurtra të përditshme: you, the, to, it, and, of, is, in. Kjo listë i radhit sipas rendit ku thuhen në filma dhe seriale, ndaj pasqyron anglishten e folur."
+      ],
+      [
+        "Sa fjalë angleze duhet të di?",
+        "1000 fjalët e para të kësaj liste përbëjnë rreth {p1000}% të fjalëve që thuhen në filma dhe seriale. Për të ndjekur shumicën e bisedave të duhen disa mijëra. Studiuesit flasin për 6 000 deri në 7 000 familje fjalësh për filma dhe bisedë (Nation, 2006)."
+      ],
+      [
+        "Si u bë kjo listë?",
+        "Fjalët vijnë nga pakoja angleze e Vocab Swiper, të njëjtat 10 000+ fjalë që mëson aplikacioni. Janë renditur sipas shpeshtësisë: sa shpesh thuhet çdo fjalë në titrat e filmave dhe serialeve. Fjalët me vizë, emrat dhe shënimet e zërit si [të qeshura] u lanë jashtë."
+      ],
+      [
+        "Si t'i mësoj shpejt këto fjalë?",
+        "Mëso disa në ditë dhe provo veten në vend që t'i rilexosh. Aplikacioni Vocab Swiper shfaq fjalë angleze në video të shkurtra me titra që mund t'i prekësh, pastaj i kthen si karta pak para se t'i harrosh."
+      ]
+    ],
+    "cta_h": "Mësoji këto fjalë me Vocab Swiper",
+    "cta_p": "Shiko video të shkurtra në anglisht, prek fjalën që nuk e di dhe rrëshqit kartat për ta mbajtur mend. Falas në iPhone dhe Android.",
+    "more_h": "Më shumë praktikë falas në anglisht",
+    "lessons": "",
+    "home_link": "",
+    "credit": "Fjalët, shqiptimi dhe nivelet: pakoja angleze e Vocab Swiper. Rendi: sa shpesh thuhet çdo fjalë në titrat e filmave dhe serialeve."
+  }
+}

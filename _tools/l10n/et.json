@@ -1,0 +1,47 @@
+{
+  "deck": "et", "code": "et", "dir": "ltr", "folder": "et", "hub": "", "home": false, "store_tag": "et",
+  "ui": {
+    "get": "Laadi rakendus alla",
+    "badge": [["Download on the App Store", "Laadi alla App Store'ist"], ["DOWNLOAD ON THE", "LAADI ALLA"], ["Get it on Google Play", "Hangi Google Play'st"], ["GET IT ON", "HANGI"]],
+    "foot": [["Flashcard app", "Kaardirakendus"], ["Languages", "Keeled"], ["Privacy", "Privaatsus"], ["Support", "Tugi"]]
+  },
+  "common": {
+    "slug": "inglise-keele-sagedasemad-sonad",
+    "title": "1000 kõige sagedasemat ingliskeelset sõna (tõlkega)",
+    "desc": "1000 ingliskeelset sõna, mida filmides ja sarjades öeldakse kõige rohkem, järjekorras, hääldusega, eestikeelse tõlke ja tasemega A1 kuni C2.",
+    "h1": "1000 kõige sagedasemat ingliskeelset sõna",
+    "lede": "Sellises järjekorras, nagu neid filmides ja sarjades öeldakse, igaühel hääldus, tõlge ja tase. Sõna kuulamiseks puuduta kõlarit.",
+    "home": "Avaleht",
+    "hub_crumb": "",
+    "crumb": "1000 sagedasemat sõna",
+    "facts": [
+      ["{p100} %", "filmides ja sarjades öeldud sõnadest on üks selle nimekirja esimesest 100 sõnast."],
+      ["{p1000} %", "on üks neist 1000 sõnast. Õpi need esmalt selgeks, siis saad aru suurest osast igapäevasest inglise keelest."],
+      ["10 000+", "ingliskeelset sõna Vocab Swiperi kaardipakis, tasemetel A1 kuni C2, kui need sõnad on selged."]
+    ],
+    "hide": "Peida tõlked ja proovi end järele",
+    "tap": "Kui tõlked on peidus, saad ühe kontrollimiseks sellele puutuda.",
+    "jump": "Mine kohta",
+    "col_word": "Sõna", "col_ipa": "Hääldus", "col_mean": "Tõlge", "col_level": "Tase",
+    "hear": "Kuula",
+    "how_h": "Kuidas neid sõnu õppida",
+    "how": [
+      ["Õpi neid järjekorras", "Nimekiri algab sõnadega, mida kuuled kõige sagedamini. Esimesed 100 moodustavad umbes {p100} % kõigest, mida inimesed ütlevad, seega annavad need kõige kiiremini tulemust."],
+      ["Proovi end järele enne vaatamist", "Peida tõlked, loe iga sõna ja ütle, mida see tähendab, enne kui kontrollid. Sõna mälust meenutamine jääb meelde palju paremini kui uuesti lugemine."],
+      ["Kuule neid päris lausetes", "Sõna, mida oled kuulnud päris lauses, on lihtsam meelde jätta. Lühikesed subtiitritega videod näitavad igat sõna mitu korda, kontekstis."]
+    ],
+    "faq_h": "Küsimused",
+    "faq": [
+      ["Millised on inglise keele kõige sagedasemad sõnad?", "Inglise keele sagedasemad sõnad on lühikesed igapäevased sõnad: you, the, to, it, and, of, is, in. Nimekiri paneb need järjekorda selle järgi, kui sageli neid filmides ja sarjades öeldakse, seega kajastab see kõneldud inglise keelt."],
+      ["Kui palju ingliskeelseid sõnu ma pean teadma?", "Nimekirja esimesed 1000 sõna moodustavad umbes {p1000} % filmides ja sarjades öeldud sõnadest. Enamiku vestluste jälgimiseks on vaja paari tuhandet sõna. Teadlased nimetavad filmide ja vestluse jaoks 6000 kuni 7000 sõnaperekonda (Nation, 2006)."],
+      ["Kuidas see nimekiri tehti?", "Sõnad pärinevad Vocab Swiperi ingliskeelsest kaardipakist, samast 10 000+ sõnast, mida rakendus õpetab. Need on järjestatud selle järgi, kui sageli iga sõna filmide ja sarjade subtiitrites esineb. Sidekriipsuga väljendid, nimed ja helimärgendid nagu [naer] jäeti välja."],
+      ["Kuidas neid sõnu kiiresti õppida?", "Õpi iga päev mõni sõna ja proovi end järele, selle asemel et uuesti lugeda. Rakendus Vocab Swiper näitab ingliskeelseid sõnu lühikestes videotes, mille subtiitritele saab puudutada, ja toob need tagasi kaartidena just enne, kui sa need ära unustaksid."]
+    ],
+    "cta_h": "Õpi need sõnad Vocab Swiperiga",
+    "cta_p": "Vaata lühikesi ingliskeelseid videoid, puuduta sõna, mida sa ei tea, ja pühi kaarte, et see meelde jääks. Tasuta iPhone'ile ja Androidile.",
+    "more_h": "Veel tasuta inglise keelt",
+    "lessons": "",
+    "home_link": "",
+    "credit": "Sõnad, hääldus ja tasemed: Vocab Swiperi ingliskeelne kaardipakk. Järjekord: kui sageli iga sõna filmide ja sarjade subtiitrites esineb."
+  }
+}

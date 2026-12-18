@@ -1,0 +1,814 @@
+{
+ "k": "ar",
+ "code": "ar",
+ "path": "ar/",
+ "dir": "rtl",
+ "endonym": "العربية",
+ "store_tag": "ar",
+ "own_clip": "",
+ "english": "الإنجليزية",
+ "caption_en": true,
+ "hub_label": "قوائم الإنجليزية: كلمات وأفعال مركبة وأخطاء شائعة",
+ "text": [
+  [
+   "<title>Vocab Swiper: Learn Languages with Short Videos &amp; Flashcards</title>",
+   "<title>Vocab Swiper: تعلّم الإنجليزية بفيديوهات حقيقية</title>"
+  ],
+  [
+   "Scroll short videos in the language you're learning, tap any word in the captions to see what it means, then swipe flashcards to remember it. 56 languages. Free on iPhone and Android.",
+   "تعلّم الإنجليزية بفيديوهات حقيقية. اضغط على الكلمة التي لا تعرفها لترى معناها بالعربية، ثم احفظها كبطاقة تعليمية. مجاني على iPhone وAndroid."
+  ],
+  [
+   "Vocab Swiper: Learn a language by watching videos",
+   "Vocab Swiper: تعلّم الإنجليزية بفيديوهات حقيقية"
+  ],
+  [
+   "Short videos in the language you're learning, captions you can tap word by word, and flashcards that make it stick.",
+   "فيديوهات قصيرة بالإنجليزية، وترجمة نصية تضغط على كلماتها كلمة كلمة، وبطاقات تعليمية تثبّت الكلمات في ذاكرتك."
+  ],
+  [
+   "<nav aria-label=\"Main\">",
+   "<nav aria-label=\"القائمة الرئيسية\">"
+  ],
+  [
+   ">Features</a>",
+   ">المزايا</a>"
+  ],
+  [
+   "<a href=\"#pro\">Free vs Pro</a>",
+   "<a href=\"#pro\">المجاني وPro</a>"
+  ],
+  [
+   "<a href=\"#languages\">Languages</a>",
+   "<a href=\"#languages\">اللغات</a>"
+  ],
+  [
+   "<a href=\"#faq\">FAQ</a>",
+   "<a href=\"#faq\">الأسئلة الشائعة</a>"
+  ],
+  [
+   ">Get the app</a>",
+   ">حمّل التطبيق</a>"
+  ],
+  [
+   "<h1>Learn a language by watching videos</h1>",
+   "<h1>تعلّم الإنجليزية بفيديوهات حقيقية</h1>"
+  ],
+  [
+   "Real short videos in the language you're learning. Tap any word to see what it means.",
+   "اضغط على الكلمة التي لا تعرفها لترى معناها بالعربية."
+  ],
+  [
+   "aria-label=\"Download on the App Store\"",
+   "aria-label=\"تنزيل من App Store\""
+  ],
+  [
+   "<small>DOWNLOAD ON THE</small>",
+   "<small>تنزيل من</small>"
+  ],
+  [
+   "aria-label=\"Get it on Google Play\"",
+   "aria-label=\"احصل عليه من Google Play\""
+  ],
+  [
+   "<small>GET IT ON</small>",
+   "<small>احصل عليه من</small>"
+  ],
+  [
+   "Free · 56 languages · No account needed",
+   "مجاني · بدون إعلانات · بدون حاجة إلى حساب"
+  ],
+  [
+   "aria-label=\"Demo: a video with captions you can tap\"",
+   "aria-label=\"عرض تجريبي: فيديو بترجمة نصية يمكنك الضغط عليها\""
+  ],
+  [
+   "aria-label=\"Sound\"",
+   "aria-label=\"الصوت\""
+  ],
+  [
+   "<span id=\"pill-name\">Spanish</span>",
+   "<span id=\"pill-name\">الإنجليزية</span>"
+  ],
+  [
+   "<button type=\"button\" id=\"wc-add\">Add</button>",
+   "<button type=\"button\" id=\"wc-add\">حفظ</button>"
+  ],
+  [
+   "A real video from the feed. Tap any word.",
+   "فيديو حقيقي من الخلاصة. اضغط على أي كلمة."
+  ],
+  [
+   "<p class=\"credit\">Video by ",
+   "<p class=\"credit\">فيديو من "
+  ],
+  [
+   "</a> on YouTube</p>",
+   "</a> على YouTube</p>"
+  ],
+  [
+   "The video feed",
+   "خلاصة الفيديوهات"
+  ],
+  [
+   "<h2>Short videos in the language you're learning</h2>",
+   "<h2>فيديوهات قصيرة باللغة التي تتعلمها</h2>"
+  ],
+  [
+   "Real people talking at real speed",
+   "أشخاص حقيقيون يتحدثون بالسرعة الحقيقية"
+  ],
+  [
+   "Every video checked to be in your language",
+   "كل فيديو يُفحص للتأكد من أنه باللغة التي اخترتها"
+  ],
+  [
+   "New videos daily in 30+ languages",
+   "فيديوهات جديدة كل يوم في أكثر من 30 لغة"
+  ],
+  [
+   "aria-label=\"Languages with a video feed\"",
+   "aria-label=\"اللغات التي فيها خلاصة فيديوهات\""
+  ],
+  [
+   "aria-label=\"Example captions: an English sentence with a word looked up\"",
+   "aria-label=\"مثال على الترجمة النصية: جملة إنجليزية فيها كلمة تم البحث عن معناها\""
+  ],
+  [
+   "<b>baker</b><span>baker</span>",
+   "<b>baker</b><span>خبّاز</span>"
+  ],
+  [
+   "aria-hidden=\"true\">Add</button>",
+   "aria-hidden=\"true\">حفظ</button>"
+  ],
+  [
+   "I've been a baker for ten years.",
+   "أعمل خبّازًا منذ عشر سنوات."
+  ],
+  [
+   "Tappable captions",
+   "ترجمة نصية يمكنك الضغط عليها"
+  ],
+  [
+   "Tap any word while you watch",
+   "اضغط على أي كلمة أثناء المشاهدة"
+  ],
+  [
+   "Words light up as they're said",
+   "الكلمات تضيء أثناء نطقها"
+  ],
+  [
+   "Tap one to pause and see what it means",
+   "اضغط على كلمة لإيقاف الفيديو ورؤية معناها"
+  ],
+  [
+   "Save it to your flashcards in one tap",
+   "احفظها في بطاقاتك التعليمية بضغطة واحدة"
+  ],
+  [
+   "Works for Japanese, Chinese and Korean too",
+   "تعمل أيضًا مع اليابانية والصينية والكورية"
+  ],
+  [
+   "Vocab swiping",
+   "السحب للتعلّم"
+  ],
+  [
+   "Swipe flashcards so the words stick",
+   "اسحب البطاقات التعليمية لتثبت الكلمات"
+  ],
+  [
+   "Swipe right if you knew it, left if you didn't",
+   "اسحب لليمين إذا كنت تعرفها، ولليسار إذا لم تكن تعرفها"
+  ],
+  [
+   "Spaced repetition brings each word back just in time",
+   "التكرار المتباعد يعيد لك كل كلمة في الوقت المناسب"
+  ],
+  [
+   "Thousands of ready-made words per language",
+   "آلاف الكلمات الجاهزة لكل لغة"
+  ],
+  [
+   "More about the flashcard app →",
+   "المزيد عن تطبيق البطاقات التعليمية (بالإنجليزية) ←"
+  ],
+  [
+   "A quiz question: pick the picture that matches the Spanish word rey",
+   "سؤال في اختبار: اختر الصورة التي تطابق الكلمة الإسبانية rey"
+  ],
+  [
+   "A Spanish flashcard for copa with its meaning and an example sentence",
+   "بطاقة تعليمية إسبانية للكلمة copa مع معناها وجملة مثال"
+  ],
+  [
+   "The dictionary: every word in the language, lighting up as you learn it",
+   "القاموس: كل كلمات اللغة، وتضيء كلما تعلّمتها"
+  ],
+  [
+   "<h3>Graded decks</h3><p>Levelled to JLPT, CEFR and HSK.</p>",
+   "<h3>مجموعات مرتبة حسب المستوى</h3><p>مرتبة وفق JLPT وCEFR وHSK.</p>"
+  ],
+  [
+   "<h3>Hear every word</h3><p>Audio for words and sentences.</p>",
+   "<h3>استمع إلى كل كلمة</h3><p>صوت للكلمات والجمل.</p>"
+  ],
+  [
+   "<h3>Spell it, type it, say it</h3><p>Harder practice as a word sticks.</p>",
+   "<h3>تهجَّ، اكتب، انطق</h3><p>يصعب التدريب كلما ثبتت الكلمة.</p>"
+  ],
+  [
+   "<h3>Read it in context</h3><p>Stories and sentences at your level.</p>",
+   "<h3>اقرأ الكلمة في سياقها</h3><p>قصص وجمل في مستواك.</p>"
+  ],
+  [
+   "<h3>Add your own words</h3><p>From a video, a lesson or a menu.</p>",
+   "<h3>أضف كلماتك الخاصة</h3><p>من فيديو أو درس أو قائمة طعام.</p>"
+  ],
+  [
+   "<h3>Lock screen widget</h3><p>A new word through the day.</p>",
+   "<h3>أداة على شاشة القفل</h3><p>كلمة جديدة على مدار اليوم.</p>"
+  ],
+  [
+   "A chat with Kito the fox in Spanish, with a correction under the learner's message",
+   "محادثة بالإسبانية مع الثعلب Kito، وتصحيح تحت رسالة المتعلم"
+  ],
+  [
+   "Meet Kito",
+   "تعرّف على Kito"
+  ],
+  [
+   "Practise talking with Kito the fox",
+   "تدرّب على المحادثة مع الثعلب Kito"
+  ],
+  [
+   "Chat or call in the language you're learning",
+   "تحدّث كتابةً أو بمكالمة باللغة التي تتعلمها"
+  ],
+  [
+   "He fixes your mistakes as you go",
+   "يصحح أخطاءك أثناء الحديث"
+  ],
+  [
+   "Roleplays: order a coffee, check in at the airport",
+   "تمثيل مواقف: اطلب قهوة، أنجز إجراءات السفر في المطار"
+  ],
+  [
+   "Tap any message to see what it means",
+   "اضغط على أي رسالة لترى معناها"
+  ],
+  [
+   "<p class=\"eyebrow\">Free vs Pro</p>",
+   "<p class=\"eyebrow\">المجاني وPro</p>"
+  ],
+  [
+   "Free gets you a long way",
+   "النسخة المجانية تكفيك لمسافة طويلة"
+  ],
+  [
+   "<h3>Free<small>No account needed</small></h3>",
+   "<h3>مجاني<small>بدون حاجة إلى حساب</small></h3>"
+  ],
+  [
+   "Every deck in all 56 languages",
+   "كل المجموعات في كل اللغات الـ 56"
+  ],
+  [
+   "<li><div>100 flashcards a day</div></li>",
+   "<li><div>100 بطاقة تعليمية في اليوم</div></li>"
+  ],
+  [
+   "Spaced repetition, streaks and quizzes",
+   "التكرار المتباعد والسلاسل اليومية والاختبارات"
+  ],
+  [
+   "<li><div>Your own words</div></li>",
+   "<li><div>كلماتك الخاصة</div></li>"
+  ],
+  [
+   "<small>For when you're hooked</small>",
+   "<small>عندما تدمن التعلّم</small>"
+  ],
+  [
+   "<li><div>Unlimited swiping</div></li>",
+   "<li><div>سحب بلا حدود</div></li>"
+  ],
+  [
+   "<li><div>Natural-sounding voices</div></li>",
+   "<li><div>أصوات بنطق طبيعي</div></li>"
+  ],
+  [
+   "Any word in three real sentences",
+   "أي كلمة في ثلاث جمل حقيقية"
+  ],
+  [
+   "Custom decks on any topic",
+   "مجموعات مخصصة في أي موضوع"
+  ],
+  [
+   "<p class=\"eyebrow\">56 languages</p>",
+   "<p class=\"eyebrow\">56 لغة</p>"
+  ],
+  [
+   "<h2>Pick yours</h2>",
+   "<h2>اختر لغتك</h2>"
+  ],
+  [
+   "All 56 languages and word lists",
+   "كل اللغات الـ 56 وقوائم الكلمات (بالإنجليزية)"
+  ],
+  [
+   "How the flashcards work",
+   "كيف تعمل البطاقات التعليمية (بالإنجليزية)"
+  ],
+  [
+   "Vocab Swiper vs Quizlet",
+   "Vocab Swiper مقابل Quizlet (بالإنجليزية)"
+  ],
+  [
+   "<li><a href=\"privacy/\">Privacy</a></li>",
+   "<li><a href=\"privacy/\">الخصوصية (بالإنجليزية)</a></li>"
+  ],
+  [
+   "<h2>Questions</h2>",
+   "<h2>أسئلة</h2>"
+  ],
+  [
+   "alt=\"Vocab Swiper app icon\"",
+   "alt=\"أيقونة تطبيق Vocab Swiper\""
+  ],
+  [
+   "Learn your first word in a minute",
+   "تعلّم أول كلمة في دقيقة"
+  ],
+  [
+   "<p>Free on iPhone and Android.</p>",
+   "<p>مجاني على iPhone وAndroid.</p>"
+  ],
+  [
+   "Free to download · Pro unlocks premium voices and more",
+   "التنزيل مجاني · وPro يفتح الأصوات المميزة والمزيد"
+  ],
+  [
+   "aria-label=\"Languages\"><b>Learn a language</b>",
+   "aria-label=\"اللغات\"><b>تعلّم لغة</b>"
+  ],
+  [
+   "<a href=\"flashcards/\">Flashcard app</a>",
+   "<a href=\"flashcards/\">تطبيق بطاقات تعليمية</a>"
+  ],
+  [
+   "<a href=\"learn/\">Languages</a>",
+   "<a href=\"learn/\">اللغات</a>"
+  ],
+  [
+   "<a href=\"privacy/\">Privacy</a> &nbsp;",
+   "<a href=\"privacy/\">الخصوصية</a> &nbsp;"
+  ],
+  [
+   "<a href=\"terms/\">Terms</a>",
+   "<a href=\"terms/\">الشروط</a>"
+  ],
+  [
+   "<a href=\"support/\">Support</a>",
+   "<a href=\"support/\">الدعم</a>"
+  ],
+  [
+   "<a href=\"affiliates/\">Earn with us</a>",
+   "<a href=\"affiliates/\">اربح معنا</a>"
+  ],
+  [
+   "inDeck ? 'In deck' : 'Add'",
+   "inDeck ? 'في المجموعة' : 'حفظ'"
+  ],
+  [
+   "textContent = 'Saved'",
+   "textContent = 'تم الحفظ'"
+  ]
+ ],
+ "faq": [
+  [
+   "هل أستطيع تعلّم الإنجليزية مع Vocab Swiper؟",
+   "نعم. في الخلاصة فيديوهات إنجليزية قصيرة وطويلة يصنعها ناطقون حقيقيون بالإنجليزية. اضغط على أي كلمة في الترجمة النصية لترى معناها بالعربية وتسمع نطقها وتحفظها. الكلمات التي تحفظها تعود إليك كبطاقات تعليمية، من المستوى A1 إلى C2."
+  ],
+  [
+   "هل يمكن فعلًا تعلّم لغة من الفيديوهات القصيرة؟",
+   "الفيديوهات القصيرة تدرّبك على الاستماع بالسرعة الطبيعية، وبالكلمات التي يستخدمها الناس كل يوم. ويضيف Vocab Swiper ترجمة نصية تضغط على كلماتها كلمة كلمة، وكل كلمة تحفظها تصبح بطاقة تعليمية تعود إليك حتى تتقنها."
+  ],
+  [
+   "كيف تعمل الترجمة النصية التي يمكن الضغط عليها؟",
+   "تظهر الترجمة أسفل كل فيديو: تضيء كل كلمة عند نطقها وتظهر ترجمتها تحتها مباشرة. اضغط على كلمة فيتوقف الفيديو ويعرض لك معناها. ضغطة أخرى وتُضاف إلى مجموعتك."
+  ],
+  [
+   "ما اللغات التي يمكنني تعلّمها؟",
+   "تغطي مجموعات البطاقات التعليمية 56 لغة، منها الإنجليزية واليابانية والكورية والصينية والإسبانية والفرنسية والألمانية والإيطالية والروسية والعربية والهندية. وتغطي خلاصة الفيديوهات أكثر من 30 لغة منها. <a href=\"learn/\">شاهد كل اللغات وكلماتها (بالإنجليزية) ←</a>"
+  ],
+  [
+   "هل Vocab Swiper مجاني؟",
+   "نعم. التنزيل مجاني على iPhone وAndroid، وكل المجموعات والتكرار المتباعد والسلاسل اليومية والاختبارات مجانية. في الخطة المجانية يمكنك مراجعة 100 بطاقة تعليمية في اليوم. أما اشتراك Pro الاختياري فيفتح بطاقات بلا حد يومي، وأصواتًا بنطق طبيعي، وجمل أمثلة وقراءات بالذكاء الاصطناعي بلا حدود، ومجموعات مخصصة في أي موضوع."
+  ],
+  [
+   "ما الذي يميّزه عن تطبيقات اللغات الأخرى؟",
+   "يبدأ Vocab Swiper من فيديوهات يصنعها ناطقون أصليون، ثم يستخدم بطاقات تعليمية بالتكرار المتباعد FSRS حتى تثبت الكلمات. هل تأتي من تطبيق بطاقات تعليمية؟ <a href=\"compare/quizlet-alternative/\">شاهد المقارنة مع Quizlet (بالإنجليزية) ←</a>"
+  ],
+  [
+   "هل يعمل بدون إنترنت؟",
+   "مجموعات البطاقات التعليمية ومراجعاتك محفوظة على هاتفك، فيمكنك الدراسة حتى في الطائرة. أما الفيديوهات وجمل الأمثلة بالذكاء الاصطناعي والأصوات المميزة فتحتاج إلى اتصال بالإنترنت."
+  ]
+ ],
+ "ld_desc": "تطبيق لتعلّم الإنجليزية بفيديوهات حقيقية: اضغط على الكلمة التي لا تعرفها لترى معناها بالعربية، ثم تذكّرها ببطاقات تعليمية بالسحب وتكرار متباعد FSRS. ويعلّم أيضًا 55 لغة أخرى.",
+ "names": {
+  "Albanian": "الألبانية",
+  "Amharic": "الأمهرية",
+  "Arabic": "العربية",
+  "Armenian": "الأرمنية",
+  "Bengali": "البنغالية",
+  "Bulgarian": "البلغارية",
+  "Chinese": "الصينية",
+  "Croatian": "الكرواتية",
+  "Czech": "التشيكية",
+  "Danish": "الدنماركية",
+  "Dutch": "الهولندية",
+  "Estonian": "الإستونية",
+  "Filipino": "الفلبينية",
+  "Finnish": "الفنلندية",
+  "French": "الفرنسية",
+  "Georgian": "الجورجية",
+  "German": "الألمانية",
+  "Greek": "اليونانية",
+  "Gujarati": "الغوجاراتية",
+  "Hebrew": "العبرية",
+  "Hindi": "الهندية",
+  "Hungarian": "المجرية",
+  "Icelandic": "الأيسلندية",
+  "Indonesian": "الإندونيسية",
+  "Irish": "الأيرلندية",
+  "Italian": "الإيطالية",
+  "Japanese": "اليابانية",
+  "Korean": "الكورية",
+  "Latvian": "اللاتفية",
+  "Lithuanian": "الليتوانية",
+  "Malay": "الملايوية",
+  "Marathi": "الماراثية",
+  "Māori": "الماورية",
+  "Norwegian": "النرويجية",
+  "Persian": "الفارسية",
+  "Polish": "البولندية",
+  "Portuguese": "البرتغالية",
+  "Punjabi": "البنجابية",
+  "Romanian": "الرومانية",
+  "Russian": "الروسية",
+  "Samoan": "الساموية",
+  "Serbian": "الصربية",
+  "Slovak": "السلوفاكية",
+  "Slovenian": "السلوفينية",
+  "Spanish": "الإسبانية",
+  "Swahili": "السواحيلية",
+  "Swedish": "السويدية",
+  "Tamil": "التاميلية",
+  "Thai": "التايلاندية",
+  "Turkish": "التركية",
+  "Ukrainian": "الأوكرانية",
+  "Urdu": "الأردية",
+  "Vietnamese": "الفيتنامية",
+  "Welsh": "الويلزية",
+  "Yoruba": "اليوروبا",
+  "Zulu": "الزولو"
+ },
+ "en_lines": [
+  {
+   "tr": "على الفطور، أخذت كابتشينو وكورنيتو.",
+   "w": [
+    [
+     "For",
+     "على"
+    ],
+    [
+     "breakfast,*",
+     "الفطور"
+    ],
+    [
+     "I",
+     "أنا"
+    ],
+    [
+     "grabbed",
+     "أخذتُ"
+    ],
+    [
+     "a",
+     "كوب"
+    ],
+    [
+     "cappuccino",
+     "كابتشينو"
+    ],
+    [
+     "and*",
+     "و"
+    ],
+    [
+     "a",
+     "كوب"
+    ],
+    [
+     "cornetto.",
+     "كرواسان إيطالي"
+    ]
+   ]
+  },
+  {
+   "tr": "ثم مررت بشجرة البرتقال هذه، فقطفت واحدة،",
+   "w": [
+    [
+     "Then",
+     "ثم"
+    ],
+    [
+     "I",
+     "أنا"
+    ],
+    [
+     "passed",
+     "مررتُ"
+    ],
+    [
+     "by",
+     "بـ"
+    ],
+    [
+     "this*",
+     "هذه"
+    ],
+    [
+     "orange*",
+     "برتقال"
+    ],
+    [
+     "tree,*",
+     "شجرة"
+    ],
+    [
+     "so",
+     "لذلك"
+    ],
+    [
+     "I",
+     "أنا"
+    ],
+    [
+     "picked",
+     "قطفتُ"
+    ],
+    [
+     "one,",
+     "واحدة"
+    ]
+   ]
+  },
+  {
+   "tr": "لكنها بدت غريبة قليلًا من الداخل،",
+   "w": [
+    [
+     "but*",
+     "لكن"
+    ],
+    [
+     "it",
+     "هي (البرتقالة)"
+    ],
+    [
+     "looked",
+     "بدت"
+    ],
+    [
+     "a",
+     "قليلًا"
+    ],
+    [
+     "little",
+     "قليلًا"
+    ],
+    [
+     "weird",
+     "غريب"
+    ],
+    [
+     "on",
+     "في"
+    ],
+    [
+     "the",
+     "ال"
+    ],
+    [
+     "inside,",
+     "الداخل"
+    ]
+   ]
+  },
+  {
+   "tr": "فواصلت المشي ووجدت هذا المكان لشراء عصير رمان طازج،",
+   "w": [
+    [
+     "so",
+     "لذلك"
+    ],
+    [
+     "I",
+     "أنا"
+    ],
+    [
+     "kept",
+     "واصلتُ"
+    ],
+    [
+     "walking*",
+     "المشي"
+    ],
+    [
+     "and",
+     "و"
+    ],
+    [
+     "found*",
+     "وجدتُ"
+    ],
+    [
+     "this",
+     "هذا"
+    ],
+    [
+     "place*",
+     "مكان"
+    ],
+    [
+     "to",
+     "لـ"
+    ],
+    [
+     "get",
+     "أحصل على"
+    ],
+    [
+     "fresh*",
+     "طازج"
+    ],
+    [
+     "pomegranate",
+     "رمان"
+    ],
+    [
+     "juice,*",
+     "عصير"
+    ]
+   ]
+  }
+ ],
+ "lines": {
+  "I want you to tell me three sources of energy.": "أريد منك أن تخبرني بثلاثة مصادر للطاقة.",
+  "Three sources of energy. Uh, you got me there.": "ثلاثة مصادر للطاقة. آه، لقد أوقعتني.",
+  "And what's that, so fast?": "وما هذا، بهذه السرعة؟",
+  "Tell me three sources of energy.": "أخبرني بثلاثة مصادر للطاقة.",
+  "Five of the newest street food picks in Kawagoe.": "خمسة من أحدث أطباق الأكل في الشارع في كاواغوي.",
+  "First, a place that only just opened": "أولًا، مكان فُتح للتو",
+  "with crêpes that are a hit all over Japan.": "يقدم كريب حقق نجاحًا في اليابان كلها.",
+  "\"Crêpe and Espresso and\".": "\"Crêpe and Espresso and\".",
+  "The one you can only get in Kawagoe…": "الذي لا تجده إلا في كاواغوي…",
+  "And at home, my parents speak English to each other.": "وفي البيت، يتحدث والداي بالإنجليزية فيما بينهما.",
+  "We speak French between brothers and sisters.": "نتحدث الفرنسية فيما بيننا نحن الإخوة والأخوات.",
+  "We speak Swedish to my mum.": "نتحدث السويدية مع أمي.",
+  "We don't speak to my dad.": "لا نتحدث مع أبي.",
+  "What nagging do you hate hearing at Chuseok?": "ما الإلحاح الذي تكره سماعه في تشوسوك؟",
+  "Are you dating? When will you get a boyfriend?": "هل أنت في علاقة؟ متى سيكون لك حبيب؟",
+  "Got a girlfriend yet?": "هل صار لك حبيبة بعد؟",
+  "When are you going to date?": "متى ستدخل في علاقة؟",
+  "As you can see, people here are so hot": "كما ترى، الناس هنا يشعرون بحر شديد",
+  "that they've started speaking \"sweaty German\".": "حتى بدأوا يتحدثون «الألمانية المتعرقة».",
+  "What else do you call a heatwave?": "بماذا تسمّون موجة الحر أيضًا؟",
+  "No idea.": "لا فكرة لدي."
+ },
+ "mean": {
+  "I": "أنا",
+  "I want": "أريد",
+  "that": "أن",
+  "you": "أنت",
+  "me": "لي",
+  "tell (after \"quiero que\")": "أخبر (بعد \"quiero que\")",
+  "three": "ثلاثة",
+  "sources": "مصادر",
+  "of": "من",
+  "energy": "الطاقة",
+  "uh": "آه…",
+  "me, myself": "أنا نفسي",
+  "I got burned": "احترقتُ",
+  "there": "هناك",
+  "and": "و",
+  "what": "ما",
+  "is": "هو",
+  "so": "بهذا",
+  "fast": "سريع",
+  "tell me": "أخبرني",
+  "Kawagoe, a town near Tokyo": "كاواغوي، بلدة قرب طوكيو",
+  "newest": "الأحدث",
+  "eating as you walk around": "الأكل أثناء التجول",
+  "recommended": "موصى به",
+  "five picks": "خمسة اختيارات",
+  "first of all": "أولًا",
+  "recently": "مؤخرًا",
+  "opened": "فُتح",
+  "only just (casual)": "للتو (عامية)",
+  "all over Japan": "في اليابان كلها",
+  "hugely popular": "شهير جدًا",
+  "crêpes": "كريب",
+  "can eat": "يمكن أكله",
+  "crêpe and": "كريب و",
+  "espresso and": "إسبرسو و",
+  "in Kawagoe": "في كاواغوي",
+  "only (with a negative)": "فقط (مع النفي)",
+  "can't eat": "لا يمكن أكله",
+  "the one that": "الذي",
+  "my": "والديّ",
+  "parents": "الوالدان",
+  "at home": "في البيت",
+  "they": "هم",
+  "speak": "يتحدث",
+  "English": "الإنجليزية",
+  "between": "بين",
+  "them": "أنفسهم",
+  "us": "نحن",
+  "we (everyday)": "نحن (عامية)",
+  "French": "الفرنسية",
+  "brothers": "الإخوة",
+  "sisters": "الأخوات",
+  "Swedish": "السويدية",
+  "to": "مع",
+  "mother": "الأم",
+  "not": "لا",
+  "father": "الأب",
+  "Chuseok, the harvest holiday": "تشوسوك، عطلة الحصاد",
+  "at the time of": "في وقت",
+  "hearing": "سماع",
+  "hated, unwanted": "مكروه، غير مرغوب",
+  "nagging": "إلحاح",
+  "if there is": "إذا وُجد",
+  "are you dating?": "هل أنت في علاقة؟",
+  "boyfriend": "حبيب",
+  "when": "متى",
+  "will you make": "ستجد",
+  "girlfriend": "حبيبة",
+  "got one?": "صار لك واحدة؟",
+  "dating": "مواعدة",
+  "will you do": "ستفعل",
+  "as": "كما",
+  "you (formal)": "أنت (رسمي)",
+  "see": "ترى",
+  "the": "ال",
+  "people": "الناس",
+  "here": "هنا",
+  "hot": "حار",
+  "start": "يبدأون",
+  "a pun: schwitzen (to sweat) + Swiss German": "تلاعب بالألفاظ: schwitzen (يتعرق) + الألمانية السويسرية",
+  "how": "كيف",
+  "calls": "يسمّي",
+  "one, you": "المرء، أنت",
+  "a": "موجة",
+  "heatwave": "موجة الحر",
+  "else": "آخر",
+  "no": "لا",
+  "idea": "فكرة"
+ },
+ "mean_at": [
+  [
+   "eso",
+   "that",
+   "ذلك"
+  ],
+  [
+   "ist",
+   "is",
+   "يكون"
+  ],
+  [
+   "parlent",
+   "speak",
+   "يتحدثون"
+  ],
+  [
+   "ma",
+   "my",
+   "لي"
+  ],
+  [
+   "mon",
+   "my",
+   "لي"
+  ],
+  [
+   "zu",
+   "to",
+   "إلى"
+  ]
+ ]
+}

@@ -1,0 +1,814 @@
+{
+ "k": "fa",
+ "code": "fa",
+ "path": "fa/",
+ "dir": "rtl",
+ "endonym": "فارسی",
+ "store_tag": "fa",
+ "own_clip": "",
+ "english": "انگلیسی",
+ "caption_en": true,
+ "hub_label": "فهرست‌های انگلیسی: کلمه‌ها، فعل‌های عبارتی و اشتباه‌های رایج",
+ "text": [
+  [
+   "<title>Vocab Swiper: Learn Languages with Short Videos &amp; Flashcards</title>",
+   "<title>Vocab Swiper: یادگیری انگلیسی با ویدیوهای واقعی</title>"
+  ],
+  [
+   "Scroll short videos in the language you're learning, tap any word in the captions to see what it means, then swipe flashcards to remember it. 56 languages. Free on iPhone and Android.",
+   "انگلیسی را با ویدیوهای واقعی یاد بگیرید. روی کلمه‌ای که بلد نیستید بزنید تا معنی‌اش را به فارسی ببینید و آن را به‌صورت فلش‌کارت ذخیره کنید. رایگان روی iPhone و Android."
+  ],
+  [
+   "Vocab Swiper: Learn a language by watching videos",
+   "Vocab Swiper: یادگیری انگلیسی با ویدیوهای واقعی"
+  ],
+  [
+   "Short videos in the language you're learning, captions you can tap word by word, and flashcards that make it stick.",
+   "ویدیوهای کوتاه انگلیسی، زیرنویس‌هایی که کلمه‌به‌کلمه رویشان می‌زنید، و فلش‌کارت‌هایی که کلمه‌ها را در ذهنتان نگه می‌دارند."
+  ],
+  [
+   "<nav aria-label=\"Main\">",
+   "<nav aria-label=\"منوی اصلی\">"
+  ],
+  [
+   ">Features</a>",
+   ">امکانات</a>"
+  ],
+  [
+   "<a href=\"#pro\">Free vs Pro</a>",
+   "<a href=\"#pro\">رایگان و Pro</a>"
+  ],
+  [
+   "<a href=\"#languages\">Languages</a>",
+   "<a href=\"#languages\">زبان‌ها</a>"
+  ],
+  [
+   "<a href=\"#faq\">FAQ</a>",
+   "<a href=\"#faq\">سؤال‌های پرتکرار</a>"
+  ],
+  [
+   ">Get the app</a>",
+   ">دانلود اپ</a>"
+  ],
+  [
+   "<h1>Learn a language by watching videos</h1>",
+   "<h1>یادگیری انگلیسی با ویدیوهای واقعی</h1>"
+  ],
+  [
+   "Real short videos in the language you're learning. Tap any word to see what it means.",
+   "روی کلمه‌ای که بلد نیستید بزنید و معنی‌اش را به فارسی ببینید."
+  ],
+  [
+   "aria-label=\"Download on the App Store\"",
+   "aria-label=\"دانلود از App Store\""
+  ],
+  [
+   "<small>DOWNLOAD ON THE</small>",
+   "<small>دانلود از</small>"
+  ],
+  [
+   "aria-label=\"Get it on Google Play\"",
+   "aria-label=\"دریافت از Google Play\""
+  ],
+  [
+   "<small>GET IT ON</small>",
+   "<small>دریافت از</small>"
+  ],
+  [
+   "Free · 56 languages · No account needed",
+   "رایگان · بدون تبلیغات · بدون نیاز به حساب کاربری"
+  ],
+  [
+   "aria-label=\"Demo: a video with captions you can tap\"",
+   "aria-label=\"نمونه: ویدیویی با زیرنویسی که می‌توانید رویش بزنید\""
+  ],
+  [
+   "aria-label=\"Sound\"",
+   "aria-label=\"صدا\""
+  ],
+  [
+   "<span id=\"pill-name\">Spanish</span>",
+   "<span id=\"pill-name\">انگلیسی</span>"
+  ],
+  [
+   "<button type=\"button\" id=\"wc-add\">Add</button>",
+   "<button type=\"button\" id=\"wc-add\">ذخیره</button>"
+  ],
+  [
+   "A real video from the feed. Tap any word.",
+   "یک ویدیوی واقعی از فید. روی هر کلمه‌ای بزنید."
+  ],
+  [
+   "<p class=\"credit\">Video by ",
+   "<p class=\"credit\">ویدیو از "
+  ],
+  [
+   "</a> on YouTube</p>",
+   "</a> در YouTube</p>"
+  ],
+  [
+   "The video feed",
+   "فید ویدیوها"
+  ],
+  [
+   "<h2>Short videos in the language you're learning</h2>",
+   "<h2>ویدیوهای کوتاه به زبانی که یاد می‌گیرید</h2>"
+  ],
+  [
+   "Real people talking at real speed",
+   "آدم‌های واقعی با سرعت واقعی حرف می‌زنند"
+  ],
+  [
+   "Every video checked to be in your language",
+   "هر ویدیو بررسی می‌شود تا مطمئن شویم به زبان انتخابی شماست"
+  ],
+  [
+   "New videos daily in 30+ languages",
+   "هر روز ویدیوی تازه در بیش از 30 زبان"
+  ],
+  [
+   "aria-label=\"Languages with a video feed\"",
+   "aria-label=\"زبان‌هایی که فید ویدیو دارند\""
+  ],
+  [
+   "aria-label=\"Example captions: an English sentence with a word looked up\"",
+   "aria-label=\"نمونهٔ زیرنویس: یک جملهٔ انگلیسی که معنی یکی از کلمه‌هایش دیده شده است\""
+  ],
+  [
+   "<b>baker</b><span>baker</span>",
+   "<b>baker</b><span>نانوا</span>"
+  ],
+  [
+   "aria-hidden=\"true\">Add</button>",
+   "aria-hidden=\"true\">ذخیره</button>"
+  ],
+  [
+   "I've been a baker for ten years.",
+   "من ده سال است نانوا هستم."
+  ],
+  [
+   "Tappable captions",
+   "زیرنویس‌هایی که می‌شود رویشان زد"
+  ],
+  [
+   "Tap any word while you watch",
+   "موقع تماشا روی هر کلمه‌ای بزنید"
+  ],
+  [
+   "Words light up as they're said",
+   "کلمه‌ها همان لحظه که گفته می‌شوند روشن می‌شوند"
+  ],
+  [
+   "Tap one to pause and see what it means",
+   "روی یکی بزنید تا ویدیو بایستد و معنی‌اش را ببینید"
+  ],
+  [
+   "Save it to your flashcards in one tap",
+   "با یک ضربه در فلش‌کارت‌هایتان ذخیره‌اش کنید"
+  ],
+  [
+   "Works for Japanese, Chinese and Korean too",
+   "برای ژاپنی، چینی و کره‌ای هم کار می‌کند"
+  ],
+  [
+   "Vocab swiping",
+   "کشیدن برای یادگیری"
+  ],
+  [
+   "Swipe flashcards so the words stick",
+   "فلش‌کارت‌ها را بکشید تا کلمه‌ها یادتان بماند"
+  ],
+  [
+   "Swipe right if you knew it, left if you didn't",
+   "اگر بلد بودید به راست بکشید، اگر نبودید به چپ"
+  ],
+  [
+   "Spaced repetition brings each word back just in time",
+   "تکرار فاصله‌دار هر کلمه را درست سر وقت دوباره نشانتان می‌دهد"
+  ],
+  [
+   "Thousands of ready-made words per language",
+   "هزاران کلمهٔ آماده برای هر زبان"
+  ],
+  [
+   "More about the flashcard app →",
+   "دربارهٔ اپ فلش‌کارت بیشتر بخوانید (به انگلیسی) ←"
+  ],
+  [
+   "A quiz question: pick the picture that matches the Spanish word rey",
+   "یک سؤال آزمون: تصویری را انتخاب کنید که به کلمهٔ اسپانیایی rey می‌خورد"
+  ],
+  [
+   "A Spanish flashcard for copa with its meaning and an example sentence",
+   "یک فلش‌کارت اسپانیایی برای کلمهٔ copa با معنی و یک جملهٔ نمونه"
+  ],
+  [
+   "The dictionary: every word in the language, lighting up as you learn it",
+   "فرهنگ لغت: همهٔ کلمه‌های زبان که هر چه یاد می‌گیرید روشن می‌شوند"
+  ],
+  [
+   "<h3>Graded decks</h3><p>Levelled to JLPT, CEFR and HSK.</p>",
+   "<h3>مجموعه‌های سطح‌بندی‌شده</h3><p>بر اساس JLPT، CEFR و HSK.</p>"
+  ],
+  [
+   "<h3>Hear every word</h3><p>Audio for words and sentences.</p>",
+   "<h3>هر کلمه را بشنوید</h3><p>صدا برای کلمه‌ها و جمله‌ها.</p>"
+  ],
+  [
+   "<h3>Spell it, type it, say it</h3><p>Harder practice as a word sticks.</p>",
+   "<h3>املا کنید، تایپ کنید، بگویید</h3><p>هر چه کلمه بیشتر جا بیفتد، تمرین سخت‌تر می‌شود.</p>"
+  ],
+  [
+   "<h3>Read it in context</h3><p>Stories and sentences at your level.</p>",
+   "<h3>در متن بخوانید</h3><p>داستان‌ها و جمله‌هایی در سطح شما.</p>"
+  ],
+  [
+   "<h3>Add your own words</h3><p>From a video, a lesson or a menu.</p>",
+   "<h3>کلمه‌های خودتان را اضافه کنید</h3><p>از یک ویدیو، یک درس یا یک منو.</p>"
+  ],
+  [
+   "<h3>Lock screen widget</h3><p>A new word through the day.</p>",
+   "<h3>ویجت صفحهٔ قفل</h3><p>یک کلمهٔ تازه در طول روز.</p>"
+  ],
+  [
+   "A chat with Kito the fox in Spanish, with a correction under the learner's message",
+   "یک گفتگوی اسپانیایی با Kito، روباه، همراه با تصحیحی زیر پیام زبان‌آموز"
+  ],
+  [
+   "Meet Kito",
+   "با Kito آشنا شوید"
+  ],
+  [
+   "Practise talking with Kito the fox",
+   "با Kito، روباه، مکالمه تمرین کنید"
+  ],
+  [
+   "Chat or call in the language you're learning",
+   "به زبانی که یاد می‌گیرید چت یا تماس بگیرید"
+  ],
+  [
+   "He fixes your mistakes as you go",
+   "اشتباه‌هایتان را همان موقع درست می‌کند"
+  ],
+  [
+   "Roleplays: order a coffee, check in at the airport",
+   "نقش‌آفرینی: قهوه سفارش بدهید، در فرودگاه پذیرش کنید"
+  ],
+  [
+   "Tap any message to see what it means",
+   "روی هر پیام بزنید تا معنی‌اش را ببینید"
+  ],
+  [
+   "<p class=\"eyebrow\">Free vs Pro</p>",
+   "<p class=\"eyebrow\">رایگان و Pro</p>"
+  ],
+  [
+   "Free gets you a long way",
+   "نسخهٔ رایگان شما را خیلی جلو می‌برد"
+  ],
+  [
+   "<h3>Free<small>No account needed</small></h3>",
+   "<h3>رایگان<small>بدون نیاز به حساب کاربری</small></h3>"
+  ],
+  [
+   "Every deck in all 56 languages",
+   "همهٔ مجموعه‌ها در هر 56 زبان"
+  ],
+  [
+   "<li><div>100 flashcards a day</div></li>",
+   "<li><div>100 فلش‌کارت در روز</div></li>"
+  ],
+  [
+   "Spaced repetition, streaks and quizzes",
+   "تکرار فاصله‌دار، پیاپی‌ها و آزمون‌ها"
+  ],
+  [
+   "<li><div>Your own words</div></li>",
+   "<li><div>کلمه‌های خودتان</div></li>"
+  ],
+  [
+   "<small>For when you're hooked</small>",
+   "<small>وقتی به یادگیری معتاد شدید</small>"
+  ],
+  [
+   "<li><div>Unlimited swiping</div></li>",
+   "<li><div>کشیدن نامحدود</div></li>"
+  ],
+  [
+   "<li><div>Natural-sounding voices</div></li>",
+   "<li><div>صداهایی با تلفظ طبیعی</div></li>"
+  ],
+  [
+   "Any word in three real sentences",
+   "هر کلمه در سه جملهٔ واقعی"
+  ],
+  [
+   "Custom decks on any topic",
+   "مجموعه‌های سفارشی دربارهٔ هر موضوعی"
+  ],
+  [
+   "<p class=\"eyebrow\">56 languages</p>",
+   "<p class=\"eyebrow\">56 زبان</p>"
+  ],
+  [
+   "<h2>Pick yours</h2>",
+   "<h2>زبانتان را انتخاب کنید</h2>"
+  ],
+  [
+   "All 56 languages and word lists",
+   "همهٔ 56 زبان و فهرست کلمه‌ها (به انگلیسی)"
+  ],
+  [
+   "How the flashcards work",
+   "فلش‌کارت‌ها چطور کار می‌کنند (به انگلیسی)"
+  ],
+  [
+   "Vocab Swiper vs Quizlet",
+   "Vocab Swiper و Quizlet (به انگلیسی)"
+  ],
+  [
+   "<li><a href=\"privacy/\">Privacy</a></li>",
+   "<li><a href=\"privacy/\">حریم خصوصی (به انگلیسی)</a></li>"
+  ],
+  [
+   "<h2>Questions</h2>",
+   "<h2>سؤال‌ها</h2>"
+  ],
+  [
+   "alt=\"Vocab Swiper app icon\"",
+   "alt=\"آیکون اپ Vocab Swiper\""
+  ],
+  [
+   "Learn your first word in a minute",
+   "اولین کلمه‌تان را در یک دقیقه یاد بگیرید"
+  ],
+  [
+   "<p>Free on iPhone and Android.</p>",
+   "<p>رایگان روی iPhone و Android.</p>"
+  ],
+  [
+   "Free to download · Pro unlocks premium voices and more",
+   "دانلود رایگان است · Pro صداهای ویژه و امکانات بیشتر را باز می‌کند"
+  ],
+  [
+   "aria-label=\"Languages\"><b>Learn a language</b>",
+   "aria-label=\"زبان‌ها\"><b>یک زبان یاد بگیرید</b>"
+  ],
+  [
+   "<a href=\"flashcards/\">Flashcard app</a>",
+   "<a href=\"flashcards/\">اپ فلش‌کارت</a>"
+  ],
+  [
+   "<a href=\"learn/\">Languages</a>",
+   "<a href=\"learn/\">زبان‌ها</a>"
+  ],
+  [
+   "<a href=\"privacy/\">Privacy</a> &nbsp;",
+   "<a href=\"privacy/\">حریم خصوصی</a> &nbsp;"
+  ],
+  [
+   "<a href=\"terms/\">Terms</a>",
+   "<a href=\"terms/\">شرایط استفاده</a>"
+  ],
+  [
+   "<a href=\"support/\">Support</a>",
+   "<a href=\"support/\">پشتیبانی</a>"
+  ],
+  [
+   "<a href=\"affiliates/\">Earn with us</a>",
+   "<a href=\"affiliates/\">همکاری در فروش</a>"
+  ],
+  [
+   "inDeck ? 'In deck' : 'Add'",
+   "inDeck ? 'در مجموعه' : 'ذخیره'"
+  ],
+  [
+   "textContent = 'Saved'",
+   "textContent = 'ذخیره شد'"
+  ]
+ ],
+ "faq": [
+  [
+   "آیا می‌شود با Vocab Swiper انگلیسی یاد گرفت؟",
+   "بله. در فید، ویدیوهای کوتاه و بلند انگلیسی هست که انگلیسی‌زبان‌های واقعی ساخته‌اند. روی هر کلمهٔ زیرنویس بزنید تا معنی‌اش را به فارسی ببینید، تلفظش را بشنوید و آن را ذخیره کنید. کلمه‌های ذخیره‌شده به شکل فلش‌کارت، از سطح A1 تا C2، دوباره پیش شما برمی‌گردند."
+  ],
+  [
+   "آیا واقعاً می‌شود با ویدیوهای کوتاه زبان یاد گرفت؟",
+   "ویدیوهای کوتاه به شما تمرین شنیدن با سرعت طبیعی می‌دهند، با کلمه‌هایی که مردم هر روز به کار می‌برند. Vocab Swiper زیرنویسی اضافه می‌کند که کلمه‌به‌کلمه رویش می‌زنید، و هر کلمه‌ای که ذخیره کنید به فلش‌کارتی تبدیل می‌شود که تا وقتی یادش بگیرید دوباره می‌آید."
+  ],
+  [
+   "زیرنویس‌هایی که می‌شود رویشان زد چطور کار می‌کنند؟",
+   "زیرنویس پایین هر ویدیو می‌آید: هر کلمه وقتی گفته می‌شود روشن می‌شود و ترجمه‌اش درست زیرش دیده می‌شود. روی یک کلمه بزنید تا ویدیو بایستد و معنی‌اش را نشان دهد. یک ضربهٔ دیگر و کلمه به مجموعهٔ شما اضافه می‌شود."
+  ],
+  [
+   "چه زبان‌هایی را می‌توانم یاد بگیرم؟",
+   "مجموعه‌های فلش‌کارت 56 زبان را پوشش می‌دهند، از جمله انگلیسی، ژاپنی، کره‌ای، چینی، اسپانیایی، فرانسوی، آلمانی، ایتالیایی، روسی، عربی و هندی. فید ویدیو بیش از 30 تا از آن‌ها را دارد. <a href=\"learn/\">همهٔ زبان‌ها و کلمه‌هایشان را ببینید (به انگلیسی) ←</a>"
+  ],
+  [
+   "آیا Vocab Swiper رایگان است؟",
+   "بله. دانلودش روی iPhone و Android رایگان است و همهٔ مجموعه‌ها، تکرار فاصله‌دار، پیاپی‌ها و آزمون‌ها رایگان‌اند. در طرح رایگان، روزی 100 فلش‌کارت دارید. اشتراک اختیاری Pro فلش‌کارت نامحدود، صداهایی با تلفظ طبیعی، جمله‌های نمونه و خواندنی‌های هوش مصنوعی نامحدود و مجموعه‌های سفارشی دربارهٔ هر موضوعی را باز می‌کند."
+  ],
+  [
+   "چه تفاوتی با اپ‌های دیگر یادگیری زبان دارد؟",
+   "Vocab Swiper از ویدیوهایی شروع می‌کند که زبان‌مادری‌ها ساخته‌اند و بعد با فلش‌کارت‌هایی که تکرار فاصله‌دار FSRS دارند کاری می‌کند کلمه‌ها در ذهنتان بمانند. از یک اپ فلش‌کارت می‌آیید؟ <a href=\"compare/quizlet-alternative/\">مقایسه با Quizlet را ببینید (به انگلیسی) ←</a>"
+  ],
+  [
+   "آیا بدون اینترنت کار می‌کند؟",
+   "مجموعه‌های فلش‌کارت و مرورهایتان روی گوشی می‌ماند، پس حتی در هواپیما هم می‌توانید درس بخوانید. ویدیوها، جمله‌های نمونهٔ هوش مصنوعی و صداهای ویژه به اینترنت نیاز دارند."
+  ]
+ ],
+ "ld_desc": "اپی برای یادگیری انگلیسی با ویدیوهای واقعی: روی کلمه‌ای که بلد نیستید بزنید تا معنی‌اش را به فارسی ببینید و با فلش‌کارت‌های کشیدنی و تکرار فاصله‌دار FSRS آن را به خاطر بسپارید. 55 زبان دیگر را هم آموزش می‌دهد.",
+ "names": {
+  "Albanian": "آلبانیایی",
+  "Amharic": "امهری",
+  "Arabic": "عربی",
+  "Armenian": "ارمنی",
+  "Bengali": "بنگالی",
+  "Bulgarian": "بلغاری",
+  "Chinese": "چینی",
+  "Croatian": "کرواتی",
+  "Czech": "چکی",
+  "Danish": "دانمارکی",
+  "Dutch": "هلندی",
+  "Estonian": "استونیایی",
+  "Filipino": "فیلیپینی",
+  "Finnish": "فنلاندی",
+  "French": "فرانسوی",
+  "Georgian": "گرجی",
+  "German": "آلمانی",
+  "Greek": "یونانی",
+  "Gujarati": "گجراتی",
+  "Hebrew": "عبری",
+  "Hindi": "هندی",
+  "Hungarian": "مجاری",
+  "Icelandic": "ایسلندی",
+  "Indonesian": "اندونزیایی",
+  "Irish": "ایرلندی",
+  "Italian": "ایتالیایی",
+  "Japanese": "ژاپنی",
+  "Korean": "کره‌ای",
+  "Latvian": "لتونیایی",
+  "Lithuanian": "لیتوانیایی",
+  "Malay": "مالایی",
+  "Marathi": "مراتی",
+  "Māori": "مائوری",
+  "Norwegian": "نروژی",
+  "Persian": "فارسی",
+  "Polish": "لهستانی",
+  "Portuguese": "پرتغالی",
+  "Punjabi": "پنجابی",
+  "Romanian": "رومانیایی",
+  "Russian": "روسی",
+  "Samoan": "ساموآیی",
+  "Serbian": "صربی",
+  "Slovak": "اسلواکی",
+  "Slovenian": "اسلوونیایی",
+  "Spanish": "اسپانیایی",
+  "Swahili": "سواحیلی",
+  "Swedish": "سوئدی",
+  "Tamil": "تامیلی",
+  "Thai": "تایلندی",
+  "Turkish": "ترکی",
+  "Ukrainian": "اوکراینی",
+  "Urdu": "اردو",
+  "Vietnamese": "ویتنامی",
+  "Welsh": "ولزی",
+  "Yoruba": "یوروبا",
+  "Zulu": "زولو"
+ },
+ "en_lines": [
+  {
+   "tr": "برای صبحانه یک کاپوچینو و یک کورنتو برداشتم.",
+   "w": [
+    [
+     "For",
+     "برای"
+    ],
+    [
+     "breakfast,*",
+     "صبحانه"
+    ],
+    [
+     "I",
+     "من"
+    ],
+    [
+     "grabbed",
+     "برداشتم"
+    ],
+    [
+     "a",
+     "یک"
+    ],
+    [
+     "cappuccino",
+     "کاپوچینو"
+    ],
+    [
+     "and*",
+     "و"
+    ],
+    [
+     "a",
+     "یک"
+    ],
+    [
+     "cornetto.",
+     "کروسان ایتالیایی"
+    ]
+   ]
+  },
+  {
+   "tr": "بعد از کنار این درخت پرتقال رد شدم و یکی چیدم،",
+   "w": [
+    [
+     "Then",
+     "بعد"
+    ],
+    [
+     "I",
+     "من"
+    ],
+    [
+     "passed",
+     "رد شدم"
+    ],
+    [
+     "by",
+     "از کنار"
+    ],
+    [
+     "this*",
+     "این"
+    ],
+    [
+     "orange*",
+     "پرتقال"
+    ],
+    [
+     "tree,*",
+     "درخت"
+    ],
+    [
+     "so",
+     "پس"
+    ],
+    [
+     "I",
+     "من"
+    ],
+    [
+     "picked",
+     "چیدم"
+    ],
+    [
+     "one,",
+     "یکی"
+    ]
+   ]
+  },
+  {
+   "tr": "اما از داخل کمی عجیب به نظر می‌رسید،",
+   "w": [
+    [
+     "but*",
+     "اما"
+    ],
+    [
+     "it",
+     "آن (پرتقال)"
+    ],
+    [
+     "looked",
+     "به نظر می‌رسید"
+    ],
+    [
+     "a",
+     "کمی"
+    ],
+    [
+     "little",
+     "کمی"
+    ],
+    [
+     "weird",
+     "عجیب"
+    ],
+    [
+     "on",
+     "در"
+    ],
+    [
+     "the",
+     "(حرف تعریف)"
+    ],
+    [
+     "inside,",
+     "داخل"
+    ]
+   ]
+  },
+  {
+   "tr": "برای همین راهم را ادامه دادم و این جا را پیدا کردم که آب انار تازه می‌فروخت،",
+   "w": [
+    [
+     "so",
+     "پس"
+    ],
+    [
+     "I",
+     "من"
+    ],
+    [
+     "kept",
+     "ادامه دادم"
+    ],
+    [
+     "walking*",
+     "راه رفتن"
+    ],
+    [
+     "and",
+     "و"
+    ],
+    [
+     "found*",
+     "پیدا کردم"
+    ],
+    [
+     "this",
+     "این"
+    ],
+    [
+     "place*",
+     "جا"
+    ],
+    [
+     "to",
+     "برای"
+    ],
+    [
+     "get",
+     "گرفتن"
+    ],
+    [
+     "fresh*",
+     "تازه"
+    ],
+    [
+     "pomegranate",
+     "انار"
+    ],
+    [
+     "juice,*",
+     "آب میوه"
+    ]
+   ]
+  }
+ ],
+ "lines": {
+  "I want you to tell me three sources of energy.": "از تو می‌خواهم سه منبع انرژی بگویی.",
+  "Three sources of energy. Uh, you got me there.": "سه منبع انرژی. اوه، مرا گیر انداختی.",
+  "And what's that, so fast?": "این دیگر چیست، این‌قدر سریع؟",
+  "Tell me three sources of energy.": "سه منبع انرژی بگو.",
+  "Five of the newest street food picks in Kawagoe.": "پنج غذای خیابانی تازه در کاواگوئه.",
+  "First, a place that only just opened": "اول، جایی که تازه باز شده",
+  "with crêpes that are a hit all over Japan.": "با کِرِپ‌هایی که در تمام ژاپن پرطرفدارند.",
+  "\"Crêpe and Espresso and\".": "\"Crêpe and Espresso and\".",
+  "The one you can only get in Kawagoe…": "همانی که فقط در کاواگوئه گیرت می‌آید…",
+  "And at home, my parents speak English to each other.": "و در خانه، پدر و مادرم با هم انگلیسی حرف می‌زنند.",
+  "We speak French between brothers and sisters.": "ما برادرها و خواهرها با هم فرانسوی حرف می‌زنیم.",
+  "We speak Swedish to my mum.": "با مادرم سوئدی حرف می‌زنیم.",
+  "We don't speak to my dad.": "با پدرم حرف نمی‌زنیم.",
+  "What nagging do you hate hearing at Chuseok?": "در چوسوک شنیدن کدام نق‌زدن را از همه بیشتر بدتان می‌آید؟",
+  "Are you dating? When will you get a boyfriend?": "دوست‌پسر داری؟ کی دوست‌پسر پیدا می‌کنی؟",
+  "Got a girlfriend yet?": "هنوز دوست‌دختر پیدا کرده‌ای؟",
+  "When are you going to date?": "کی می‌خواهی وارد رابطه شوی؟",
+  "As you can see, people here are so hot": "همان‌طور که می‌بینید، مردم اینجا آن‌قدر گرمشان است",
+  "that they've started speaking \"sweaty German\".": "که شروع کرده‌اند «آلمانی عرق‌کرده» حرف بزنند.",
+  "What else do you call a heatwave?": "گرمازدگی را چه اسم دیگری می‌شود گذاشت؟",
+  "No idea.": "نمی‌دانم."
+ },
+ "mean": {
+  "I": "من",
+  "I want": "می‌خواهم",
+  "that": "که",
+  "you": "تو",
+  "me": "به من",
+  "tell (after \"quiero que\")": "بگو (بعد از \"quiero que\")",
+  "three": "سه",
+  "sources": "منبع‌ها",
+  "of": "از",
+  "energy": "انرژی",
+  "uh": "اِ…",
+  "me, myself": "خودم",
+  "I got burned": "سوختم",
+  "there": "آنجا",
+  "and": "و",
+  "what": "چه",
+  "is": "است",
+  "so": "این‌قدر",
+  "fast": "سریع",
+  "tell me": "به من بگو",
+  "Kawagoe, a town near Tokyo": "کاواگوئه، شهری نزدیک توکیو",
+  "newest": "تازه‌ترین",
+  "eating as you walk around": "خوردن موقع گردش",
+  "recommended": "پیشنهادی",
+  "five picks": "پنج انتخاب",
+  "first of all": "اول از همه",
+  "recently": "تازگی",
+  "opened": "باز شد",
+  "only just (casual)": "تازه (محاوره‌ای)",
+  "all over Japan": "در تمام ژاپن",
+  "hugely popular": "فوق‌العاده پرطرفدار",
+  "crêpes": "کِرِپ‌ها",
+  "can eat": "می‌شود خورد",
+  "crêpe and": "کِرِپ و",
+  "espresso and": "اسپرسو و",
+  "in Kawagoe": "در کاواگوئه",
+  "only (with a negative)": "فقط (با منفی)",
+  "can't eat": "نمی‌شود خورد",
+  "the one that": "همان که",
+  "my": "پدر و مادرم",
+  "parents": "پدر و مادر",
+  "at home": "در خانه",
+  "they": "آن‌ها",
+  "speak": "حرف می‌زنند",
+  "English": "انگلیسی",
+  "between": "بین",
+  "them": "خودشان",
+  "us": "ما",
+  "we (everyday)": "ما (محاوره‌ای)",
+  "French": "فرانسوی",
+  "brothers": "برادرها",
+  "sisters": "خواهرها",
+  "Swedish": "سوئدی",
+  "to": "با",
+  "mother": "مادر",
+  "not": "نه",
+  "father": "پدر",
+  "Chuseok, the harvest holiday": "چوسوک، جشن برداشت محصول",
+  "at the time of": "در زمان",
+  "hearing": "شنیدن",
+  "hated, unwanted": "ناخواسته، بدآمده",
+  "nagging": "نق‌زدن",
+  "if there is": "اگر هست",
+  "are you dating?": "دوست‌پسر داری؟",
+  "boyfriend": "دوست‌پسر",
+  "when": "کی",
+  "will you make": "پیدا می‌کنی",
+  "girlfriend": "دوست‌دختر",
+  "got one?": "پیدا کرده‌ای؟",
+  "dating": "رابطه",
+  "will you do": "انجام می‌دهی",
+  "as": "همان‌طور که",
+  "you (formal)": "شما (رسمی)",
+  "see": "می‌بینید",
+  "the": "(حرف تعریف)",
+  "people": "مردم",
+  "here": "اینجا",
+  "hot": "گرم",
+  "start": "شروع می‌کنند",
+  "a pun: schwitzen (to sweat) + Swiss German": "جناس: schwitzen (عرق کردن) + آلمانی سوئیسی",
+  "how": "چطور",
+  "calls": "می‌نامند",
+  "one, you": "آدم، شما",
+  "a": "یک",
+  "heatwave": "گرمازدگی",
+  "else": "دیگر",
+  "no": "هیچ",
+  "idea": "فکر"
+ },
+ "mean_at": [
+  [
+   "eso",
+   "that",
+   "آن"
+  ],
+  [
+   "ist",
+   "is",
+   "است"
+  ],
+  [
+   "parlent",
+   "speak",
+   "حرف می‌زنند"
+  ],
+  [
+   "ma",
+   "my",
+   "من (مال من)"
+  ],
+  [
+   "mon",
+   "my",
+   "من (مال من)"
+  ],
+  [
+   "zu",
+   "to",
+   "به"
+  ]
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "deck": "cs",
+ "code": "cs",
+ "dir": "ltr",
+ "folder": "cs",
+ "hub": "",
+ "home": false,
+ "store_tag": "cs",
+ "ui": {
+  "get": "Stáhnout aplikaci",
+  "badge": [
+   [
+    "Download on the App Store",
+    "Stáhnout z App Store"
+   ],
+   [
+    "DOWNLOAD ON THE",
+    "STÁHNOUT Z"
+   ],
+   [
+    "Get it on Google Play",
+    "Stáhnout z Google Play"
+   ],
+   [
+    "GET IT ON",
+    "STÁHNOUT Z"
+   ]
+  ],
+  "foot": [
+   [
+    "Flashcard app",
+    "Aplikace s kartičkami"
+   ],
+   [
+    "Languages",
+    "Jazyky"
+   ],
+   [
+    "Privacy",
+    "Soukromí"
+   ],
+   [
+    "Support",
+    "Podpora"
+   ]
+  ]
+ },
+ "common": {
+  "slug": "nejcastejsi-anglicka-slova",
+  "title": "1000 nejčastějších anglických slov (s překladem)",
+  "desc": "1000 anglických slov, která se nejčastěji říkají ve filmech a seriálech, popořadě, s výslovností, překladem do češtiny a úrovní od A1 do C2.",
+  "h1": "1000 nejčastějších anglických slov",
+  "lede": "V pořadí, v jakém zaznívají ve filmech a seriálech, každé s výslovností, překladem a úrovní. Klepni na reproduktor a uslyšíš slovo.",
+  "home": "Domů",
+  "hub_crumb": "",
+  "crumb": "1000 nejčastějších slov",
+  "facts": [
+   [
+    "{p100} %",
+    "slov, která zazní ve filmech a seriálech, patří mezi prvních 100 slov tohoto seznamu."
+   ],
+   [
+    "{p1000} %",
+    "patří mezi těchto 1000 slov. Nauč se je jako první a budeš rozumět velké části běžné angličtiny."
+   ],
+   [
+    "10 000+",
+    "anglických slov ve sbírce Vocab Swiper, od A1 do C2, s překladem do češtiny."
+   ]
+  ],
+  "hide": "Skrýt překlady a otestovat se",
+  "tap": "Když jsou překlady skryté, klepnutím na slovo si ho ověříš.",
+  "jump": "Přejít na",
+  "col_word": "Slovo",
+  "col_ipa": "Výslovnost",
+  "col_mean": "Překlad",
+  "col_level": "Úroveň",
+  "hear": "Poslech",
+  "how_h": "Jak se tato slova učit",
+  "how": [
+   [
+    "Uč se je popořadě",
+    "Seznam začíná slovy, která slyšíš nejčastěji. Prvních 100 tvoří asi {p100} % všeho, co lidé říkají, takže se vyplatí nejrychleji."
+   ],
+   [
+    "Otestuj se dřív, než se podíváš",
+    "Skryj překlady, přečti si každé slovo a řekni, co znamená, než si to ověříš. Vybavování slova z paměti ho zafixuje mnohem líp než další čtení."
+   ],
+   [
+    "Poslouchej je ve skutečných větách",
+    "Slovo, které jsi slyšel ve skutečné větě, si zapamatuješ snáz. Krátká videa s titulky ti ukážou každé slovo mnohokrát, v souvislostech."
+   ]
+  ],
+  "faq_h": "Otázky",
+  "faq": [
+   [
+    "Jaká jsou nejčastější slova v angličtině?",
+    "Nejčastější anglická slova jsou krátká a všední: you, the, to, it, and, of, is, in. Tento seznam je řadí podle toho, jak často zaznívají ve filmech a seriálech, takže odráží mluvenou angličtinu."
+   ],
+   [
+    "Kolik anglických slov potřebuji znát?",
+    "Prvních 1000 slov z tohoto seznamu tvoří asi {p1000} % slov, která zaznívají ve filmech a seriálech. K porozumění většině rozhovorů potřebuješ několik tisíc slov. Vědci uvádějí 6 000 až 7 000 slovních rodin pro filmy a konverzaci (Nation, 2006)."
+   ],
+   [
+    "Jak byl tento seznam vytvořen?",
+    "Slova pocházejí z anglické sbírky Vocab Swiper, tedy z týchž více než 10 000 slov, která aplikace učí. Pořadí určuje, jak často se každé slovo objevuje v titulcích k filmům a seriálům. Slovní spojení s pomlčkou, jména a popisky zvuků jako [smích] jsme vynechali."
+   ],
+   [
+    "Jak se tato slova naučit rychle?",
+    "Uč se každý den několik slov a testuj se místo opakovaného čtení. Aplikace Vocab Swiper ukazuje anglická slova v krátkých videích s titulky, na které můžeš klepnout, a pak je vrací jako kartičky těsně předtím, než bys je zapomněl."
+   ]
+  ],
+  "cta_h": "Uč se tato slova s Vocab Swiper",
+  "cta_p": "Sleduj krátká videa v angličtině, klepni na slovo, které neznáš, a přejetím kartiček si ho ulož. Zdarma pro iPhone a Android.",
+  "more_h": "Další bezplatné procvičování angličtiny",
+  "lessons": "",
+  "home_link": "",
+  "credit": "Slova, výslovnost a úrovně: anglická sbírka Vocab Swiper. Pořadí: četnost v titulcích k filmům a seriálům."
+ }
+}

@@ -1,0 +1,192 @@
+{
+  "deck": "tr",
+  "code": "tr",
+  "dir": "ltr",
+  "folder": "tr",
+  "hub": "ingilizce",
+  "home": true,
+  "store_tag": "tr",
+  "ui": {
+    "get": "Uygulamayı indir",
+    "badge": [
+      [
+        "Download on the App Store",
+        "App Store'dan indirin"
+      ],
+      [
+        "DOWNLOAD ON THE",
+        "iPhone için"
+      ],
+      [
+        "Get it on Google Play",
+        "Google Play'DEN ALIN"
+      ],
+      [
+        "GET IT ON",
+        "Android için"
+      ]
+    ],
+    "foot": [
+      [
+        "Flashcard app",
+        "Kelime kartı uygulaması"
+      ],
+      [
+        "Languages",
+        "Diller"
+      ],
+      [
+        "Privacy",
+        "Gizlilik"
+      ],
+      [
+        "Support",
+        "Destek"
+      ]
+    ]
+  },
+  "common": {
+    "slug": "en-cok-kullanilan-1000-ingilizce-kelime",
+    "title": "En çok kullanılan 1000 İngilizce kelime (anlamlarıyla)",
+    "desc": "Film ve dizilerde en çok geçen 1000 İngilizce kelime, sırayla: okunuşu, Türkçe karşılığı ve A1'den C2'ye seviyesiyle.",
+    "h1": "En çok kullanılan 1000 İngilizce kelime",
+    "lede": "Film ve dizilerde geçme sırasına göre, her biri okunuşu, Türkçe karşılığı ve seviyesiyle. Kelimeyi dinlemek için hoparlöre dokun.",
+    "home": "Ana sayfa",
+    "hub_crumb": "İngilizce",
+    "crumb": "En çok kullanılan 1000 kelime",
+    "facts": [
+      [
+        "%{p100}",
+        "Film ve dizilerde söylenen kelimelerin bu listedeki ilk 100 kelimeden biri olma oranı."
+      ],
+      [
+        "%{p1000}",
+        "Bu 1000 kelimeden biri. Önce bunları öğrenirsen günlük İngilizcenin büyük kısmını takip edebilirsin."
+      ],
+      [
+        "10.000+",
+        "İngilizce kelime, Vocab Swiper destesinde A1'den C2'ye, bunları öğrendikten sonrası için."
+      ]
+    ],
+    "hide": "Türkçe karşılıkları gizle ve kendini test et",
+    "tap": "Karşılıklar gizliyken kontrol etmek için birine dokun.",
+    "jump": "Git",
+    "col_word": "Kelime",
+    "col_ipa": "Okunuş",
+    "col_mean": "Türkçe karşılığı",
+    "col_level": "Seviye",
+    "hear": "Dinle",
+    "how_h": "Bu kelimeler nasıl öğrenilir",
+    "how": [
+      [
+        "Sırayla öğren",
+        "Liste en çok duyduğun kelimelerle başlar. İlk 100 kelime, söylenen her şeyin yaklaşık %{p100}'ünü oluşturur, bu yüzden en hızlı karşılığını verir."
+      ],
+      [
+        "Bakmadan önce kendini test et",
+        "Karşılıkları gizle, her kelimeyi oku ve kontrol etmeden önce ne demek olduğunu söyle. Kelimeyi hafızadan çıkarmak, tekrar okumaktan çok daha kalıcıdır."
+      ],
+      [
+        "Gerçek cümlelerde duy",
+        "Gerçek bir cümlede duyduğun kelimeyi hatırlamak daha kolaydır. Altyazılı kısa videolar her kelimeyi sana bağlam içinde birçok kez gösterir."
+      ]
+    ],
+    "faq_h": "Sorular",
+    "faq": [
+      [
+        "İngilizcede en çok kullanılan kelimeler hangileri?",
+        "En sık kullanılan İngilizce kelimeler kısa, gündelik kelimelerdir: you, the, to, it, and, of, is, in. Bu liste kelimeleri film ve dizilerde söylenme sırasına göre dizer, yani konuşma İngilizcesini yansıtır."
+      ],
+      [
+        "Kaç İngilizce kelime bilmem gerekir?",
+        "Bu listedeki ilk 1000 kelime, film ve dizilerde söylenen kelimelerin yaklaşık %{p1000}'sini oluşturur. Konuşmaların çoğunu takip etmek için birkaç bin kelime gerekir. Araştırmacılar film ve sohbet için 6.000 ile 7.000 kelime ailesinden söz ediyor (Nation, 2006)."
+      ],
+      [
+        "Bu liste nasıl hazırlandı?",
+        "Kelimeler Vocab Swiper İngilizce destesinden geliyor, yani uygulamanın öğrettiği 10.000'den fazla kelimeden. Sıralama, her kelimenin film ve dizi altyazılarında geçme sıklığına göre yapıldı. Tireli ifadeler, özel isimler ve [kahkaha] gibi ses etiketleri listeye alınmadı."
+      ],
+      [
+        "Bu kelimeleri hızlı nasıl öğrenirim?",
+        "Her gün birkaç kelime öğren ve yeniden okumak yerine kendini test et. Vocab Swiper uygulaması İngilizce kelimeleri dokunabileceğin altyazılı kısa videolarda gösterir, sonra unutmadan hemen önce kelime kartı olarak geri getirir."
+      ]
+    ],
+    "cta_h": "Bu kelimeleri Vocab Swiper ile öğren",
+    "cta_p": "İngilizce kısa videolar izle, bilmediğin kelimeye dokunup Türkçe anlamını gör ve kelime kartı olarak kaydet. iPhone ve Android'de ücretsiz.",
+    "more_h": "Daha fazla ücretsiz İngilizce çalışma",
+    "lessons": "İngilizce dersleri: kelimeler, phrasal verb'ler ve deyimler",
+    "home_link": "",
+    "credit": "Kelimeler, okunuş ve seviyeler: Vocab Swiper İngilizce destesi. Sıralama: her kelimenin film ve dizi altyazılarında geçme sıklığı."
+  },
+  "en_lessons": {
+    "crumbs": [
+      "Ana sayfa",
+      "İngilizce"
+    ],
+    "hub_title": "Ücretsiz İngilizce dersleri: kelimeler, kalıplar ve hatalar",
+    "hub_desc": "Türkçe konuşanlar için kısa İngilizce listeleri: iş ve seyahat kelimeleri, phrasal verb'ler, deyimler ve sık yapılan hatalar, hepsi örnek cümlelerle.",
+    "hub_h1": "Türkçe konuşanlar için İngilizce",
+    "hub_lede": "Kısa listeler, her kelime için bir İngilizce örnek cümle. Dinlemek için hoparlöre dokunun.",
+    "hear": "Dinle",
+    "mean": "Basit İngilizceyle anlamı:",
+    "wrong": "Yanlış",
+    "right": "Doğru",
+    "cta_h": "Gerçek videolarla İngilizce öğrenin",
+    "cta_p": "Bilmediğiniz kelimeye dokunun ve Türkçe anlamını görün. Kaydettiğiniz her kelime kelime kartı olarak geri gelir. Ücretsiz, reklamsız ve hesap gerektirmez.",
+    "more": "Diğer İngilizce listeleri",
+    "all": "Tüm İngilizce listeleri →",
+    "test": [
+      "İngilizce kelime testi",
+      "seviyenizi (A1'den C2'ye) ve kaç kelime bildiğinizi öğrenin. 36 soru, yaklaşık 4 dakika."
+    ],
+    "lessons": {
+      "job-interview-en": [
+        "is-gorusmesi-icin-ingilizce-kelimeler",
+        "İş görüşmesi için 8 İngilizce kelime",
+        "İş görüşmesinde duyacağınız hire, skills ve salary gibi İngilizce kelimeler, her biri örnek cümleyle.",
+        "Görüşmeye girmeden önce bunları öğrenin. Her kelimenin anlamı ve bir örnek cümlesi var."
+      ],
+      "phrasal-verbs-daily-en": [
+        "gunluk-phrasal-verbler",
+        "Her gün duyacağınız 8 phrasal verb",
+        "Wake up, give up, find out, hang out: İngilizcenin en yaygın phrasal verb'leri, anlamları ve örnek cümleleriyle.",
+        "Bir fiil ve küçük bir sözcük yeni bir anlam oluşturur. Bunlar her konuşmada karşınıza çıkar."
+      ],
+      "airport-en": [
+        "havalimaninda-ingilizce",
+        "Havalimanı için 8 İngilizce kelime",
+        "Check in, boarding pass, gate, delay: havalimanında gereken İngilizce, örnek cümlelerle.",
+        "Check-in'den kapıya kadar. Her kelimenin yolculukta kullanabileceğiniz bir cümlesi var."
+      ],
+      "ordering-food-en": [
+        "ingilizce-yemek-siparisi",
+        "Yemek siparişi için 8 İngilizce kalıp",
+        "A table for two, menu, the bill: restoranda yemek siparişi vermek için İngilizce kalıplar, örneklerle.",
+        "Gelişten hesabı istemeye kadar. Bugün bir restoranda kullanabileceğiniz kısa kalıplar."
+      ],
+      "idioms-1-en": [
+        "ingilizce-deyimler",
+        "8 İngilizce deyim ve anlamları",
+        "A piece of cake, break the ice ve diğer İngilizce deyimler, anlamları ve örnek cümleyle.",
+        "Anadili İngilizce olanların sürekli kullandığı ifadeler. Kelimesi kelimesine çevrilince anlamsız kalırlar."
+      ],
+      "uk-vs-us-en": [
+        "ingiliz-ve-amerikan-ingilizcesi",
+        "İngiliz ve Amerikan İngilizcesinde değişen 8 kelime",
+        "Flat ya da apartment, lift ya da elevator: İngiliz ve Amerikan İngilizcesinde farklı olan kelimeler, örneklerle.",
+        "Aynı şeyin iki adı var. Hangisinin İngiltere'de, hangisinin ABD'de kullanıldığına bakın."
+      ],
+      "say-or-tell-en": [
+        "say-mi-tell-mi",
+        "Say mi tell mi? Bırakmanız gereken 6 hata",
+        "İngilizcede say ne zaman, tell ne zaman kullanılır: 6 yaygın hata, her biri doğru cümleyle.",
+        "Türkçede ikisi için de çoğunlukla «söylemek» deriz, İngilizcede ise say ve tell farklı kullanılır. Kural tek satıra sığar."
+      ],
+      "since-for-ago-en": [
+        "since-for-ago-farki",
+        "Since, for mu ago mu? Düzeltmeniz gereken 6 hata",
+        "İngilizcede since, for ve ago nasıl kullanılır: 6 yaygın hata, her biri doğru cümleyle.",
+        "Üçü de zamandan söz eder ama her birinin kuralı ayrıdır. Burada altı yaygın hatayı görürsünüz."
+      ]
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+ "deck": "hu",
+ "code": "hu",
+ "dir": "ltr",
+ "folder": "hu",
+ "hub": "",
+ "home": false,
+ "store_tag": "hu",
+ "ui": {
+  "get": "Töltsd le az appot",
+  "badge": [
+   [
+    "Download on the App Store",
+    "Letöltés az App Store-ból"
+   ],
+   [
+    "DOWNLOAD ON THE",
+    "LETÖLTÉS INNEN:"
+   ],
+   [
+    "Get it on Google Play",
+    "Letöltés innen: Google Play"
+   ],
+   [
+    "GET IT ON",
+    "LETÖLTÉS INNEN:"
+   ]
+  ],
+  "foot": [
+   [
+    "Flashcard app",
+    "Szókártya app"
+   ],
+   [
+    "Languages",
+    "Nyelvek"
+   ],
+   [
+    "Privacy",
+    "Adatvédelem"
+   ],
+   [
+    "Support",
+    "Támogatás"
+   ]
+  ]
+ },
+ "common": {
+  "slug": "leggyakoribb-angol-szavak",
+  "title": "A 1000 leggyakoribb angol szó (magyar fordítással)",
+  "desc": "A filmekben és sorozatokban legtöbbször elhangzó 1000 angol szó sorrendben, kiejtéssel, magyar fordítással és A1-től C2-ig terjedő szinttel.",
+  "h1": "A 1000 leggyakoribb angol szó",
+  "lede": "Abban a sorrendben, ahogy a filmekben és sorozatokban elhangzanak, mindegyik kiejtéssel, fordítással és szinttel. Koppints a hangszóróra, és meghallgathatod a szót.",
+  "home": "Kezdőlap",
+  "hub_crumb": "",
+  "crumb": "1000 leggyakoribb szó",
+  "facts": [
+   [
+    "{p100} %",
+    "a filmekben és sorozatokban elhangzó szavaknak ennek a listának az első 100 szava közül való."
+   ],
+   [
+    "{p1000} %",
+    "ennek az 1000 szónak az egyike. Tanuld meg őket először, és a mindennapi angol nagy részét követni tudod majd."
+   ],
+   [
+    "10 000+",
+    "angol szó a Vocab Swiper szókészletében, A1-től C2-ig, magyar fordítással."
+   ]
+  ],
+  "hide": "Fordítások elrejtése és önellenőrzés",
+  "tap": "Ha a fordítások el vannak rejtve, koppints egyre az ellenőrzéshez.",
+  "jump": "Ugrás ide",
+  "col_word": "Szó",
+  "col_ipa": "Kiejtés",
+  "col_mean": "Fordítás",
+  "col_level": "Szint",
+  "hear": "Meghallgatás",
+  "how_h": "Hogyan tanuld ezeket a szavakat",
+  "how": [
+   [
+    "Tanuld őket sorrendben",
+    "A lista azokkal a szavakkal kezdődik, amelyeket a leggyakrabban hallasz. Az első 100 szó a kimondott szavak körülbelül {p100} %-át adja, ezért ezek térülnek meg a leggyorsabban."
+   ],
+   [
+    "Teszteld magad, mielőtt ránézel",
+    "Rejtsd el a fordításokat, olvasd el a szót, és mondd meg, mit jelent, mielőtt ellenőrzöd. A szó előhívása az emlékezetből sokkal jobban rögzíti, mint ha újra elolvasod."
+   ],
+   [
+    "Hallgasd őket valódi mondatokban",
+    "Egy valódi mondatban hallott szóra könnyebb emlékezni. A feliratos rövid videók minden szót sokszor megmutatnak, szövegkörnyezetben."
+   ]
+  ],
+  "faq_h": "Kérdések",
+  "faq": [
+   [
+    "Melyek a leggyakoribb szavak angolul?",
+    "A leggyakoribb angol szavak rövidek és hétköznapiak: you, the, to, it, and, of, is, in. Ez a lista abban a sorrendben mutatja őket, ahogy a filmekben és sorozatokban elhangzanak, így a beszélt angolt tükrözi."
+   ],
+   [
+    "Hány angol szót kell tudnom?",
+    "A lista első 1000 szava a filmekben és sorozatokban elhangzó szavak körülbelül {p1000} %-át teszi ki. A legtöbb beszélgetés követéséhez néhány ezer szó kell. A kutatók filmekhez és társalgáshoz 6000-7000 szócsaládot tartanak szükségesnek (Nation, 2006)."
+   ],
+   [
+    "Hogyan készült ez a lista?",
+    "A szavak a Vocab Swiper angol szókészletéből valók, abból a több mint 10 000 szóból, amelyet az app tanít. A sorrend azt követi, hogy az egyes szavak milyen gyakran szerepelnek a filmek és sorozatok feliratában. A kötőjeles kifejezések, a nevek és a hangjelölések, például a [nevetés] kimaradtak."
+   ],
+   [
+    "Hogyan tanulhatom meg gyorsan ezeket a szavakat?",
+    "Tanulj naponta néhányat, és ellenőrizd magad az újraolvasás helyett. A Vocab Swiper app rövid, feliratos videókban mutatja az angol szavakat, amelyekre rá lehet koppintani, majd szókártyaként hozza vissza őket közvetlenül azelőtt, hogy elfelejtenéd."
+   ]
+  ],
+  "cta_h": "Tanuld ezeket a szavakat a Vocab Swiperrel",
+  "cta_p": "Nézz rövid angol videókat, koppints az ismeretlen szavakra, és húzd a szókártyákat, hogy megjegyezd őket. Ingyenes iPhone-ra és Androidra.",
+  "more_h": "További ingyenes angol gyakorlás",
+  "lessons": "",
+  "home_link": "",
+  "credit": "Szavak, kiejtés és szintek: a Vocab Swiper angol szókészlete. Sorrend: gyakoriság a filmek és sorozatok feliratában."
+ }
+}

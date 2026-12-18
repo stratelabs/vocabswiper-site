@@ -1,0 +1,87 @@
+{
+  "_about": "English source for the word-list page (common_words.py). Other languages copy these keys. {p100} and {p1000} are filled in by the script.",
+  "deck": "en",
+  "code": "en",
+  "dir": "ltr",
+  "folder": "english",
+  "hub": "",
+  "home": false,
+  "store_tag": "en-words",
+  "ui": {
+    "get": "",
+    "badge": [],
+    "foot": []
+  },
+  "common": {
+    "slug": "1000-most-common-words",
+    "title": "The 1000 Most Common English Words (with Meanings)",
+    "desc": "The 1000 English words people say most, in order, from films and TV shows. Each with its pronunciation, a short meaning and its level, A1 to C2.",
+    "h1": "The 1000 most common English words",
+    "lede": "In the order people say them in films and TV shows, each with its pronunciation, a short meaning and its level. Tap the speaker to hear a word.",
+    "home": "Home",
+    "hub_crumb": "",
+    "crumb": "1000 most common words",
+    "facts": [
+      [
+        "{p100}%",
+        "of the words said in films and TV shows are one of the first 100 words on this list."
+      ],
+      [
+        "{p1000}%",
+        "are one of these 1000 words. Learn them first and you can follow a lot of everyday English."
+      ],
+      [
+        "10,000+",
+        "English words in the Vocab Swiper deck, from A1 to C2, for when you know these."
+      ]
+    ],
+    "hide": "Hide the meanings and test yourself",
+    "tap": "With the meanings hidden, tap one to check it.",
+    "jump": "Jump to",
+    "col_word": "Word",
+    "col_ipa": "Pronunciation",
+    "col_mean": "Meaning",
+    "col_level": "Level",
+    "hear": "Listen",
+    "how_h": "How to learn these words",
+    "how": [
+      [
+        "Learn them in order",
+        "The list starts with the words you hear most. The first 100 make up about {p100}% of everything people say, so they pay off fastest."
+      ],
+      [
+        "Test yourself before you look",
+        "Hide the meanings, read each word and say what it means before you check. Pulling a word from memory makes it stick far better than reading it again."
+      ],
+      [
+        "Hear them in real sentences",
+        "A word you have heard in a real sentence is easier to remember. Short videos with captions give you each word many times, in context."
+      ]
+    ],
+    "faq_h": "Questions",
+    "faq": [
+      [
+        "What are the most common words in English?",
+        "The most common English words are short, everyday ones: you, the, to, it, and, of, is, in. This list puts them in the order people say them in films and TV shows, so it reflects spoken English."
+      ],
+      [
+        "How many English words do I need to know?",
+        "The first 1000 words on this list make up about {p1000}% of the words said in films and TV shows. To follow most conversations you need a few thousand. Researchers put it at 6,000 to 7,000 word families for films and conversation (Nation, 2006)."
+      ],
+      [
+        "How was this list made?",
+        "The words come from the Vocab Swiper English deck, the same 10,000+ words the app teaches. They are in order of how often each one is said in film and TV subtitles. Phrases with a hyphen, names and sound labels like [laughter] were left out."
+      ],
+      [
+        "How can I learn these words fast?",
+        "Learn a few each day and test yourself instead of rereading. The Vocab Swiper app shows English words in short videos with captions you can tap, then brings them back as flashcards just before you would forget them."
+      ]
+    ],
+    "cta_h": "Learn these words with Vocab Swiper",
+    "cta_p": "Watch short videos in English, tap any word you don't know, and swipe flashcards to keep it. Free on iPhone and Android.",
+    "more_h": "More free English practice",
+    "lessons": "",
+    "home_link": "",
+    "credit": "Words, pronunciation and levels: Vocab Swiper English deck. Order: how often each word is said in film and TV subtitles."
+  }
+}

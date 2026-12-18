@@ -1,0 +1,809 @@
+{
+ "k": "fr",
+ "code": "fr",
+ "path": "fr/",
+ "dir": "ltr",
+ "endonym": "Français",
+ "store_tag": "fr",
+ "own_clip": "fr",
+ "english": "Anglais",
+ "caption_en": true,
+ "text": [
+  [
+   "<title>Vocab Swiper: Learn Languages with Short Videos &amp; Flashcards</title>",
+   "<title>Vocab Swiper : apprends l’anglais avec de vraies vidéos</title>"
+  ],
+  [
+   "Scroll short videos in the language you're learning, tap any word in the captions to see what it means, then swipe flashcards to remember it. 56 languages. Free on iPhone and Android.",
+   "Apprends l’anglais avec de vraies vidéos. Appuie sur le mot que tu ne connais pas pour voir ce qu’il veut dire en français, puis enregistre-le en flashcard. Gratuit sur iPhone et Android."
+  ],
+  [
+   "Vocab Swiper: Learn a language by watching videos",
+   "Vocab Swiper : apprends l’anglais avec de vraies vidéos"
+  ],
+  [
+   "Short videos in the language you're learning, captions you can tap word by word, and flashcards that make it stick.",
+   "Des vidéos courtes en anglais, des sous-titres sur lesquels tu appuies mot par mot, et des flashcards pour tout retenir."
+  ],
+  [
+   "<nav aria-label=\"Main\">",
+   "<nav aria-label=\"Principal\">"
+  ],
+  [
+   ">Features</a>",
+   ">Fonctionnalités</a>"
+  ],
+  [
+   "<a href=\"#pro\">Free vs Pro</a>",
+   "<a href=\"#pro\">Gratuit et Pro</a>"
+  ],
+  [
+   "<a href=\"#languages\">Languages</a>",
+   "<a href=\"#languages\">Langues</a>"
+  ],
+  [
+   "<a href=\"#faq\">FAQ</a>",
+   "<a href=\"#faq\">FAQ</a>"
+  ],
+  [
+   ">Get the app</a>",
+   ">Télécharger l’appli</a>"
+  ],
+  [
+   "<h1>Learn a language by watching videos</h1>",
+   "<h1>Apprends l’anglais avec de vraies vidéos</h1>"
+  ],
+  [
+   "Real short videos in the language you're learning. Tap any word to see what it means.",
+   "Appuie sur le mot que tu ne connais pas et vois ce qu’il veut dire en français."
+  ],
+  [
+   "aria-label=\"Download on the App Store\"",
+   "aria-label=\"Télécharger dans l’App Store\""
+  ],
+  [
+   "<small>DOWNLOAD ON THE</small>",
+   "<small>TÉLÉCHARGER DANS L’</small>"
+  ],
+  [
+   "aria-label=\"Get it on Google Play\"",
+   "aria-label=\"Disponible sur Google Play\""
+  ],
+  [
+   "<small>GET IT ON</small>",
+   "<small>DISPONIBLE SUR</small>"
+  ],
+  [
+   "Free · 56 languages · No account needed",
+   "Gratuit · Sans pub · Sans compte"
+  ],
+  [
+   "aria-label=\"Demo: a video with captions you can tap\"",
+   "aria-label=\"Démo : une vidéo avec des sous-titres sur lesquels tu peux appuyer\""
+  ],
+  [
+   "aria-label=\"Sound\"",
+   "aria-label=\"Son\""
+  ],
+  [
+   "<span id=\"pill-name\">Spanish</span>",
+   "<span id=\"pill-name\">Anglais</span>"
+  ],
+  [
+   "<button type=\"button\" id=\"wc-add\">Add</button>",
+   "<button type=\"button\" id=\"wc-add\">Ajouter</button>"
+  ],
+  [
+   "A real video from the feed. Tap any word.",
+   "Une vraie vidéo du fil. Appuie sur n’importe quel mot."
+  ],
+  [
+   "<p class=\"credit\">Video by ",
+   "<p class=\"credit\">Vidéo de "
+  ],
+  [
+   "</a> on YouTube</p>",
+   "</a> sur YouTube</p>"
+  ],
+  [
+   "The video feed",
+   "Le fil de vidéos"
+  ],
+  [
+   "<h2>Short videos in the language you're learning</h2>",
+   "<h2>Des vidéos courtes dans la langue que tu apprends</h2>"
+  ],
+  [
+   "Real people talking at real speed",
+   "De vraies personnes qui parlent à vitesse réelle"
+  ],
+  [
+   "Every video checked to be in your language",
+   "Chaque vidéo est vérifiée pour être dans ta langue"
+  ],
+  [
+   "New videos daily in 30+ languages",
+   "De nouvelles vidéos chaque jour dans plus de 30 langues"
+  ],
+  [
+   "aria-label=\"Languages with a video feed\"",
+   "aria-label=\"Langues avec un fil de vidéos\""
+  ],
+  [
+   "aria-label=\"Example captions: an English sentence with a word looked up\"",
+   "aria-label=\"Exemple de sous-titres : une phrase en anglais avec un mot cherché\""
+  ],
+  [
+   "<b>baker</b><span>baker</span>",
+   "<b>baker</b><span>boulanger</span>"
+  ],
+  [
+   "aria-hidden=\"true\">Add</button>",
+   "aria-hidden=\"true\">Ajouter</button>"
+  ],
+  [
+   "I've been a baker for ten years.",
+   "Je suis boulanger depuis dix ans."
+  ],
+  [
+   "Tappable captions",
+   "Des sous-titres sur lesquels appuyer"
+  ],
+  [
+   "Tap any word while you watch",
+   "Appuie sur n’importe quel mot pendant que tu regardes"
+  ],
+  [
+   "Words light up as they're said",
+   "Les mots s’allument au fur et à mesure qu’ils sont dits"
+  ],
+  [
+   "Tap one to pause and see what it means",
+   "Appuie sur l’un d’eux pour mettre en pause et voir ce qu’il veut dire"
+  ],
+  [
+   "Save it to your flashcards in one tap",
+   "Enregistre-le dans tes flashcards d’un seul appui"
+  ],
+  [
+   "Works for Japanese, Chinese and Korean too",
+   "Ça marche aussi pour le japonais, le chinois et le coréen"
+  ],
+  [
+   "Vocab swiping",
+   "Vocab swiping"
+  ],
+  [
+   "Swipe flashcards so the words stick",
+   "Fais défiler des flashcards pour retenir les mots"
+  ],
+  [
+   "Swipe right if you knew it, left if you didn't",
+   "Glisse à droite si tu le savais, à gauche si tu ne le savais pas"
+  ],
+  [
+   "Spaced repetition brings each word back just in time",
+   "La répétition espacée te ramène chaque mot juste à temps"
+  ],
+  [
+   "Thousands of ready-made words per language",
+   "Des milliers de mots prêts à l’emploi par langue"
+  ],
+  [
+   "More about the flashcard app →",
+   "En savoir plus sur l’appli de flashcards (en anglais) →"
+  ],
+  [
+   "A quiz question: pick the picture that matches the Spanish word rey",
+   "Une question de quiz : choisis l’image qui correspond au mot espagnol rey"
+  ],
+  [
+   "A Spanish flashcard for copa with its meaning and an example sentence",
+   "Une flashcard d’espagnol pour copa, avec sa signification et une phrase d’exemple"
+  ],
+  [
+   "The dictionary: every word in the language, lighting up as you learn it",
+   "Le dictionnaire : tous les mots de la langue, qui s’allument au fur et à mesure que tu les apprends"
+  ],
+  [
+   "<h3>Graded decks</h3><p>Levelled to JLPT, CEFR and HSK.</p>",
+   "<h3>Decks par niveau</h3><p>Classés selon le JLPT, le CECRL et le HSK.</p>"
+  ],
+  [
+   "<h3>Hear every word</h3><p>Audio for words and sentences.</p>",
+   "<h3>Écoute chaque mot</h3><p>De l’audio pour les mots et les phrases.</p>"
+  ],
+  [
+   "<h3>Spell it, type it, say it</h3><p>Harder practice as a word sticks.</p>",
+   "<h3>Épelle, écris, dis</h3><p>L’entraînement se corse à mesure que le mot s’ancre.</p>"
+  ],
+  [
+   "<h3>Read it in context</h3><p>Stories and sentences at your level.</p>",
+   "<h3>Lis en contexte</h3><p>Des histoires et des phrases à ton niveau.</p>"
+  ],
+  [
+   "<h3>Add your own words</h3><p>From a video, a lesson or a menu.</p>",
+   "<h3>Ajoute tes propres mots</h3><p>D’une vidéo, d’un cours ou d’un menu.</p>"
+  ],
+  [
+   "<h3>Lock screen widget</h3><p>A new word through the day.</p>",
+   "<h3>Widget sur l’écran verrouillé</h3><p>Un nouveau mot au fil de la journée.</p>"
+  ],
+  [
+   "A chat with Kito the fox in Spanish, with a correction under the learner's message",
+   "Une discussion en espagnol avec Kito le renard, avec une correction sous le message de l’apprenant"
+  ],
+  [
+   "Meet Kito",
+   "Rencontre Kito"
+  ],
+  [
+   "Practise talking with Kito the fox",
+   "Entraîne-toi à parler avec Kito le renard"
+  ],
+  [
+   "Chat or call in the language you're learning",
+   "Discute par écrit ou par appel dans la langue que tu apprends"
+  ],
+  [
+   "He fixes your mistakes as you go",
+   "Il corrige tes erreurs au fur et à mesure"
+  ],
+  [
+   "Roleplays: order a coffee, check in at the airport",
+   "Jeux de rôle : commander un café, s’enregistrer à l’aéroport"
+  ],
+  [
+   "Tap any message to see what it means",
+   "Appuie sur n’importe quel message pour voir ce qu’il veut dire"
+  ],
+  [
+   "<p class=\"eyebrow\">Free vs Pro</p>",
+   "<p class=\"eyebrow\">Gratuit et Pro</p>"
+  ],
+  [
+   "Free gets you a long way",
+   "Le gratuit te mène déjà loin"
+  ],
+  [
+   "<h3>Free<small>No account needed</small></h3>",
+   "<h3>Gratuit<small>Sans compte</small></h3>"
+  ],
+  [
+   "Every deck in all 56 languages",
+   "Tous les decks dans les 56 langues"
+  ],
+  [
+   "<li><div>100 flashcards a day</div></li>",
+   "<li><div>100 flashcards par jour</div></li>"
+  ],
+  [
+   "Spaced repetition, streaks and quizzes",
+   "Répétition espacée, séries et quiz"
+  ],
+  [
+   "<li><div>Your own words</div></li>",
+   "<li><div>Tes propres mots</div></li>"
+  ],
+  [
+   "<small>For when you're hooked</small>",
+   "<small>Quand tu es accro</small>"
+  ],
+  [
+   "<li><div>Unlimited swiping</div></li>",
+   "<li><div>Flashcards en illimité</div></li>"
+  ],
+  [
+   "<li><div>Natural-sounding voices</div></li>",
+   "<li><div>Des voix naturelles</div></li>"
+  ],
+  [
+   "Any word in three real sentences",
+   "N’importe quel mot dans trois vraies phrases"
+  ],
+  [
+   "Custom decks on any topic",
+   "Des decks personnalisés sur n’importe quel sujet"
+  ],
+  [
+   "<p class=\"eyebrow\">56 languages</p>",
+   "<p class=\"eyebrow\">56 langues</p>"
+  ],
+  [
+   "<h2>Pick yours</h2>",
+   "<h2>Choisis la tienne</h2>"
+  ],
+  [
+   "All 56 languages and word lists",
+   "Les 56 langues et les listes de mots (en anglais)"
+  ],
+  [
+   "How the flashcards work",
+   "Comment fonctionnent les flashcards (en anglais)"
+  ],
+  [
+   "Vocab Swiper vs Quizlet",
+   "Vocab Swiper et Quizlet (en anglais)"
+  ],
+  [
+   "<li><a href=\"privacy/\">Privacy</a></li>",
+   "<li><a href=\"privacy/\">Confidentialité (en anglais)</a></li>"
+  ],
+  [
+   "<h2>Questions</h2>",
+   "<h2>Questions</h2>"
+  ],
+  [
+   "alt=\"Vocab Swiper app icon\"",
+   "alt=\"Icône de l’appli Vocab Swiper\""
+  ],
+  [
+   "Learn your first word in a minute",
+   "Apprends ton premier mot en une minute"
+  ],
+  [
+   "<p>Free on iPhone and Android.</p>",
+   "<p>Gratuit sur iPhone et Android.</p>"
+  ],
+  [
+   "Free to download · Pro unlocks premium voices and more",
+   "Gratuit à télécharger · Pro débloque les voix premium et plus encore"
+  ],
+  [
+   "aria-label=\"Languages\"><b>Learn a language</b>",
+   "aria-label=\"Langues\"><b>Apprends une langue</b>"
+  ],
+  [
+   "<a href=\"flashcards/\">Flashcard app</a>",
+   "<a href=\"flashcards/\">Appli de flashcards</a>"
+  ],
+  [
+   "<a href=\"learn/\">Languages</a>",
+   "<a href=\"learn/\">Langues</a>"
+  ],
+  [
+   "<a href=\"privacy/\">Privacy</a> &nbsp;",
+   "<a href=\"privacy/\">Confidentialité</a> &nbsp;"
+  ],
+  [
+   "<a href=\"terms/\">Terms</a>",
+   "<a href=\"terms/\">Conditions</a>"
+  ],
+  [
+   "<a href=\"support/\">Support</a>",
+   "<a href=\"support/\">Assistance</a>"
+  ],
+  [
+   "<a href=\"affiliates/\">Earn with us</a>",
+   "<a href=\"affiliates/\">Gagne avec nous</a>"
+  ],
+  [
+   "inDeck ? 'In deck' : 'Add'",
+   "inDeck ? 'Dans le deck' : 'Ajouter'"
+  ],
+  [
+   "textContent = 'Saved'",
+   "textContent = 'Ajouté'"
+  ]
+ ],
+ "faq": [
+  [
+   "Peut-on apprendre l’anglais avec Vocab Swiper ?",
+   "Oui. Le fil propose des vidéos courtes et longues en anglais, faites par des gens qui parlent vraiment anglais. Appuie sur n’importe quel mot des sous-titres pour voir ce qu’il veut dire en français, écouter sa prononciation et l’enregistrer. Les mots enregistrés reviennent sous forme de flashcards, du niveau A1 au C2."
+  ],
+  [
+   "Peut-on vraiment apprendre une langue avec des vidéos courtes ?",
+   "Les vidéos courtes t’entraînent à comprendre à vitesse naturelle, avec les mots que les gens utilisent au quotidien. Vocab Swiper ajoute des sous-titres sur lesquels tu appuies mot par mot, et chaque mot que tu enregistres devient une flashcard qui revient jusqu’à ce que tu le saches."
+  ],
+  [
+   "Comment fonctionnent les sous-titres sur lesquels on appuie ?",
+   "Les sous-titres défilent en bas de chaque vidéo. Chaque mot s’allume quand il est prononcé et sa traduction apparaît juste en dessous. Appuie sur un mot et la vidéo se met en pause pour t’en montrer le sens. Un appui de plus et il rejoint ton deck."
+  ],
+  [
+   "Quelles langues peut-on apprendre ?",
+   "Les decks de flashcards couvrent cinquante-six langues, dont l’anglais, le japonais, le coréen, le chinois, l’espagnol, le français, l’allemand, l’italien, le russe, l’arabe et l’hindi. Le fil de vidéos en couvre plus de trente. <a href=\"learn/\">Voir toutes les langues et leurs mots (en anglais) →</a>"
+  ],
+  [
+   "Vocab Swiper est-il gratuit ?",
+   "Oui. Il se télécharge gratuitement sur iPhone et Android, et tous les decks, la répétition espacée, les séries et les quiz sont gratuits. Le plan gratuit donne droit à 100 flashcards par jour. L’abonnement Pro, facultatif, débloque les flashcards en illimité, les voix naturelles, les phrases d’exemple et les lectures par IA en illimité, ainsi que des decks personnalisés sur n’importe quel sujet."
+  ],
+  [
+   "Qu’est-ce qui le distingue des autres applis de langues ?",
+   "Vocab Swiper part de vidéos faites par des locuteurs natifs, puis utilise des flashcards avec la répétition espacée FSRS pour que les mots restent. Tu viens d’une appli de flashcards ? <a href=\"compare/quizlet-alternative/\">Voir la comparaison avec Quizlet (en anglais) →</a>"
+  ],
+  [
+   "Est-ce que ça marche hors ligne ?",
+   "Les decks de flashcards et tes révisions sont sur ton téléphone, tu peux donc étudier même en avion. Les vidéos, les phrases d’exemple par IA et les voix premium demandent une connexion."
+  ]
+ ],
+ "ld_desc": "Une appli pour apprendre l’anglais avec de vraies vidéos : appuie sur le mot que tu ne connais pas pour voir ce qu’il veut dire en français, puis retiens-le avec des flashcards à faire glisser et la répétition espacée FSRS. Elle enseigne aussi 55 autres langues.",
+ "names": {
+  "Albanian": "Albanais",
+  "Amharic": "Amharique",
+  "Arabic": "Arabe",
+  "Armenian": "Arménien",
+  "Bengali": "Bengali",
+  "Bulgarian": "Bulgare",
+  "Chinese": "Chinois",
+  "Croatian": "Croate",
+  "Czech": "Tchèque",
+  "Danish": "Danois",
+  "Dutch": "Néerlandais",
+  "Estonian": "Estonien",
+  "Filipino": "Filipino",
+  "Finnish": "Finnois",
+  "French": "Français",
+  "Georgian": "Géorgien",
+  "German": "Allemand",
+  "Greek": "Grec",
+  "Gujarati": "Gujarati",
+  "Hebrew": "Hébreu",
+  "Hindi": "Hindi",
+  "Hungarian": "Hongrois",
+  "Icelandic": "Islandais",
+  "Indonesian": "Indonésien",
+  "Irish": "Irlandais",
+  "Italian": "Italien",
+  "Japanese": "Japonais",
+  "Korean": "Coréen",
+  "Latvian": "Letton",
+  "Lithuanian": "Lituanien",
+  "Malay": "Malais",
+  "Marathi": "Marathi",
+  "Persian": "Persan",
+  "Polish": "Polonais",
+  "Portuguese": "Portugais",
+  "Punjabi": "Pendjabi",
+  "Romanian": "Roumain",
+  "Russian": "Russe",
+  "Samoan": "Samoan",
+  "Serbian": "Serbe",
+  "Slovak": "Slovaque",
+  "Slovenian": "Slovène",
+  "Spanish": "Espagnol",
+  "Swahili": "Swahili",
+  "Swedish": "Suédois",
+  "Tamil": "Tamoul",
+  "Thai": "Thaï",
+  "Turkish": "Turc",
+  "Ukrainian": "Ukrainien",
+  "Urdu": "Ourdou",
+  "Vietnamese": "Vietnamien",
+  "Welsh": "Gallois",
+  "Yoruba": "Yoruba",
+  "Zulu": "Zoulou",
+  "Māori": "Maori",
+  "Norwegian": "Norvégien"
+ },
+ "en_lines": [
+  {
+   "tr": "Au petit-déjeuner, j’ai pris un cappuccino et un cornetto.",
+   "w": [
+    [
+     "For",
+     "pour, au"
+    ],
+    [
+     "breakfast,*",
+     "petit-déjeuner"
+    ],
+    [
+     "I",
+     "je"
+    ],
+    [
+     "grabbed",
+     "j’ai pris"
+    ],
+    [
+     "a",
+     "un"
+    ],
+    [
+     "cappuccino",
+     "cappuccino"
+    ],
+    [
+     "and*",
+     "et"
+    ],
+    [
+     "a",
+     "un"
+    ],
+    [
+     "cornetto.",
+     "croissant italien"
+    ]
+   ]
+  },
+  {
+   "tr": "Ensuite, je suis passé devant cet oranger, alors j’en ai cueilli une,",
+   "w": [
+    [
+     "Then",
+     "ensuite"
+    ],
+    [
+     "I",
+     "je"
+    ],
+    [
+     "passed",
+     "suis passé"
+    ],
+    [
+     "by",
+     "devant"
+    ],
+    [
+     "this*",
+     "cet, cette"
+    ],
+    [
+     "orange*",
+     "orange"
+    ],
+    [
+     "tree,*",
+     "arbre"
+    ],
+    [
+     "so",
+     "alors"
+    ],
+    [
+     "I",
+     "j’ai"
+    ],
+    [
+     "picked",
+     "cueilli"
+    ],
+    [
+     "one,",
+     "une"
+    ]
+   ]
+  },
+  {
+   "tr": "mais elle avait l’air un peu bizarre à l’intérieur,",
+   "w": [
+    [
+     "but*",
+     "mais"
+    ],
+    [
+     "it",
+     "elle (l’orange)"
+    ],
+    [
+     "looked",
+     "avait l’air"
+    ],
+    [
+     "a",
+     "un"
+    ],
+    [
+     "little",
+     "peu"
+    ],
+    [
+     "weird",
+     "bizarre"
+    ],
+    [
+     "on",
+     "à"
+    ],
+    [
+     "the",
+     "le, la"
+    ],
+    [
+     "inside,",
+     "intérieur"
+    ]
+   ]
+  },
+  {
+   "tr": "alors j’ai continué à marcher et j’ai trouvé cet endroit pour boire du jus de grenade frais,",
+   "w": [
+    [
+     "so",
+     "alors"
+    ],
+    [
+     "I",
+     "je"
+    ],
+    [
+     "kept",
+     "j’ai continué"
+    ],
+    [
+     "walking*",
+     "à marcher"
+    ],
+    [
+     "and",
+     "et"
+    ],
+    [
+     "found*",
+     "j’ai trouvé"
+    ],
+    [
+     "this",
+     "cet"
+    ],
+    [
+     "place*",
+     "endroit"
+    ],
+    [
+     "to",
+     "pour"
+    ],
+    [
+     "get",
+     "prendre, boire"
+    ],
+    [
+     "fresh*",
+     "frais"
+    ],
+    [
+     "pomegranate",
+     "grenade"
+    ],
+    [
+     "juice,*",
+     "jus"
+    ]
+   ]
+  }
+ ],
+ "lines": {
+  "I want you to tell me three sources of energy.": "Je veux que tu me dises trois sources d’énergie.",
+  "Three sources of energy. Uh, you got me there.": "Trois sources d’énergie. Euh, là tu me prends au dépourvu.",
+  "And what's that, so fast?": "Et c’est quoi, ça, aussi vite ?",
+  "Tell me three sources of energy.": "Dis-moi trois sources d’énergie.",
+  "Five of the newest street food picks in Kawagoe.": "Cinq des dernières nouveautés de street food à Kawagoe.",
+  "First, a place that only just opened": "D’abord, un endroit qui vient tout juste d’ouvrir",
+  "with crêpes that are a hit all over Japan.": "avec des crêpes qui font un carton dans tout le Japon.",
+  "\"Crêpe and Espresso and\".": "\"Crêpe and Espresso and\".",
+  "The one you can only get in Kawagoe…": "Celle qu’on ne trouve qu’à Kawagoe…",
+  "What nagging do you hate hearing at Chuseok?": "Quelle remarque détestes-tu entendre à Chuseok ?",
+  "Are you dating? When will you get a boyfriend?": "Tu sors avec quelqu’un ? Quand est-ce que tu auras un copain ?",
+  "Got a girlfriend yet?": "Tu as déjà une copine ?",
+  "When are you going to date?": "Quand est-ce que tu vas sortir avec quelqu’un ?",
+  "As you can see, people here are so hot": "Comme tu peux le voir, les gens ici ont tellement chaud",
+  "that they've started speaking \"sweaty German\".": "qu’ils se sont mis à parler \"l’allemand en sueur\".",
+  "What else do you call a heatwave?": "Comment appeler une canicule autrement ?",
+  "No idea.": "Aucune idée."
+ },
+ "mean": {
+  "I": "je",
+  "I want": "je veux",
+  "that": "que",
+  "you": "tu",
+  "me": "me",
+  "tell (after \"quiero que\")": "dises (après \"quiero que\")",
+  "three": "trois",
+  "sources": "sources",
+  "of": "de",
+  "energy": "énergie",
+  "uh": "euh…",
+  "me, myself": "me",
+  "I got burned": "je me suis fait avoir",
+  "there": "là",
+  "and": "et",
+  "what": "quoi",
+  "is": "est",
+  "so": "si",
+  "fast": "vite",
+  "tell me": "dis-moi",
+  "Kawagoe, a town near Tokyo": "Kawagoe, ville près de Tokyo",
+  "newest": "le plus récent",
+  "eating as you walk around": "manger en se promenant",
+  "recommended": "recommandé",
+  "five picks": "cinq sélections",
+  "first of all": "d’abord",
+  "recently": "récemment",
+  "opened": "a ouvert",
+  "only just (casual)": "vient tout juste de (familier)",
+  "all over Japan": "dans tout le Japon",
+  "hugely popular": "très populaire",
+  "crêpes": "crêpes",
+  "can eat": "on peut manger",
+  "crêpe and": "crêpe et",
+  "espresso and": "espresso et",
+  "in Kawagoe": "à Kawagoe",
+  "only (with a negative)": "seulement (avec une négation)",
+  "can't eat": "on ne peut pas manger",
+  "the one that": "celle qui",
+  "my": "mes",
+  "parents": "parents",
+  "at home": "à la maison",
+  "they": "ils",
+  "speak": "parler",
+  "English": "anglais",
+  "between": "entre",
+  "them": "eux",
+  "us": "nous",
+  "we (everyday)": "on",
+  "French": "français",
+  "brothers": "frères",
+  "sisters": "sœurs",
+  "Swedish": "suédois",
+  "to": "avec",
+  "mother": "mère",
+  "not": "ne… pas",
+  "father": "père",
+  "Chuseok, the harvest holiday": "Chuseok, la fête des récoltes",
+  "at the time of": "à l’époque de",
+  "hearing": "entendre",
+  "hated, unwanted": "détesté, mal venu",
+  "nagging": "remarque pénible",
+  "if there is": "s’il y en a",
+  "are you dating?": "tu sors avec quelqu’un ?",
+  "boyfriend": "copain",
+  "when": "quand",
+  "will you make": "tu vas avoir",
+  "girlfriend": "copine",
+  "got one?": "tu en as une ?",
+  "dating": "sortir ensemble",
+  "will you do": "tu vas faire",
+  "as": "comme",
+  "you (formal)": "vous",
+  "see": "voir",
+  "the": "les",
+  "people": "gens",
+  "here": "ici",
+  "hot": "chaud",
+  "start": "commencent",
+  "a pun: schwitzen (to sweat) + Swiss German": "jeu de mots : schwitzen (transpirer) + suisse allemand",
+  "how": "comment",
+  "calls": "appelle",
+  "one, you": "on, tu",
+  "a": "une",
+  "heatwave": "canicule",
+  "else": "autre",
+  "no": "aucune",
+  "idea": "idée"
+ },
+ "mean_at": [
+  [
+   "eso",
+   "that",
+   "ça"
+  ],
+  [
+   "ist",
+   "is",
+   "est"
+  ],
+  [
+   "parlent",
+   "speak",
+   "parlent"
+  ],
+  [
+   "ma",
+   "my",
+   "ma"
+  ],
+  [
+   "mon",
+   "my",
+   "mon"
+  ],
+  [
+   "zu",
+   "to",
+   "à"
+  ]
+ ]
+}

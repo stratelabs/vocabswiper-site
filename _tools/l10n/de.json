@@ -1,0 +1,47 @@
+{
+  "deck": "de", "code": "de", "dir": "ltr", "folder": "de", "hub": "", "home": false, "store_tag": "de",
+  "ui": {
+    "get": "App laden",
+    "badge": [["Download on the App Store", "Laden im App Store"], ["DOWNLOAD ON THE", "LADEN IM"], ["Get it on Google Play", "Jetzt bei Google Play"], ["GET IT ON", "JETZT BEI"]],
+    "foot": [["Flashcard app", "Karteikarten-App"], ["Languages", "Sprachen"], ["Privacy", "Datenschutz"], ["Support", "Support"]]
+  },
+  "common": {
+    "slug": "haeufigste-englische-woerter",
+    "title": "Die 1000 häufigsten englischen Wörter (mit Übersetzung)",
+    "desc": "Die 1000 englischen Wörter, die in Filmen und Serien am häufigsten vorkommen, der Reihe nach, mit Aussprache, deutscher Übersetzung und Niveau von A1 bis C2.",
+    "h1": "Die 1000 häufigsten englischen Wörter",
+    "lede": "In der Reihenfolge, in der sie in Filmen und Serien am häufigsten vorkommen, jedes mit Aussprache, Übersetzung und Niveau. Tippe auf den Lautsprecher, um ein Wort zu hören.",
+    "home": "Startseite",
+    "hub_crumb": "",
+    "crumb": "1000 häufigste Wörter",
+    "facts": [
+      ["{p100} %", "der Wörter, die in Filmen und Serien gesprochen werden, gehören zu den ersten 100 dieser Liste."],
+      ["{p1000} %", "gehören zu diesen 1000 Wörtern. Lerne sie zuerst, dann verstehst du schon viel vom Alltagsenglisch."],
+      ["10.000+", "englische Wörter im Vocab Swiper Deck, von A1 bis C2, für den Fall, dass du diese schon kannst."]
+    ],
+    "hide": "Übersetzungen ausblenden und dich testen",
+    "tap": "Wenn die Übersetzungen ausgeblendet sind, tippe auf eine, um sie zu prüfen.",
+    "jump": "Springe zu",
+    "col_word": "Wort", "col_ipa": "Aussprache", "col_mean": "Übersetzung", "col_level": "Niveau",
+    "hear": "Anhören",
+    "how_h": "So lernst du diese Wörter",
+    "how": [
+      ["Lerne sie der Reihe nach", "Die Liste beginnt mit den Wörtern, die du am häufigsten hörst. Die ersten 100 machen etwa {p100} % von allem aus, was gesprochen wird, deshalb lohnen sie sich am schnellsten."],
+      ["Teste dich, bevor du nachsiehst", "Blende die Übersetzungen aus, lies jedes Wort und sag, was es bedeutet, bevor du nachprüfst. Ein Wort aus dem Gedächtnis abzurufen, prägt sich viel besser ein, als es noch einmal zu lesen."],
+      ["Höre sie in echten Sätzen", "Ein Wort, das du in einem echten Satz gehört hast, merkst du dir leichter. Kurze Videos mit Untertiteln zeigen dir jedes Wort oft, und zwar im Zusammenhang."]
+    ],
+    "faq_h": "Fragen",
+    "faq": [
+      ["Was sind die häufigsten Wörter im Englischen?", "Es sind kurze Wörter aus dem Alltag: you, the, to, it, and, of, is, in. Diese Liste ordnet sie danach, wie oft sie in Filmen und Serien gesprochen werden, sie zeigt also gesprochenes Englisch."],
+      ["Wie viele englische Wörter muss ich kennen?", "Die ersten 1000 Wörter dieser Liste machen etwa {p1000} % der Wörter aus, die in Filmen und Serien gesprochen werden. Um die meisten Gespräche zu verstehen, brauchst du einige Tausend. Forschende nennen 6.000 bis 7.000 Wortfamilien für Filme und Gespräche (Nation, 2006)."],
+      ["Wie wurde diese Liste erstellt?", "Die Wörter stammen aus dem englischen Deck von Vocab Swiper, denselben über 10.000 Wörtern, die die App vermittelt. Die Reihenfolge richtet sich danach, wie oft jedes Wort in Untertiteln von Filmen und Serien vorkommt. Ausdrücke mit Bindestrich, Namen und Geräuschangaben wie [Gelächter] wurden weggelassen."],
+      ["Wie kann ich diese Wörter schnell lernen?", "Lerne jeden Tag ein paar und teste dich, statt noch einmal zu lesen. Die Vocab Swiper App zeigt englische Wörter in kurzen Videos mit Untertiteln, auf die du tippen kannst, und bringt sie danach als Karteikarten zurück, kurz bevor du sie vergessen würdest."]
+    ],
+    "cta_h": "Lerne diese Wörter mit Vocab Swiper",
+    "cta_p": "Sieh dir kurze Videos auf Englisch an, tippe auf ein Wort, das du nicht kennst, um die deutsche Bedeutung zu sehen, und speichere es als Karteikarte. Kostenlos auf iPhone und Android.",
+    "more_h": "Mehr kostenloses Englisch üben",
+    "lessons": "",
+    "home_link": "",
+    "credit": "Wörter, Aussprache und Niveaus: englisches Deck von Vocab Swiper. Reihenfolge: wie oft jedes Wort in Untertiteln von Filmen und Serien vorkommt."
+  }
+}

@@ -1,0 +1,994 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vocab Swiper：用真实视频学英语</title>
+<meta name="description" content="用真实视频学英语。点一下你不认识的单词，就能看到它的中文意思，再存成单词卡。iPhone 和 Android 免费使用。">
+<link rel="canonical" href="https://vocabswiper.com/zh/">
+<link rel="alternate" hreflang="en" href="https://vocabswiper.com/">
+<link rel="alternate" hreflang="pt-BR" href="https://vocabswiper.com/pt-br/">
+<link rel="alternate" hreflang="es-419" href="https://vocabswiper.com/es/">
+<link rel="alternate" hreflang="ar" href="https://vocabswiper.com/ar/">
+<link rel="alternate" hreflang="fa" href="https://vocabswiper.com/fa/">
+<link rel="alternate" hreflang="fr" href="https://vocabswiper.com/fr/">
+<link rel="alternate" hreflang="id" href="https://vocabswiper.com/id/">
+<link rel="alternate" hreflang="ja" href="https://vocabswiper.com/ja/">
+<link rel="alternate" hreflang="ko" href="https://vocabswiper.com/ko/">
+<link rel="alternate" hreflang="ms" href="https://vocabswiper.com/ms/">
+<link rel="alternate" hreflang="nl" href="https://vocabswiper.com/nl/">
+<link rel="alternate" hreflang="pl" href="https://vocabswiper.com/pl/">
+<link rel="alternate" hreflang="ru" href="https://vocabswiper.com/ru/">
+<link rel="alternate" hreflang="tl" href="https://vocabswiper.com/tl/">
+<link rel="alternate" hreflang="tr" href="https://vocabswiper.com/tr/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vocabswiper.com/zh/">
+<link rel="alternate" hreflang="x-default" href="https://vocabswiper.com/">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:site_name" content="Vocab Swiper">
+<meta property="og:title" content="Vocab Swiper：用真实视频学英语">
+<meta property="og:description" content="英语短视频，可以逐词点击的字幕，还有帮你把单词记牢的单词卡。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://vocabswiper.com/zh/">
+<meta property="og:image" content="https://vocabswiper.com/shots/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Vocab Swiper：用真实视频学英语">
+<meta name="twitter:description" content="英语短视频，可以逐词点击的字幕，还有帮你把单词记牢的单词卡。">
+<meta name="twitter:image" content="https://vocabswiper.com/shots/og.jpg">
+<meta name="apple-itunes-app" content="app-id=6782795150">
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Vocab Swiper",
+  "url": "https://vocabswiper.com/zh/",
+  "image": "https://vocabswiper.com/icon.png",
+  "operatingSystem": "iOS, Android",
+  "applicationCategory": "EducationalApplication",
+  "description": "一款用真实视频学英语的 App：点一下你不认识的单词，就能看到它的中文意思，再用滑动单词卡和 FSRS 间隔重复把它记住。还可以学其他55种语言。",
+  "downloadUrl": [
+   "https://apps.apple.com/app/id6782795150?ct=web-zh&mt=8",
+   "https://play.google.com/store/apps/details?id=com.stratelabs.vocab&referrer=utm_source%3Dweb%26utm_campaign%3Dzh"
+  ],
+  "offers": {
+   "@type": "Offer",
+   "price": "0",
+   "priceCurrency": "USD"
+  },
+  "publisher": {
+   "@type": "Organization",
+   "name": "Strate Labs Limited",
+   "url": "https://stratelabs.net"
+  },
+  "inLanguage": "zh-Hans"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "zh-Hans",
+  "mainEntity": [
+   {
+    "@type": "Question",
+    "name": "可以用 Vocab Swiper 学英语吗？",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "可以。视频流里有英语母语者拍的短视频和长视频。点字幕里的任何单词，就能看到中文意思、听发音并保存。保存的单词会变成单词卡，从 A1 到 C2 各个级别都有。"
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "真的能靠看短视频学语言吗？",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "短视频能让你在正常语速下练听力，听到人们日常真正会用的词。Vocab Swiper 加上了可以逐词点击的字幕，你保存的每个单词都会变成单词卡，反复出现，直到你记住。"
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "可点击的字幕是怎么用的？",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "字幕显示在每个视频的下方：每个单词在说到时亮起，译文显示在它下面。点一个单词，视频会暂停并显示它的意思。再点一下，它就加入你的词库。"
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "我可以学哪些语言？",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "单词卡词库涵盖五十六种语言，包括英语、日语、韩语、中文、西班牙语、法语、德语、意大利语、俄语、阿拉伯语和印地语。视频流涵盖其中三十多种。"
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Vocab Swiper 免费吗？",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "免费。iPhone 和 Android 上都可以免费下载，所有词库、间隔重复、连续打卡和测验都不收费。免费版每天可以学100张单词卡。可选的 Pro 订阅会解锁不限量的单词卡、听起来很自然的语音、例句和不限量的 AI 阅读，以及按主题定制的词库。"
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "它和其他语言 App 有什么不同？",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Vocab Swiper 从母语者拍的视频出发，再用 FSRS 间隔重复的单词卡帮你把单词记住。之前用的是单词卡 App？"
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "可以离线使用吗？",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "单词卡词库和你的复习记录都存在手机上，所以在飞机上也能学。视频、AI 例句和高级语音需要联网。"
+    }
+   }
+  ]
+ }
+]
+</script>
+<link rel="icon" href="../favicon.ico?v=5" sizes="any">
+<link rel="icon" type="image/png" href="../favicon.png?v=5" media="(prefers-color-scheme: light)">
+<link rel="icon" type="image/png" href="../favicon-dark.png?v=5" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" href="../favicon.png?v=5">
+<link rel="apple-touch-icon" href="../icon.png?v=4">
+<link rel="preconnect" href="https://i.ytimg.com">
+<link rel="preload" as="image" href="../demo/gb.jpg" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  /* White page and the app icon's cornflower blue, nothing else. */
+  :root{
+    color-scheme:light;
+    --bg:#FFFFFF; --tint:#F3F7FE; --ink:#0B1220; --muted:#5A6577;
+    --line:#E2E9F3; --blue:#2F6FD6; --blue-deep:#1F55B0; --blue-soft:#E3EEFE;
+    --brand:#5A98F2; --lit:#A8CBFF;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth;overflow-x:clip}
+  body{background:var(--bg);color:var(--ink);
+    font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+    line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:clip}
+  ::selection{background:rgba(47,111,214,.2)}
+  a{color:inherit}
+  button{font:inherit;color:inherit}
+  img{max-width:100%}
+  :focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:6px}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  section{scroll-margin-top:84px}
+
+  /* ---------- nav ---------- */
+  .navbar{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.86);
+    backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid transparent;
+    transition:border-color .3s}
+  .navbar.scrolled{border-color:var(--line)}
+  .navbar nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;letter-spacing:-.3px;text-decoration:none}
+  .brand img{width:32px;height:32px;border-radius:9px;display:block}
+  .navlinks{display:flex;align-items:center;gap:26px;font-size:14.5px;font-weight:500;color:var(--muted)}
+  .navlinks a{text-decoration:none;transition:color .2s}
+  .navlinks a:hover{color:var(--ink)}
+  .navlinks .get{background:var(--blue);color:#fff;font-weight:700;padding:10px 18px;border-radius:999px;white-space:nowrap}
+  .navlinks .get:hover{color:#fff;background:var(--blue-deep)}
+
+  /* ---------- type ---------- */
+  .eyebrow{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+  h2{font-size:clamp(30px,4.6vw,50px);font-weight:800;letter-spacing:-.035em;line-height:1.05;margin-top:14px;text-wrap:balance}
+  .lede{font-size:18px;line-height:1.6;color:var(--muted);margin-top:18px;max-width:34em}
+  .blue{color:var(--blue)}
+
+  /* ---------- hero ---------- */
+  .hero{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:64px 0 84px}
+  h1{font-size:clamp(44px,6.6vw,80px);font-weight:900;letter-spacing:-.045em;line-height:.98;text-wrap:balance}
+  .hero .big{font-size:21px;line-height:1.45;margin-top:26px;max-width:26em;font-weight:500}
+  .badges{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+  .badge{display:inline-flex;align-items:center;gap:11px;background:#000;border-radius:14px;padding:11px 20px;
+    text-decoration:none;transition:transform .15s,box-shadow .25s}
+  .badge:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(11,18,32,.2)}
+  .badge svg{width:24px;height:24px;fill:#fff;flex:none}
+  .badge .txt{text-align:left;line-height:1.15}
+  .badge .txt small{display:block;font-size:10px;color:rgba(255,255,255,.65);letter-spacing:.6px}
+  .badge .txt span{font-size:17px;font-weight:700;color:#fff}
+  .hero .fine{font-size:13.5px;color:var(--muted);margin-top:16px}
+
+  /* ---------- the phone: a live caption demo ---------- */
+  .stage{position:relative;display:flex;flex-direction:column;align-items:center}
+  .stage::before{content:'';position:absolute;inset:6% 4% 14%;border-radius:80px;
+    background:linear-gradient(160deg,#DCE9FF,#BCD5FB);filter:blur(46px);opacity:.9}
+  .phone{position:relative;width:min(300px,78vw);aspect-ratio:300/630;background:#0b0d12;border-radius:48px;padding:9px;
+    box-shadow:0 40px 80px -24px rgba(11,18,32,.45),0 0 0 1px rgba(11,18,32,.5)}
+  .screen{position:relative;width:100%;height:100%;border-radius:40px;overflow:hidden;background:#111;color:#fff;
+    cursor:pointer;-webkit-tap-highlight-color:transparent;user-select:none}
+  .island{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:86px;height:25px;border-radius:20px;
+    background:#000;z-index:6}
+  /* The video is a real one from the app's feed, played by YouTube's own
+     player. Until it starts (or if it can't), moving colour stands in. */
+  /* The video's own first frame, there from the first paint, so the wait for
+     the player is a still of the video and not a placeholder. */
+  .poster{position:absolute;top:0;left:50%;height:100%;width:auto;max-width:none;transform:translateX(-50%);opacity:0;transition:opacity .25s}
+  .poster.on{opacity:1}
+  .posted .voice{opacity:0}
+  .yt{position:absolute;inset:0;opacity:0;transition:opacity .45s;pointer-events:none;background:#000}
+  .yt video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0}
+  .yt video.on{opacity:1}
+  .live .yt{opacity:1}
+  .live .voice{opacity:0}
+  .live .caps{left:8px;right:8px;bottom:18px;padding:12px 8px 10px;border-radius:20px;background:rgba(10,14,28,.74);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+  .voice{transition:opacity .3s}
+  .sound{position:absolute;top:44px;right:12px;z-index:6;width:32px;height:32px;border-radius:50%;border:0;cursor:pointer;
+    background:rgba(0,0,0,.42);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);display:none;place-items:center}
+  .live .sound{display:grid}
+  .sound svg{width:17px;height:17px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .sound .on,.sound[aria-pressed="true"] .off{display:none}
+  .sound[aria-pressed="true"] .on{display:inline}
+  .credit{position:relative;margin-top:8px;font-size:12.5px;color:var(--muted)}
+  .credit a{color:var(--blue-deep);font-weight:600;text-decoration:none}
+  .credit a:hover{text-decoration:underline}
+  .clip{position:absolute;inset:0;transition:transform .55s cubic-bezier(.3,.8,.2,1),opacity .55s}
+  .clip.out{transform:translateY(-100%)} .clip.in{transform:translateY(100%)}
+  .clip i{position:absolute;border-radius:50%;filter:blur(38px);opacity:.9;animation:drift 9s ease-in-out infinite alternate}
+  .clip i:nth-child(1){width:80%;height:46%;left:-22%;top:4%;background:var(--c1)}
+  .clip i:nth-child(2){width:74%;height:44%;right:-24%;top:30%;background:var(--c2);animation-delay:-3s}
+  .clip i:nth-child(3){width:90%;height:40%;left:6%;bottom:-10%;background:var(--c3);animation-delay:-6s}
+  @keyframes drift{from{transform:translate(0,0) scale(1)}to{transform:translate(9%,-7%) scale(1.18)}}
+  .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.28),rgba(0,0,0,0) 26%,rgba(0,0,0,0) 44%,rgba(0,0,0,.78))}
+  .voice{position:absolute;left:50%;top:31%;transform:translate(-50%,-50%);display:flex;align-items:center;gap:5px;height:64px}
+  .voice b{width:5px;border-radius:3px;background:rgba(255,255,255,.9);height:20%;animation:talk 1s ease-in-out infinite}
+  .voice b:nth-child(2){animation-delay:-.2s}.voice b:nth-child(3){animation-delay:-.55s}
+  .voice b:nth-child(4){animation-delay:-.35s}.voice b:nth-child(5){animation-delay:-.75s}
+  .voice b:nth-child(6){animation-delay:-.1s}.voice b:nth-child(7){animation-delay:-.6s}
+  @keyframes talk{0%,100%{height:16%}50%{height:100%}}
+  .paused .voice b,.paused .clip i{animation-play-state:paused}
+  .langpill{position:absolute;top:46px;left:50%;transform:translateX(-50%);z-index:5;display:flex;align-items:center;gap:7px;
+    background:rgba(0,0,0,.42);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+    border-radius:999px;padding:6px 12px 6px 7px;font-size:12.5px;font-weight:700;white-space:nowrap}
+  .langpill img{width:20px;height:15px;border-radius:3px;object-fit:cover;display:block}
+  .caps{position:absolute;left:14px;right:14px;bottom:26px;z-index:4;text-align:center}
+  .line{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 0;font-size:20px;font-weight:800;line-height:1.3;
+    text-shadow:0 1px 10px rgba(0,0,0,.55)}
+  .line.sp{gap:2px 6px}
+  .w{background:none;border:0;padding:1px 2px;border-radius:6px;font-weight:800;cursor:pointer;color:rgba(255,255,255,.5);
+    transition:color .12s,background .12s;text-shadow:inherit}
+  .w.said{color:#fff} .w.now{color:var(--lit)}
+  .w.deck{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px;text-decoration-color:rgba(255,255,255,.55)}
+  .w.picked{background:rgba(255,255,255,.22);color:#fff}
+  .tr{margin-top:7px;font-size:13px;font-weight:500;color:rgba(255,255,255,.82);text-shadow:0 1px 8px rgba(0,0,0,.6);min-height:1.4em}
+  .wcard{position:absolute;left:14px;right:14px;bottom:118px;z-index:5;background:rgba(12,15,22,.9);
+    backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.12);
+    border-radius:20px;padding:14px 14px 14px 16px;display:flex;align-items:center;gap:12px;text-align:left;
+    opacity:0;transform:translateY(10px) scale(.97);pointer-events:none;transition:opacity .2s,transform .2s}
+  .wcard.on{opacity:1;transform:none;pointer-events:auto}
+  .wcard .t{flex:1;min-width:0}
+  .wcard .t b{display:block;font-size:19px;font-weight:800;line-height:1.2}
+  .wcard .t small{display:block;font-size:11.5px;color:var(--lit);font-weight:600;margin-top:1px}
+  .wcard .t small:empty{display:none}
+  .wcard .t span{display:block;font-size:13.5px;color:rgba(255,255,255,.8);margin-top:3px}
+  .wcard button{flex:none;background:var(--brand);color:#fff;border:0;border-radius:999px;padding:8px 15px;font-size:13px;
+    font-weight:800;cursor:pointer;transition:background .2s}
+  .wcard button.done{background:rgba(255,255,255,.16)}
+  .bar{position:absolute;left:0;right:0;bottom:0;height:3px;background:rgba(255,255,255,.18);z-index:4}
+  .bar i{display:block;height:100%;width:0;background:#fff}
+  .hint{position:relative;margin-top:18px;font-size:14px;font-weight:600;color:var(--muted);display:flex;align-items:center;gap:8px}
+  .hint::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px rgba(90,152,242,.2)}
+  .picker{position:relative;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:14px}
+  .picker button{display:flex;align-items:center;gap:7px;background:#fff;border:1px solid var(--line);border-radius:999px;
+    padding:7px 13px 7px 8px;font-size:13.5px;font-weight:600;cursor:pointer;transition:border-color .2s,background .2s}
+  .picker button img{width:20px;height:15px;border-radius:3px;object-fit:cover;display:block;border:1px solid rgba(0,0,0,.06)}
+  .picker button:hover{border-color:#b9c4d6}
+  .picker button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+
+  /* ---------- three steps ---------- */
+
+  /* ---------- the maths ---------- */
+  .closer{margin-top:36px;font-size:clamp(20px,2.4vw,26px);font-weight:800;letter-spacing:-.025em}
+
+  /* ---------- free and Pro ---------- */
+  .plans{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:40px}
+  .plan{border:1px solid var(--line);border-radius:28px;padding:30px 28px;background:#fff}
+  .plan.pro{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .plan h3{font-size:22px;font-weight:800;letter-spacing:-.03em}
+  .plan h3 small{display:block;font-size:14px;font-weight:500;color:var(--muted);letter-spacing:0;margin-top:4px}
+  .plan.pro h3 small{color:rgba(255,255,255,.65)}
+  .plan .ticks{margin-top:20px}
+  .plan.pro .ticks li::before{background-color:var(--brand)}
+
+  /* ---------- privacy ---------- */
+
+  /* ---------- start today ---------- */
+  .sub{font-size:26px;font-weight:800;letter-spacing:-.03em;margin-top:72px}
+  .guides{list-style:none;display:flex;flex-wrap:wrap;gap:10px 32px;margin-top:28px;font-weight:700}
+  .guides a{text-decoration:none}
+  .guides a:hover{color:var(--blue-deep)}
+  .guides a::after{content:' →';color:var(--blue)}
+
+  /* ---------- feature blocks ---------- */
+  .band{padding:96px 0}
+  .band.tint{background:var(--tint)}
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .ticks{list-style:none;margin-top:26px;display:grid;gap:14px}
+  .ticks li{display:grid;grid-template-columns:26px 1fr;gap:12px;font-size:17px;line-height:1.5;font-weight:600}
+  .ticks li::before{content:'';width:22px;height:22px;margin-top:2px;border-radius:50%;background:var(--blue)
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/14px no-repeat}
+  .ticks b{font-weight:700}
+  .ticks span{color:var(--muted)}
+
+  /* language wall: every feed, two rows drifting opposite ways */
+  .wall{display:grid;gap:12px;overflow:hidden;
+    mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);
+    -webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+  .row{display:flex;gap:12px;width:max-content;animation:slide 60s linear infinite}
+  .row.back{animation-direction:reverse}
+  .row span{display:flex;align-items:center;gap:9px;background:#fff;border-radius:999px;padding:11px 18px 11px 12px;
+    font-size:16px;font-weight:700;white-space:nowrap;box-shadow:0 1px 0 rgba(11,18,32,.04),0 8px 22px -12px rgba(47,111,214,.28)}
+  .row img{width:26px;height:19px;border-radius:4px;object-fit:cover;display:block;border:1px solid rgba(0,0,0,.06)}
+  @keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+  /* caption specimen */
+  .spec{background:#0E1320;color:#fff;border-radius:32px;padding:34px 30px 30px;position:relative;
+    box-shadow:0 40px 70px -30px rgba(11,18,32,.5)}
+  .spec .wcard{position:static;opacity:1;transform:none;margin-bottom:22px;background:rgba(255,255,255,.07)}
+  .spec .line{font-size:clamp(22px,3vw,30px);gap:4px 9px}
+  .spec .w{cursor:default}
+  .spec .tr{font-size:15px;margin-top:10px}
+  .notes{display:grid;gap:10px;margin-top:22px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);
+    font-size:13.5px;color:rgba(255,255,255,.72);text-align:left}
+  .notes div{display:grid;grid-template-columns:74px 1fr;gap:12px;align-items:baseline}
+  .notes b{font-weight:800;font-size:14px}
+
+  /* real screenshots */
+  .shots{display:flex;justify-content:center;align-items:flex-end;padding:10px 0}
+  .shot{width:min(32%,216px);border-radius:30px;padding:6px;background:#0b0d12;
+    box-shadow:0 30px 60px -24px rgba(11,18,32,.5)}
+  .shot img{display:block;width:100%;height:auto;border-radius:25px}
+  .shot:nth-child(1){transform:rotate(-6deg) translate(14%,3%)}
+  .shot:nth-child(2){position:relative;z-index:2;width:min(36%,240px)}
+  .shot:nth-child(3){transform:rotate(6deg) translate(-14%,3%)}
+  .shots.one .shot{transform:none;width:min(62%,260px)}
+  .grid6{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:56px}
+  .chip{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px 22px}
+  .chip svg{width:26px;height:26px;stroke:var(--blue);stroke-width:1.9;fill:none;stroke-linecap:round;stroke-linejoin:round;margin-bottom:12px}
+  .chip h3{font-size:16.5px;font-weight:800;letter-spacing:-.02em}
+  .chip p{color:var(--muted);font-size:14.5px;line-height:1.55;margin-top:5px}
+
+  /* comparison */
+  .y,.n{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;font-size:0}
+  .y{background:var(--blue) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/15px no-repeat}
+  .n{background:#EDF0F5 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2393A0B4' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M7 12h10'/%3E%3C/svg%3E") center/15px no-repeat}
+
+  /* languages */
+  .langs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:36px}
+  .langs a{display:flex;align-items:center;gap:12px;border:1px solid var(--line);border-radius:18px;padding:15px 16px;
+    text-decoration:none;font-weight:700;font-size:16px;background:#fff;transition:transform .2s,border-color .2s,box-shadow .2s}
+  .langs a:hover{transform:translateY(-3px);border-color:var(--blue);box-shadow:0 14px 26px -16px rgba(47,111,214,.5)}
+  .langs img{width:30px;height:22px;border-radius:4px;object-fit:cover;border:1px solid rgba(0,0,0,.06);flex:none}
+  .langs small{display:block;font-weight:500;font-size:13px;color:var(--muted)}
+  .all{display:inline-block;margin-top:26px;font-weight:700;color:var(--blue-deep);text-decoration:none}
+  .all:hover{text-decoration:underline}
+
+  /* FAQ */
+  .faq{max-width:760px;margin:0 auto}
+  .faq h2{text-align:center;margin-bottom:34px}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:16px;
+    padding:20px 2px;font-weight:700;font-size:17.5px;letter-spacing:-.01em}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:'+';font-size:24px;font-weight:400;color:var(--muted);transition:transform .2s;flex:none}
+  .faq details[open] summary::after{transform:rotate(45deg)}
+  .faq .a{padding:0 2px 22px;font-size:16px;line-height:1.65;color:var(--muted);max-width:40em}
+  .faq .a a{color:var(--blue-deep);font-weight:600}
+
+  /* final */
+  .fin{margin:0 24px 72px}
+  .fin-in{max-width:1072px;margin:0 auto;border-radius:40px;text-align:center;padding:72px 24px;color:#fff;
+    background:radial-gradient(700px 380px at 85% 0%,rgba(255,255,255,.28),transparent 65%),
+      radial-gradient(600px 400px at 0% 100%,rgba(190,215,255,.45),transparent 60%),linear-gradient(160deg,var(--brand),var(--blue))}
+  .fin img{width:84px;height:84px;border-radius:21px;box-shadow:0 18px 40px rgba(0,0,0,.25);border:1px solid rgba(255,255,255,.25)}
+  .fin h2{color:#fff;margin-top:26px}
+  .fin p{color:rgba(255,255,255,.85);font-size:18px;margin-top:14px}
+  .fin .badges{justify-content:center}
+  .fin .fine{font-size:13.5px;color:rgba(255,255,255,.75);margin-top:18px}
+
+  footer{padding:36px 0 44px;color:var(--muted);font-size:13.5px;border-top:1px solid var(--line)}
+  .foot-row{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+  .foot-brand{display:flex;align-items:center;gap:9px;font-weight:700;color:var(--ink)}
+  .foot-brand img{width:22px;height:22px;border-radius:6px}
+  footer a{text-decoration:none;transition:color .2s}
+  footer a:hover{color:var(--ink)}
+  .foot-langs{display:block;margin-bottom:22px;padding-bottom:20px;border-bottom:1px solid var(--line)}
+  .foot-langs b{display:block;font-size:11px;font-weight:800;letter-spacing:1.8px;text-transform:uppercase;color:var(--ink);margin-bottom:10px}
+  .foot-langs div{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13.5px}
+
+  /* Hidden only once the script is there to show them again. */
+  .js .reveal{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.9,.2,1)}
+  .js .reveal.in{opacity:1;transform:none}
+
+  @media(max-width:900px){
+    .navlinks a:not(.get){display:none}
+    .hero{grid-template-columns:1fr;gap:48px;padding:36px 0 64px}
+    .plans{grid-template-columns:1fr}
+    .band{padding:64px 0}
+    .split{grid-template-columns:1fr;gap:40px}
+    .split .visual{order:2}
+    .grid6{grid-template-columns:1fr 1fr;margin-top:40px}
+    .langs{grid-template-columns:1fr 1fr}
+  }
+  @media(max-width:520px){
+    .wrap{padding:0 16px}
+    .grid6{grid-template-columns:1fr}
+    .hero .big{font-size:19px}
+    .spec{padding:24px 18px 22px;border-radius:26px}
+    .fin{margin:0 16px 56px}.fin-in{border-radius:30px;padding:56px 18px}
+    .langs a{padding:12px;font-size:15px;gap:10px}
+  }
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    .row,.clip i,.voice b{animation:none}
+    .js .reveal{opacity:1;transform:none;transition:none}
+    .clip{transition:none}
+  }
+</style>
+</head>
+<body>
+<div class="navbar" id="navbar"><div class="wrap"><nav aria-label="主导航">
+  <a class="brand" href="./"><img src="../icon.png?v=4" alt="" width="32" height="32">Vocab Swiper</a>
+  <div class="navlinks">
+    <a href="#features">功能</a>
+    <a href="#pro">免费版和 Pro</a>
+    <a href="#languages">语言</a>
+    <a href="#faq">常见问题</a>
+    <a class="get" href="#get">下载 App</a>
+  </div>
+</nav></div></div>
+
+<main>
+<!-- ============ hero: the phone is a working caption demo ============ -->
+<div class="wrap">
+  <header class="hero">
+    <div>
+      <h1>用真实视频学英语</h1>
+      <p class="big">点一下你不认识的单词，就能看到它的中文意思。</p>
+      <div class="badges">
+        <a class="badge" href="https://apps.apple.com/app/id6782795150?ct=web-zh&mt=8" target="_blank" rel="noopener" aria-label="在 App Store 下载">
+          <svg viewBox="0 0 384 512" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
+          <span class="txt"><small>下载于</small><span>App Store</span></span>
+        </a>
+        <a class="badge" href="https://play.google.com/store/apps/details?id=com.stratelabs.vocab&referrer=utm_source%3Dweb%26utm_campaign%3Dzh" target="_blank" rel="noopener" aria-label="下载应用，请到 Google Play">
+          <svg viewBox="0 0 512 512" aria-hidden="true"><path fill="#00D7FE" d="M64 24 L64 488 L300 256 Z"/><path fill="#00F076" d="M64 24 L300 256 L376 180 Z"/><path fill="#FF3A44" d="M64 488 L376 332 L300 256 Z"/><path fill="#FFD400" d="M376 180 L466 230 Q494 256 466 282 L376 332 L300 256 Z"/></svg>
+          <span class="txt"><small>下载应用，请到</small><span>Google Play</span></span>
+        </a>
+      </div>
+      <p class="fine">免费 · 无广告 · 无需注册账号</p>
+    </div>
+
+    <div class="stage">
+      <div class="phone">
+        <div class="screen" id="screen" role="group" aria-label="演示：带有可点击字幕的视频">
+          <div class="island"></div>
+          <div class="clip" id="clip"><i></i><i></i><i></i></div>
+          <img class="poster" id="poster" alt="" decoding="async">
+          <div class="yt" id="yt"></div>
+          <div class="shade"></div>
+          <button type="button" class="sound" id="sound" aria-pressed="false" aria-label="声音">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><g class="off"><path d="M16 9.5l5 5"/><path d="M21 9.5l-5 5"/></g><g class="on"><path d="M15.5 9a4.2 4.2 0 0 1 0 6"/><path d="M18 6.5a7.6 7.6 0 0 1 0 11"/></g></svg>
+          </button>
+          <div class="voice" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div>
+          <div class="langpill"><img id="pill-flag" src="../flags/gb.svg" alt=""><span id="pill-name">英语</span></div>
+          <div class="wcard" id="wcard">
+            <div class="t"><b id="wc-word"></b><small id="wc-read"></small><span id="wc-mean"></span></div>
+            <button type="button" id="wc-add">保存</button>
+          </div>
+          <div class="caps"><div class="line" id="line"></div><div class="tr" id="tr"></div></div>
+          <div class="bar"><i id="bar"></i></div>
+        </div>
+      </div>
+      <p class="hint">来自视频流的真实视频。点一下任何单词试试。</p>
+      <p class="credit">视频来自  <a id="credit" href="https://www.youtube.com/" target="_blank" rel="noopener"></a>（YouTube）</p>
+    </div>
+  </header>
+
+</div>
+
+<!-- ============ 1. the feed ============ -->
+<span id="features"></span>
+<section class="band tint" id="videos">
+  <div class="wrap split reveal">
+    <div>
+      <p class="eyebrow">视频流</p>
+      <h2>你正在学的语言的短视频</h2>
+      <ul class="ticks">
+        <li><div>真人以真实语速说话</div></li>
+        <li><div>每个视频都经过检查，确保是你选的语言</div></li>
+        <li><div>30多种语言每天都有新视频</div></li>
+      </ul>
+    </div>
+    <div class="visual wall" aria-label="有视频流的语言">
+      <div class="row" id="wall-a"></div>
+      <div class="row back" id="wall-b"></div>
+      <div class="row" id="wall-c"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 2. captions ============ -->
+<section class="band" id="captions">
+  <div class="wrap split reveal">
+    <div class="visual">
+      <div class="spec" aria-label="字幕示例：一句英语，其中一个单词被查了意思">
+        <div class="wcard">
+          <div class="t"><b>baker</b><span>面包师</span></div>
+          <button type="button" tabindex="-1" aria-hidden="true">保存</button>
+        </div>
+        <div class="line sp">
+          <span class="w said">I've</span><span class="w said">been</span><span class="w said">a</span><span class="w now picked">baker</span>
+          <span class="w deck">for</span><span class="w">ten</span><span class="w deck">years.</span>
+        </div>
+        <div class="tr">我做了十年面包师。</div>
+      </div>
+    </div>
+    <div>
+      <p class="eyebrow">可点击的字幕</p>
+      <h2>边看边点任何单词</h2>
+      <ul class="ticks">
+        <li><div>单词在说到时亮起来</div></li>
+        <li><div>点一下就会暂停，并显示意思</div></li>
+        <li><div>一键存进你的单词卡</div></li>
+        <li><div>日语、中文和韩语也可以用</div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3. flashcards ============ -->
+<section class="band tint" id="flashcards">
+  <div class="wrap reveal">
+    <div class="split">
+      <div>
+        <p class="eyebrow">滑动学单词</p>
+        <h2>滑动单词卡，把单词记牢</h2>
+        <ul class="ticks">
+          <li><div>认识就右滑，不认识就左滑</div></li>
+          <li><div>间隔重复会在恰当的时候把每个单词再推给你</div></li>
+          <li><div>每种语言都有数千个现成的单词</div></li>
+        </ul>
+        <a class="all" href="../flashcards/">更多关于单词卡 App 的内容（英文）→</a>
+      </div>
+      <div class="visual shots">
+        <div class="shot"><img src="../shots/app/quiz.jpg" alt="一道测验题：选出和西班牙语单词 rey 对应的图片" width="600" height="1304" loading="lazy"></div>
+        <div class="shot"><img src="../shots/app/card.jpg" alt="一张西班牙语单词 copa 的单词卡，有意思和例句" width="600" height="1304" loading="lazy"></div>
+        <div class="shot"><img src="../shots/app/dex.jpg" alt="词典：这门语言的每个单词，学会一个就亮一个" width="600" height="1304" loading="lazy"></div>
+      </div>
+    </div>
+    <div class="grid6">
+      <div class="chip">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 4.5-9 4.5-9-4.5L12 3z"/><path d="M3 12l9 4.5 9-4.5"/><path d="M3 16.5l9 4.5 9-4.5"/></svg>
+        <h3>分级词库</h3><p>按 JLPT、CEFR 和 HSK 分级。</p></div>
+      <div class="chip">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4"/><path d="M8 7v10"/><path d="M12 4v16"/><path d="M16 7v10"/><path d="M20 10v4"/></svg>
+        <h3>每个单词都能听</h3><p>单词和句子都有音频。</p></div>
+      <div class="chip">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2.5" width="6" height="12" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0"/><path d="M12 17.5V21"/></svg>
+        <h3>拼写、输入、开口说</h3><p>单词越熟，练习越难。</p></div>
+      <div class="chip">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4.5h7a2 2 0 0 1 2 2V20a1.6 1.6 0 0 0-1.6-1.5H2z"/><path d="M22 4.5h-7a2 2 0 0 0-2 2V20a1.6 1.6 0 0 1 1.6-1.5H22z"/></svg>
+        <h3>在语境中阅读</h3><p>适合你水平的故事和句子。</p></div>
+      <div class="chip">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg>
+        <h3>添加你自己的单词</h3><p>来自视频、课堂或菜单。</p></div>
+      <div class="chip">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="4"/><path d="M8 10h8"/><path d="M8 14h5"/></svg>
+        <h3>锁屏小组件</h3><p>一整天都有新单词。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4. Kito ============ -->
+<section class="band" id="kito">
+  <div class="wrap split reveal">
+    <div class="visual shots one">
+      <div class="shot"><img src="../shots/app/kito.jpg" alt="与小狐狸 Kito 的西班牙语聊天，学习者的消息下方有纠错" width="600" height="1304" loading="lazy"></div>
+    </div>
+    <div>
+      <p class="eyebrow">认识 Kito</p>
+      <h2>和小狐狸 Kito 练口语</h2>
+      <ul class="ticks">
+        <li><div>用你正在学的语言聊天或通话</div></li>
+        <li><div>他会随时纠正你的错误</div></li>
+        <li><div>角色扮演：点一杯咖啡，在机场办理登机</div></li>
+        <li><div>点任何一条消息就能看到意思</div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ free and Pro ============ -->
+<section class="band tint" id="pro">
+  <div class="wrap reveal">
+    <p class="eyebrow">免费版和 Pro</p>
+    <h2>免费版已经能走很远</h2>
+    <div class="plans">
+      <div class="plan">
+        <h3>免费<small>无需注册账号</small></h3>
+        <ul class="ticks">
+          <li><div>全部56种语言的所有词库</div></li>
+          <li><div>每天100张单词卡</div></li>
+          <li><div>间隔重复、连续打卡和测验</div></li>
+          <li><div>你自己的单词</div></li>
+        </ul>
+      </div>
+      <div class="plan pro">
+        <h3>Pro<small>学上瘾了再升级</small></h3>
+        <ul class="ticks">
+          <li><div>不限量滑动</div></li>
+          <li><div>听起来很自然的语音</div></li>
+          <li><div>任何单词配三个真实例句</div></li>
+          <li><div>任何主题的自定义词库</div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ languages ============ -->
+<section class="band" id="languages">
+  <div class="wrap reveal">
+    <span id="guides"></span>
+    <p class="eyebrow">56种语言</p>
+    <h2>选一个你想学的</h2>
+    <div class="langs">
+      <a href="../learn/japanese/"><img src="../flags/jp.svg" alt="" loading="lazy"><span>日语<small>日本語</small></span></a>
+      <a href="../learn/spanish/"><img src="../flags/es.svg" alt="" loading="lazy"><span>西班牙语<small>Español</small></span></a>
+      <a href="../learn/korean/"><img src="../flags/kr.svg" alt="" loading="lazy"><span>韩语<small>한국어</small></span></a>
+      <a href="../learn/french/"><img src="../flags/fr.svg" alt="" loading="lazy"><span>法语<small>Français</small></span></a>
+      <a href="../learn/chinese/"><img src="../flags/cn.svg" alt="" loading="lazy"><span>中文<small>中文</small></span></a>
+      <a href="../learn/german/"><img src="../flags/de.svg" alt="" loading="lazy"><span>德语<small>Deutsch</small></span></a>
+      <a href="../learn/italian/"><img src="../flags/it.svg" alt="" loading="lazy"><span>意大利语<small>Italiano</small></span></a>
+      <a href="../learn/portuguese/"><img src="../flags/pt.svg" alt="" loading="lazy"><span>葡萄牙语<small>Português</small></span></a>
+      <a href="../learn/arabic/"><img src="../flags/sa.svg" alt="" loading="lazy"><span>阿拉伯语<small>العربية</small></span></a>
+      <a href="../learn/russian/"><img src="../flags/ru.svg" alt="" loading="lazy"><span>俄语<small>Русский</small></span></a>
+      <a href="../learn/hindi/"><img src="../flags/in.svg" alt="" loading="lazy"><span>印地语<small>हिन्दी</small></span></a>
+      <a href="../learn/turkish/"><img src="../flags/tr.svg" alt="" loading="lazy"><span>土耳其语<small>Türkçe</small></span></a>
+    </div>
+    <ul class="guides">
+      <li><a href="yingyu/">英语课程：单词、短语动词和习语</a></li>
+      <li><a href="yingyu/changyong-yingyu-danci-1000/">常用英语单词1000个</a></li>
+      <li><a href="yingyu/cihui-ceshi/">英语词汇量测试：你是什么水平？</a></li>
+      <li><a href="../learn/">全部56种语言和单词表（英文）</a></li>
+      <li><a href="../flashcards/">单词卡怎么用（英文）</a></li>
+      <li><a href="../compare/quizlet-alternative/">Vocab Swiper 和 Quizlet 的对比（英文）</a></li>
+      <li><a href="../privacy/">隐私（英文）</a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="band tint" id="faq">
+  <div class="wrap faq reveal">
+    <h2>常见问题</h2>
+    <details>
+      <summary>可以用 Vocab Swiper 学英语吗？</summary>
+      <div class="a">可以。视频流里有英语母语者拍的短视频和长视频。点字幕里的任何单词，就能看到中文意思、听发音并保存。保存的单词会变成单词卡，从 A1 到 C2 各个级别都有。</div>
+    </details>
+    <details>
+      <summary>真的能靠看短视频学语言吗？</summary>
+      <div class="a">短视频能让你在正常语速下练听力，听到人们日常真正会用的词。Vocab Swiper 加上了可以逐词点击的字幕，你保存的每个单词都会变成单词卡，反复出现，直到你记住。</div>
+    </details>
+    <details>
+      <summary>可点击的字幕是怎么用的？</summary>
+      <div class="a">字幕显示在每个视频的下方：每个单词在说到时亮起，译文显示在它下面。点一个单词，视频会暂停并显示它的意思。再点一下，它就加入你的词库。</div>
+    </details>
+    <details>
+      <summary>我可以学哪些语言？</summary>
+      <div class="a">单词卡词库涵盖五十六种语言，包括英语、日语、韩语、中文、西班牙语、法语、德语、意大利语、俄语、阿拉伯语和印地语。视频流涵盖其中三十多种。<a href="../learn/">查看所有语言和单词（英文）→</a></div>
+    </details>
+    <details>
+      <summary>Vocab Swiper 免费吗？</summary>
+      <div class="a">免费。iPhone 和 Android 上都可以免费下载，所有词库、间隔重复、连续打卡和测验都不收费。免费版每天可以学100张单词卡。可选的 Pro 订阅会解锁不限量的单词卡、听起来很自然的语音、例句和不限量的 AI 阅读，以及按主题定制的词库。</div>
+    </details>
+    <details>
+      <summary>它和其他语言 App 有什么不同？</summary>
+      <div class="a">Vocab Swiper 从母语者拍的视频出发，再用 FSRS 间隔重复的单词卡帮你把单词记住。之前用的是单词卡 App？<a href="../compare/quizlet-alternative/">查看和 Quizlet 的对比（英文）→</a></div>
+    </details>
+    <details>
+      <summary>可以离线使用吗？</summary>
+      <div class="a">单词卡词库和你的复习记录都存在手机上，所以在飞机上也能学。视频、AI 例句和高级语音需要联网。</div>
+    </details>
+  </div>
+</section>
+
+<!-- ============ final ============ -->
+<section class="fin" id="get">
+  <div class="fin-in reveal">
+    <img src="../icon.png?v=4" alt="Vocab Swiper App 图标" width="84" height="84">
+    <h2>一分钟学会你的第一个单词</h2>
+    <p>iPhone 和 Android 免费使用。</p>
+    <div class="badges">
+      <a class="badge" href="https://apps.apple.com/app/id6782795150?ct=web-zh&mt=8" target="_blank" rel="noopener" aria-label="在 App Store 下载">
+        <svg viewBox="0 0 384 512" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
+        <span class="txt"><small>下载于</small><span>App Store</span></span>
+      </a>
+      <a class="badge" href="https://play.google.com/store/apps/details?id=com.stratelabs.vocab&referrer=utm_source%3Dweb%26utm_campaign%3Dzh" target="_blank" rel="noopener" aria-label="下载应用，请到 Google Play">
+        <svg viewBox="0 0 512 512" aria-hidden="true"><path fill="#00D7FE" d="M64 24 L64 488 L300 256 Z"/><path fill="#00F076" d="M64 24 L300 256 L376 180 Z"/><path fill="#FF3A44" d="M64 488 L376 332 L300 256 Z"/><path fill="#FFD400" d="M376 180 L466 230 Q494 256 466 282 L376 332 L300 256 Z"/></svg>
+        <span class="txt"><small>下载应用，请到</small><span>Google Play</span></span>
+      </a>
+    </div>
+    <p class="fine">免费下载 · Pro 解锁高级语音等更多功能</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <!-- foot-langs --><nav class="wrap foot-langs" aria-label="语言"><b>学一门语言</b><div><a href="../learn/albanian/">阿尔巴尼亚语</a><a href="../learn/amharic/">阿姆哈拉语</a><a href="../learn/arabic/">阿拉伯语</a><a href="../learn/armenian/">亚美尼亚语</a><a href="../learn/bengali/">孟加拉语</a><a href="../learn/bulgarian/">保加利亚语</a><a href="../learn/chinese/">中文</a><a href="../learn/croatian/">克罗地亚语</a><a href="../learn/czech/">捷克语</a><a href="../learn/danish/">丹麦语</a><a href="../learn/dutch/">荷兰语</a><a href="../learn/estonian/">爱沙尼亚语</a><a href="../learn/filipino/">菲律宾语</a><a href="../learn/finnish/">芬兰语</a><a href="../learn/french/">法语</a><a href="../learn/georgian/">格鲁吉亚语</a><a href="../learn/german/">德语</a><a href="../learn/greek/">希腊语</a><a href="../learn/gujarati/">古吉拉特语</a><a href="../learn/hebrew/">希伯来语</a><a href="../learn/hindi/">印地语</a><a href="../learn/hungarian/">匈牙利语</a><a href="../learn/icelandic/">冰岛语</a><a href="../learn/indonesian/">印度尼西亚语</a><a href="../learn/irish/">爱尔兰语</a><a href="../learn/italian/">意大利语</a><a href="../learn/japanese/">日语</a><a href="../learn/korean/">韩语</a><a href="../learn/latvian/">拉脱维亚语</a><a href="../learn/lithuanian/">立陶宛语</a><a href="../learn/malay/">马来语</a><a href="../learn/marathi/">马拉地语</a><a href="../learn/maori/">毛利语</a><a href="../learn/norwegian/">挪威语</a><a href="../learn/persian/">波斯语</a><a href="../learn/polish/">波兰语</a><a href="../learn/portuguese/">葡萄牙语</a><a href="../learn/punjabi/">旁遮普语</a><a href="../learn/romanian/">罗马尼亚语</a><a href="../learn/russian/">俄语</a><a href="../learn/samoan/">萨摩亚语</a><a href="../learn/serbian/">塞尔维亚语</a><a href="../learn/slovak/">斯洛伐克语</a><a href="../learn/slovenian/">斯洛文尼亚语</a><a href="../learn/spanish/">西班牙语</a><a href="../learn/swahili/">斯瓦希里语</a><a href="../learn/swedish/">瑞典语</a><a href="../learn/tamil/">泰米尔语</a><a href="../learn/thai/">泰语</a><a href="../learn/turkish/">土耳其语</a><a href="../learn/ukrainian/">乌克兰语</a><a href="../learn/urdu/">乌尔都语</a><a href="../learn/vietnamese/">越南语</a><a href="../learn/welsh/">威尔士语</a><a href="../learn/yoruba/">约鲁巴语</a><a href="../learn/zulu/">祖鲁语</a></div></nav><!-- /foot-langs -->
+  <div class="wrap" style="margin-bottom:16px;font-size:13px"><a href="../" hreflang="en" lang="en">English</a> &nbsp;·&nbsp; <a href="../pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a> &nbsp;·&nbsp; <a href="../es/" hreflang="es-419" lang="es-419">Español</a> &nbsp;·&nbsp; <a href="../ar/" hreflang="ar" lang="ar">العربية</a> &nbsp;·&nbsp; <a href="../fa/" hreflang="fa" lang="fa">فارسی</a> &nbsp;·&nbsp; <a href="../fr/" hreflang="fr" lang="fr">Français</a> &nbsp;·&nbsp; <a href="../id/" hreflang="id" lang="id">Bahasa Indonesia</a> &nbsp;·&nbsp; <a href="../ja/" hreflang="ja" lang="ja">日本語</a> &nbsp;·&nbsp; <a href="../ko/" hreflang="ko" lang="ko">한국어</a> &nbsp;·&nbsp; <a href="../ms/" hreflang="ms" lang="ms">Bahasa Melayu</a> &nbsp;·&nbsp; <a href="../nl/" hreflang="nl" lang="nl">Nederlands</a> &nbsp;·&nbsp; <a href="../pl/" hreflang="pl" lang="pl">Polski</a> &nbsp;·&nbsp; <a href="../ru/" hreflang="ru" lang="ru">Русский</a> &nbsp;·&nbsp; <a href="../tl/" hreflang="tl" lang="tl">Filipino</a> &nbsp;·&nbsp; <a href="../tr/" hreflang="tr" lang="tr">Türkçe</a> &nbsp;·&nbsp; <a href="./" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></div>
+  <div class="wrap foot-row">
+    <span class="foot-brand"><img src="../icon.png?v=4" alt="" width="22" height="22">Vocab Swiper · © 2026 <a href="https://stratelabs.net" style="color:inherit">Strate Labs Limited</a></span>
+    <span><a href="../flashcards/">单词卡 App</a> &nbsp;·&nbsp; <a href="../learn/">语言</a> &nbsp;·&nbsp; <a href="../privacy/">隐私</a> &nbsp;·&nbsp; <a href="../terms/">条款</a> &nbsp;·&nbsp; <a href="../support/">支持</a> &nbsp;·&nbsp; <a href="../affiliates/">和我们一起赚钱</a></span>
+  </div>
+</footer>
+
+<script>
+document.documentElement.classList.add('js');
+const $ = id => document.getElementById(id);
+
+/* nav hairline once the page has moved */
+const navbar = $('navbar');
+const onScroll = () => navbar.classList.toggle('scrolled', scrollY > 8);
+addEventListener('scroll', onScroll, {passive: true}); onScroll();
+
+/* section reveals */
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+}), {threshold: .12});
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+/* ---------- the language wall ----------
+   Every language with a video feed. Flag icons: flag-icons by Panayiotis
+   Lipiridis (MIT, see flags/LICENSE.txt). */
+const FEEDS = [['es','Español'],['jp','日本語'],['fr','Français'],['kr','한국어'],['de','Deutsch'],['it','Italiano'],
+  ['pt','Português'],['cn','中文'],['sa','العربية'],['in','हिन्दी'],['ru','Русский'],['tr','Türkçe'],['nl','Nederlands'],
+  ['pl','Polski'],['se','Svenska'],['dk','Dansk'],['no','Norsk'],['fi','Suomi'],['gr','Ελληνικά'],['cz','Čeština'],
+  ['sk','Slovenčina'],['hu','Magyar'],['ro','Română'],['bg','Български'],['hr','Hrvatski'],['ua','Українська'],
+  ['in','தமிழ்'],['id','Bahasa Indonesia'],['my','Bahasa Melayu'],['vn','Tiếng Việt'],['gb','English'],['','Te reo Māori']];
+['wall-a','wall-b','wall-c'].forEach((id, r) => {
+  const mine = FEEDS.filter((_, i) => i % 3 === r);
+  const html = mine.map(([f, n]) =>
+    `<span>${f ? `<img src="../flags/${f}.svg" alt="" loading="lazy">` : ''}${n}</span>`).join('');
+  $(id).innerHTML = html + html;   // twice, so sliding half its width loops
+});
+
+/* ---------- the caption demo ----------
+   Each clip is a real video from the app's feed, played by YouTube's player
+   from `from` to `to` seconds, with its own captions underneath.
+   A line is its translation and its words: [word, second it is said, meaning,
+   reading?]. A trailing * marks a word already in the deck (drawn underlined).
+   `c` is the colour that stands in until the video starts, or if it can't. */
+const CLIPS = [
+  {flag:'gb', name:"英语", spaced:true, id:'zF2wnJsvBLg', by:"Nick DiGiovanni", from:2.0, to:10.9,
+   c:['#E9B872','#B5793A','#3A2A1C'], lines:[
+    {tr:"早餐我拿了一杯卡布奇诺和一个意式牛角包。", w:[["For", 2.11, "作为"], ["breakfast,*", 2.26, "早餐"], ["I", 2.71, "我"], ["grabbed", 2.78, "拿了"], ["a", 3.08, "一个"], ["cappuccino", 3.16, "卡布奇诺"], ["and*", 3.57, "和"], ["a", 3.75, "一个"], ["cornetto.", 3.83, "意式牛角包"]]},
+    {tr:"然后我路过这棵橙子树，就摘了一个，", w:[["Then", 4.28, "然后"], ["I", 4.46, "我"], ["passed", 4.54, "路过"], ["by", 4.79, "经过"], ["this*", 4.9, "这棵"], ["orange*", 5.12, "橙子"], ["tree,*", 5.41, "树"], ["so", 5.67, "所以"], ["I", 5.78, "我"], ["picked", 5.85, "摘了"], ["one,", 6.11, "一个"]]},
+    {tr:"但它里面看起来有点怪，", w:[["but*", 6.38, "但是"], ["it", 6.57, "它（指橙子）"], ["looked", 6.68, "看起来"], ["a", 6.94, "一"], ["little", 7.01, "有点"], ["weird", 7.28, "怪"], ["on", 7.5, "在……上"], ["the", 7.61, "这（冠词）"], ["inside,", 7.76, "里面"]]},
+    {tr:"所以我继续往前走，找到了这个能买到鲜榨石榴汁的地方，", w:[["so", 8.14, "所以"], ["I", 8.25, "我"], ["kept", 8.32, "一直"], ["walking*", 8.51, "走"], ["and", 8.84, "并"], ["found*", 8.98, "找到了"], ["this", 9.24, "这个"], ["place*", 9.42, "地方"], ["to", 9.68, "来"], ["get", 9.79, "买"], ["fresh*", 9.94, "新鲜的"], ["pomegranate", 10.2, "石榴"], ["juice,*", 10.64, "汁"]]}]},
+  {flag:'es', name:"西班牙语", spaced:true, id:'PLqhm6F2fKc', by:"hablando de to' Podcast", from:0, to:9.2,
+   c:['#5A98F2','#2F6FD6','#12224A'], lines:[
+    {tr:"我想让你告诉我三种能源。", w:[['Yo',.08,"我"],['quiero*',.16,"我想"],['que',.32,"让（你）"],
+      ['tú',.4,"你"],['me',.52,"我"],['digas',.64,"告诉（接在 quiero que 后）"],['tres',1.08,"三"],
+      ['fuentes',1.44,"来源"],['de',1.76,"的"],['energía.*',1.88,"能源"]]},
+    {tr:"三种能源。呃，你把我问住了。", w:[['Tres',2.44,"三"],['fuentes',2.64,"来源"],['de',2.92,"的"],
+      ['energía.*',3.04,"能源"],['Eh,',3.72,"呃"],['me',4.96,"我（自己）"],['quemé',5.12,"我栽了"],['ahí.',5.52,"那里"]]},
+    {tr:"那是什么，这么快？", w:[['¿Y',5.96,"和"],['qué*',6.08,"什么"],['es',6.24,"是"],['eso',6.4,"那"],
+      ['tan',6.6,"这么"],['rápido?',6.8,"快"]]},
+    {tr:"告诉我三种能源。", w:[['Dime',7.56,"告诉我"],['tres',7.8,"三"],['fuentes',8,"来源"],
+      ['de',8.28,"的"],['energía.*',8.4,"能源"]]}]},
+  {flag:'jp', name:"日语", spaced:false, id:'2oJqrYIO_2s', by:'もーちゃんぐるめ', from:0, to:10.2,
+   c:['#2E6BE6','#5A98F2','#17203F'], lines:[
+    {tr:"川越最新的五家街头美食推荐。", w:[['川越',.1,"川越，东京附近的城市",'かわごえ'],
+      ['最新*',.5,"最新",'さいしん'],['食べ歩き',.9,"边走边吃",'たべあるき'],
+      ['おすすめ*',1.5,"推荐"],['5選。',2,"五个推荐",'ごせん']]},
+    {tr:"首先，是一家刚开业的店", w:[['まずは',2.5,"首先"],['最近*',2.8,"最近",'さいきん'],
+      ['オープンした',3.2,"开业"],['ばっかの',3.8,"刚刚（口语）"]]},
+    {tr:"有在整个日本都很火的可丽饼。", w:[['日本中で',4.5,"全日本",'にほんじゅうで'],
+      ['大人気の*',5,"超级火",'だいにんきの'],['クレープが',5.7,"可丽饼"],['食べれる',6.3,"可以吃到",'たべれる']]},
+    {tr:"\"Crêpe and Espresso and\".", w:[['クレープと',7,"可丽饼和"],['エスプレッソと',7.5,"浓缩咖啡和"]]},
+    {tr:"只有在川越才能吃到的那一款……", w:[['川越で',8.5,"在川越",'かわごえで'],['しか',9,"只有（和否定连用）"],
+      ['食べれない*',9.2,"吃不到",'たべれない'],['のが',9.8,"那个……的"]]}]},
+  {flag:'fr', name:"法语", spaced:true, id:'7q8FaUwMSpo', by:'La Relève Montreux', from:11, to:17,
+   c:['#7FA8F5','#2F6FD6','#1B2B6B'], lines:[
+    {tr:"在家里，我父母之间说英语。", w:[['Et',11.04,"和"],['mes',11.16,"我的"],
+      ['parents',11.32,"父母"],['à la maison,*',11.56,"在家"],['ils',11.92,"他们"],['parlent*',12,"说"],
+      ['anglais',12.2,"英语"],['entre',12.52,"之间"],['eux.',12.84,"他们"]]},
+    {tr:"我们兄弟姐妹之间说法语。", w:[['Nous,',12.92,"我们"],['on',13.04,"我们（日常）"],
+      ['parle*',13.08,"说"],['français',13.28,"法语"],['entre',13.6,"之间"],['frères',13.76,"兄弟"],
+      ['et',13.92,"和"],['sœurs.*',14,"姐妹"]]},
+    {tr:"我们和妈妈说瑞典语。", w:[['On',14.48,"我们（日常）"],['parle*',14.56,"说"],['suédois',14.76,"瑞典语"],
+      ['à',15.08,"对，和"],['ma',15.12,"我的"],['mère.*',15.24,"妈妈"]]},
+    {tr:"我们不和爸爸说话。", w:[['On',15.48,"我们（日常）"],['parle*',15.52,"说"],['pas',16,"不"],
+      ['à',16.12,"对，和"],['mon',16.16,"我的"],['père.',16.32,"爸爸"]]}]},
+  {flag:'kr', name:"韩语", spaced:true, id:'7OtyH6jXHFA', by:'얼라들', from:.2, to:10.2,
+   c:['#5A98F2','#8FB8F7','#1C2A5E'], lines:[
+    {tr:"你最讨厌在秋夕听到什么唠叨？", w:[['추석',.42,"秋夕，韩国的丰收节",'chuseok'],
+      ['때*',.6,"在……的时候",'ttae'],['듣기',.84,"听到",'deutgi'],['싫은*',1.14,"讨厌的",'sireun'],
+      ['잔소리가',1.32,"唠叨",'jansoriga'],['있다면',1.62,"有没有",'itdamyeon']]},
+    {tr:"你有对象吗？什么时候找男朋友？", w:[['연애하냐',4.02,"你在谈恋爱吗",'yeonaehanya'],
+      ['남자친구는*',4.5,"男朋友",'namjachinguneun'],['언제*',5.4,"什么时候",'eonje'],['만들 거니',5.58,"你什么时候交",'mandeul geoni']]},
+    {tr:"有女朋友了吗？", w:[['여자친구*',6.24,"女朋友",'yeojachingu'],['생겼냐',6.78,"有了吗",'saenggyeonnya']]},
+    {tr:"你什么时候谈恋爱？", w:[['연애',8.4,"谈恋爱",'yeonae'],['언제*',8.76,"什么时候",'eonje'],['하니',8.95,"你什么时候谈",'hani']]}]},
+  {flag:'de', name:"德语", spaced:true, id:'I3pAA8tJV54', by:'un.logo!', from:4.8, to:11.3,
+   c:['#2F6FD6','#A8CBFF','#263238'], lines:[
+    {tr:"你看，这里的人热得不行", w:[['Wie',4.88,"正如"],['Sie',5,"您"],['sehen*',5.12,"看到"],
+      ['ist',5.36,"是"],['den',5.48,"这些"],['Menschen*',5.6,"人们"],['hier',5.88,"这里"],['so',6.08,"这么"],['heiß,*',6.24,"热"]]},
+    {tr:"已经开始说“出汗德语”了。", w:[['dass',6.52,"让（你）"],['sie',6.68,"他们"],['anfangen*',6.8,"开始"],
+      ['Schwitzerdeutsch',7.2,"双关语：schwitzen（出汗）+ 瑞士德语"],['zu',7.76,"对"],['sprechen.*',7.84,"说"]]},
+    {tr:"热浪还可以叫什么？", w:[['Wie',9.12,"怎么"],['nennt',9.2,"叫"],['man',9.36,"人们（泛指）"],
+      ['eine',9.52,"一个"],['Hitzewelle',9.64,"热浪"],['noch?',10.12,"还"]]},
+    {tr:"不知道。", w:[['Keine',10.64,"没有"],['Ahnung.*',10.88,"主意"]]}]},
+];
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const screen_ = $('screen'), clipEl = $('clip'), lineEl = $('line'), trEl = $('tr'),
+      card = $('wcard'), addBtn = $('wc-add'), bar = $('bar'),
+      sound = $('sound'), credit = $('credit'), poster = $('poster');
+const still_of = c => `../demo/${c.flag}.jpg`;
+poster.addEventListener('load', () => { poster.classList.add('on'); screen_.classList.add('posted'); });
+poster.addEventListener('error', () => { poster.classList.remove('on'); screen_.classList.remove('posted'); });
+/* `live` is true while the real video is playing and setting the time.
+   Otherwise the page keeps time itself, so the captions run either way. */
+let ci = 0, li = -1, t = 0, picked = null, paused = false,
+    api = false, live = false, waitUntil = 0;
+/* Every clip has a player of its own, loaded and held at its first frame
+   before it is asked for, so changing clip is a cut and not a wait. */
+const cur = () => CLIPS[ci].p;
+const usable = c => c.p && c.ready && !c.dead;
+
+
+function drawLine(n) {
+  const clip = CLIPS[ci], line = clip.lines[n];
+  li = n;
+  lineEl.className = 'line' + (clip.spaced ? ' sp' : '');
+  lineEl.innerHTML = '';
+  line.w.forEach(([raw, , mean, read]) => {
+    const deck = raw.endsWith('*'), text = deck ? raw.slice(0, -1) : raw;
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'w' + (deck ? ' deck' : ''); b.textContent = text;
+    b.setAttribute('aria-label', `${text}: ${mean}`);
+    b.addEventListener('click', e => { e.stopPropagation(); pick(b, text, mean, read); });
+    lineEl.appendChild(b);
+  });
+  trEl.textContent = line.tr;
+}
+/* Shows the line being said at `t`, and lights its words up to the one being said. */
+function paint() {
+  const clip = CLIPS[ci];
+  let n = 0;
+  clip.lines.forEach((l, i) => { if (l.w[0][1] <= t) n = i; });
+  if (n !== li) drawLine(n);
+  const words = clip.lines[n].w;
+  let now = -1;
+  words.forEach((w, i) => { if (w[1] <= t) now = i; });
+  [...lineEl.children].forEach((b, i) => {
+    b.classList.toggle('said', still || i < now);
+    b.classList.toggle('now', !still && i === now);
+  });
+  bar.style.width = (still ? 0 : Math.min(Math.max((t - clip.from) / (clip.to - clip.from), 0), 1) * 100) + '%';
+}
+function show(i) {
+  closeCard();
+  const was = CLIPS[ci];
+  if (i !== ci && usable(was)) was.p.pauseVideo();
+  ci = i; li = -1; live = false; paused = false;
+  const c = CLIPS[ci];
+  CLIPS.forEach(k => { if (k.frame) k.frame.classList.toggle('on', k === c); });
+  t = c.from;
+  screen_.classList.remove('live');
+  if (poster.dataset.id !== c.id) {
+    poster.classList.remove('on'); screen_.classList.remove('posted');
+    poster.dataset.id = c.id; poster.src = still_of(c);
+  }
+  clipEl.style.setProperty('--c1', c.c[0]); clipEl.style.setProperty('--c2', c.c[1]);
+  clipEl.style.setProperty('--c3', c.c[2]);
+  $('pill-flag').src = `../flags/${c.flag}.svg`; $('pill-name').textContent = c.name;
+  credit.textContent = c.by; credit.href = `https://www.youtube.com/shorts/${c.id}`;
+  paint();
+  if (usable(c)) {
+    // give the video a moment to start before keeping time without it
+    waitUntil = Date.now() + 3500;
+    sound.getAttribute('aria-pressed') === 'true' ? c.p.unMute() : c.p.mute();
+    c.p.seekTo(c.from, true);
+    c.p.playVideo();
+  } else {
+    // The player is still on its way. The captions wait for it rather than
+    // running over a still picture, but not for ever: a blocked or slow
+    // player and they carry on by themselves.
+    if (!c.dead) waitUntil = Date.now() + 6000;
+    if (api && !c.p) make(ci);
+  }
+}
+function next() { show((ci + 1) % CLIPS.length); }
+
+const STEP = 100;
+if (!still) setInterval(() => {
+  if (paused) return;
+  const c = CLIPS[ci];
+  if (live) t = c.p.getCurrentTime();
+  else if (!c.dead && Date.now() < waitUntil) return;
+  else t += STEP / 1000;
+  if (t >= c.to) { next(); return; }
+  paint();
+}, STEP);
+
+function pick(btn, text, mean, read) {
+  paused = true;
+  if (live) cur().pauseVideo();
+  screen_.classList.add('paused');
+  if (picked) picked.classList.remove('picked');
+  picked = btn; btn.classList.add('picked');
+  $('wc-word').textContent = text.replace(/^[¿¡]+|[.,?!？。…]+$/g, '').trim();
+  $('wc-read').textContent = read || '';
+  $('wc-mean').textContent = mean;
+  const inDeck = btn.classList.contains('deck');
+  addBtn.textContent = inDeck ? '已在词库' : '保存';
+  addBtn.classList.toggle('done', inDeck);
+  card.classList.add('on');
+}
+function closeCard() {
+  card.classList.remove('on'); screen_.classList.remove('paused');
+  if (picked) { picked.classList.remove('picked'); picked = null; }
+}
+addBtn.addEventListener('click', e => {
+  e.stopPropagation();
+  if (addBtn.classList.contains('done')) return;
+  addBtn.textContent = '已保存'; addBtn.classList.add('done');
+  if (picked) picked.classList.add('deck');
+});
+card.addEventListener('click', e => e.stopPropagation());
+// a tap anywhere else carries on, as in the app
+screen_.addEventListener('click', () => {
+  if (!card.classList.contains('on')) return;
+  closeCard();
+  paused = false;
+  if (live) cur().playVideo();
+});
+sound.addEventListener('click', e => {
+  e.stopPropagation();
+  const on = sound.getAttribute('aria-pressed') !== 'true';
+  sound.setAttribute('aria-pressed', on);
+  if (usable(CLIPS[ci])) { on ? cur().unMute() : cur().mute(); }
+});
+show(0);
+
+/* Each clip is a short file of its own on this site (demo/xx.mp4, cut from
+   the video it credits), loaded up front and held at its first frame, so the
+   demo starts at once and moves from one language to the next by itself.
+   Each file starts at the clip's `from`, which the captions are timed from. */
+function make(i) {
+  const c = CLIPS[i];
+  if (c.p) return;
+  const v = document.createElement('video');
+  v.muted = true; v.playsInline = true; v.preload = 'auto';
+  v.setAttribute('playsinline', ''); v.setAttribute('muted', '');
+  v.poster = still_of(c); v.src = `../demo/${c.flag}.mp4`;
+  $('yt').appendChild(v);
+  c.frame = v; v.classList.toggle('on', i === ci);
+  c.p = {
+    playVideo: () => { const p = v.play(); if (p) p.catch(() => {}); },
+    pauseVideo: () => v.pause(),
+    seekTo: x => { v.currentTime = Math.max(x - c.from, 0); },
+    getCurrentTime: () => v.currentTime + c.from,
+    mute: () => { v.muted = true; },
+    unMute: () => { v.muted = false; },
+  };
+  v.addEventListener('loadeddata', () => { c.ready = true; if (i === ci) show(ci); }, {once: true});
+  v.addEventListener('playing', () => {
+    if (i !== ci || paused) { v.pause(); return; }
+    live = true; screen_.classList.add('live');
+  });
+  v.addEventListener('waiting', () => { if (i === ci && !paused) { live = false; waitUntil = Date.now() + 3500; } });
+  v.addEventListener('ended', () => { if (i === ci) next(); });
+  v.addEventListener('error', () => { c.dead = true; if (i === ci) { live = false; screen_.classList.remove('live'); } });
+}
+if (!still) {
+  api = true;
+  CLIPS.forEach((c, i) => make(i));
+}
+</script>
+</body>
+</html>

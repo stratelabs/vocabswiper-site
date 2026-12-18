@@ -1,0 +1,120 @@
+{
+ "deck": "sl",
+ "code": "sl",
+ "dir": "ltr",
+ "folder": "sl",
+ "hub": "",
+ "home": false,
+ "store_tag": "sl",
+ "ui": {
+  "get": "Prenesi aplikacijo",
+  "badge": [
+   [
+    "Download on the App Store",
+    "Prenesite iz trgovine App Store"
+   ],
+   [
+    "DOWNLOAD ON THE",
+    "PRENESITE IZ"
+   ],
+   [
+    "Get it on Google Play",
+    "Na voljo v trgovini Google Play"
+   ],
+   [
+    "GET IT ON",
+    "NA VOLJO V"
+   ]
+  ],
+  "foot": [
+   [
+    "Flashcard app",
+    "Aplikacija s karticami"
+   ],
+   [
+    "Languages",
+    "Jeziki"
+   ],
+   [
+    "Privacy",
+    "Zasebnost"
+   ],
+   [
+    "Support",
+    "Podpora"
+   ]
+  ]
+ },
+ "common": {
+  "slug": "najpogostejse-angleske-besede",
+  "title": "1000 najpogostejših angleških besed (s prevodom)",
+  "desc": "1000 angleških besed, ki jih v filmih in serijah slišimo največkrat, po vrsti, z izgovorjavo, prevodom v slovenščino in stopnjo od A1 do C2.",
+  "h1": "1000 najpogostejših angleških besed",
+  "lede": "V vrstnem redu, kot jih slišimo v filmih in serijah, vsaka z izgovorjavo, prevodom in stopnjo. Tapni zvočnik in slišal boš besedo.",
+  "home": "Domov",
+  "hub_crumb": "",
+  "crumb": "1000 najpogostejših besed",
+  "facts": [
+   [
+    "{p100} %",
+    "besed, izgovorjenih v filmih in serijah, je med prvimi 100 besedami s tega seznama."
+   ],
+   [
+    "{p1000} %",
+    "je med temi 1000 besedami. Nauči se jih najprej in razumel boš velik del vsakdanje angleščine."
+   ],
+   [
+    "10.000+",
+    "angleških besed v kompletu Vocab Swiper, od A1 do C2, s prevodom v slovenščino."
+   ]
+  ],
+  "hide": "Skrij prevode in se preizkusi",
+  "tap": "Ko so prevodi skriti, tapni enega za preverjanje.",
+  "jump": "Skoči na",
+  "col_word": "Beseda",
+  "col_ipa": "Izgovorjava",
+  "col_mean": "Prevod",
+  "col_level": "Stopnja",
+  "hear": "Poslušaj",
+  "how_h": "Kako se učiti te besede",
+  "how": [
+   [
+    "Uči se jih po vrsti",
+    "Seznam se začne z besedami, ki jih slišiš najpogosteje. Prvih 100 je približno {p100} % vsega, kar ljudje povedo, zato se obrestujejo najhitreje."
+   ],
+   [
+    "Preizkusi se, preden pogledaš",
+    "Skrij prevode, preberi vsako besedo in povej, kaj pomeni, preden preveriš. Priklic besede iz spomina jo utrdi veliko bolje kot ponovno branje."
+   ],
+   [
+    "Poslušaj jih v pravih stavkih",
+    "Besedo, ki si jo slišal v pravem stavku, si lažje zapomniš. Kratki videoposnetki s podnapisi ti vsako besedo pokažejo večkrat, v kontekstu."
+   ]
+  ],
+  "faq_h": "Vprašanja",
+  "faq": [
+   [
+    "Katere so najpogostejše besede v angleščini?",
+    "Najpogostejše angleške besede so kratke in vsakdanje: you, the, to, it, and, of, is, in. Ta seznam jih razvršča po tem, kako pogosto se slišijo v filmih in serijah, zato odraža govorjeno angleščino."
+   ],
+   [
+    "Koliko angleških besed moram znati?",
+    "Prvih 1000 besed s tega seznama je približno {p1000} % besed, izgovorjenih v filmih in serijah. Za razumevanje večine pogovorov potrebuješ nekaj tisoč besed. Raziskovalci navajajo 6.000 do 7.000 besednih družin za filme in pogovor (Nation, 2006)."
+   ],
+   [
+    "Kako je nastal ta seznam?",
+    "Besede so iz angleškega kompleta Vocab Swiper, istih več kot 10.000 besed, ki jih uči aplikacija. Vrstni red določa, kako pogosto se vsaka beseda pojavi v podnapisih filmov in serij. Besedne zveze s vezajem, imena in oznake zvokov, kot je [smeh], smo izpustili."
+   ],
+   [
+    "Kako se te besede naučim hitro?",
+    "Uči se nekaj besed na dan in se preizkušaj, namesto da bi jih znova bral. Aplikacija Vocab Swiper prikazuje angleške besede v kratkih videoposnetkih s podnapisi, ki jih lahko tapneš, nato pa jih vrne kot kartice tik preden bi jih pozabil."
+   ]
+  ],
+  "cta_h": "Uči se te besede z aplikacijo Vocab Swiper",
+  "cta_p": "Glej kratke videe v angleščini, tapni besedo, ki je ne poznaš, in povleci kartice, da si jo zapomniš. Brezplačno za iPhone in Android.",
+  "more_h": "Več brezplačne vadbe angleščine",
+  "lessons": "",
+  "home_link": "",
+  "credit": "Besede, izgovorjava in stopnje: angleški komplet Vocab Swiper. Vrstni red: pogostost v podnapisih filmov in serij."
+ }
+}

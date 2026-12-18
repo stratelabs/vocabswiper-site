@@ -1,0 +1,192 @@
+{
+  "deck": "ms",
+  "code": "ms",
+  "dir": "ltr",
+  "folder": "ms",
+  "hub": "bahasa-inggeris",
+  "home": true,
+  "store_tag": "ms",
+  "ui": {
+    "get": "Dapatkan aplikasi",
+    "badge": [
+      [
+        "Download on the App Store",
+        "Muat turun di App Store"
+      ],
+      [
+        "DOWNLOAD ON THE",
+        "MUAT TURUN DI"
+      ],
+      [
+        "Get it on Google Play",
+        "Dapatkannya di Google Play"
+      ],
+      [
+        "GET IT ON",
+        "DAPATKANNYA DI"
+      ]
+    ],
+    "foot": [
+      [
+        "Flashcard app",
+        "Aplikasi kad imbas"
+      ],
+      [
+        "Languages",
+        "Bahasa"
+      ],
+      [
+        "Privacy",
+        "Privasi"
+      ],
+      [
+        "Support",
+        "Sokongan"
+      ]
+    ]
+  },
+  "common": {
+    "slug": "1000-perkataan-inggeris-paling-kerap-digunakan",
+    "title": "1000 Perkataan Bahasa Inggeris Paling Kerap Digunakan",
+    "desc": "Perkataan bahasa Inggeris paling kerap disebut dalam filem dan drama TV, mengikut susunan, dengan sebutan, terjemahan bahasa Melayu dan tahap A1 hingga C2.",
+    "h1": "1000 perkataan bahasa Inggeris yang paling kerap digunakan",
+    "lede": "Mengikut susunan seberapa kerap perkataan itu disebut dalam filem dan drama TV, setiap satu dengan sebutan, terjemahan dan tahap. Tekan ikon pembesar suara untuk mendengarnya.",
+    "home": "Laman utama",
+    "hub_crumb": "Bahasa Inggeris",
+    "crumb": "1000 perkataan paling kerap digunakan",
+    "facts": [
+      [
+        "{p100}%",
+        "daripada perkataan yang disebut dalam filem dan drama TV termasuk dalam 100 perkataan pertama senarai ini."
+      ],
+      [
+        "{p1000}%",
+        "termasuk dalam 1000 perkataan ini. Pelajari dahulu perkataan ini dan anda sudah boleh mengikuti banyak bahasa Inggeris harian."
+      ],
+      [
+        "10,000+",
+        "perkataan bahasa Inggeris dalam dek Vocab Swiper, dari A1 hingga C2, untuk peringkat selepas anda menguasai senarai ini."
+      ]
+    ],
+    "hide": "Sembunyikan terjemahan dan uji diri anda",
+    "tap": "Apabila terjemahan disembunyikan, tekan satu untuk menyemaknya.",
+    "jump": "Pergi ke",
+    "col_word": "Perkataan",
+    "col_ipa": "Sebutan",
+    "col_mean": "Terjemahan",
+    "col_level": "Tahap",
+    "hear": "Dengar",
+    "how_h": "Cara mempelajari perkataan ini",
+    "how": [
+      [
+        "Pelajari mengikut susunan",
+        "Senarai ini bermula dengan perkataan yang paling kerap anda dengar. 100 perkataan pertama merangkumi kira-kira {p100}% daripada semua yang disebut, jadi hasilnya paling cepat kelihatan."
+      ],
+      [
+        "Uji diri sebelum melihat jawapan",
+        "Sembunyikan terjemahan, baca setiap perkataan dan sebut maksudnya sebelum menyemak. Mengingat perkataan daripada ingatan membuatnya lebih melekat berbanding membacanya sekali lagi."
+      ],
+      [
+        "Dengar dalam ayat sebenar",
+        "Perkataan yang pernah anda dengar dalam ayat sebenar lebih mudah diingat. Video pendek dengan sari kata memaparkan setiap perkataan berkali-kali, lengkap dengan konteksnya."
+      ]
+    ],
+    "faq_h": "Soalan",
+    "faq": [
+      [
+        "Apakah perkataan yang paling kerap digunakan dalam bahasa Inggeris?",
+        "Perkataan yang paling kerap digunakan ialah perkataan pendek harian: you, the, to, it, and, of, is, in. Senarai ini menyusunnya mengikut seberapa kerap ia disebut dalam filem dan drama TV, jadi ia mencerminkan bahasa Inggeris lisan."
+      ],
+      [
+        "Berapa banyak perkataan bahasa Inggeris yang perlu saya tahu?",
+        "1000 perkataan pertama dalam senarai ini merangkumi kira-kira {p1000}% daripada perkataan yang disebut dalam filem dan drama TV. Untuk mengikuti kebanyakan perbualan, anda perlukan beberapa ribu perkataan. Penyelidik menyebut 6,000 hingga 7,000 keluarga perkataan untuk filem dan perbualan (Nation, 2006)."
+      ],
+      [
+        "Bagaimana senarai ini dibuat?",
+        "Perkataan ini datang daripada dek bahasa Inggeris Vocab Swiper, iaitu 10,000+ perkataan yang sama yang diajar oleh aplikasinya. Susunannya berdasarkan seberapa kerap setiap perkataan disebut dalam sari kata filem dan drama TV. Frasa bertanda sengkang, nama dan label bunyi seperti [ketawa] tidak dimasukkan."
+      ],
+      [
+        "Bagaimana untuk menghafal perkataan ini dengan cepat?",
+        "Pelajari beberapa perkataan setiap hari dan uji diri anda, jangan hanya membaca semula. Aplikasi Vocab Swiper memaparkan perkataan bahasa Inggeris dalam video pendek dengan sari kata yang boleh ditekan, kemudian memunculkannya semula sebagai kad imbas sebelum anda terlupa."
+      ]
+    ],
+    "cta_h": "Pelajari perkataan ini dengan Vocab Swiper",
+    "cta_p": "Tonton video pendek dalam bahasa Inggeris, tekan perkataan yang anda tidak tahu dan leret kad imbas untuk menyimpannya. Percuma di iPhone dan Android.",
+    "more_h": "Lebih banyak latihan bahasa Inggeris percuma",
+    "lessons": "Pelajaran bahasa Inggeris: perkataan, phrasal verb dan simpulan bahasa",
+    "home_link": "",
+    "credit": "Perkataan, sebutan dan tahap: dek bahasa Inggeris Vocab Swiper. Susunan: seberapa kerap setiap perkataan disebut dalam sari kata filem dan drama TV."
+  },
+  "en_lessons": {
+    "crumbs": [
+      "Utama",
+      "Inggeris"
+    ],
+    "hub_title": "Pelajaran Inggeris percuma: perkataan, frasa, kesilapan",
+    "hub_desc": "Senarai ringkas bahasa Inggeris untuk penutur bahasa Melayu: perkataan untuk kerja dan perjalanan, phrasal verbs, idiom dan kesilapan biasa.",
+    "hub_h1": "Bahasa Inggeris untuk penutur bahasa Melayu",
+    "hub_lede": "Senarai ringkas, setiap perkataan dengan contoh ayat bahasa Inggeris. Ketik ikon pembesar suara untuk mendengarnya.",
+    "hear": "Dengar",
+    "mean": "Maksud dalam bahasa Inggeris yang mudah:",
+    "wrong": "Salah",
+    "right": "Betul",
+    "cta_h": "Belajar bahasa Inggeris dengan video sebenar",
+    "cta_p": "Ketik perkataan yang anda tidak tahu dan lihat maksudnya dalam bahasa Melayu. Setiap perkataan yang anda simpan akan muncul semula sebagai kad imbas. Percuma, tiada iklan dan tidak perlu akaun.",
+    "more": "Lagi senarai bahasa Inggeris",
+    "all": "Semua senarai bahasa Inggeris →",
+    "test": [
+      "Ujian kosa kata bahasa Inggeris",
+      "ketahui tahap anda (A1 hingga C2) dan berapa banyak perkataan yang anda tahu. 36 soalan, kira-kira 4 minit."
+    ],
+    "lessons": {
+      "job-interview-en": [
+        "perkataan-inggeris-temuduga-kerja",
+        "8 perkataan bahasa Inggeris untuk temuduga kerja",
+        "Perkataan bahasa Inggeris yang anda akan dengar dalam temuduga kerja, seperti hire, skills dan salary, dengan contoh ayat.",
+        "Pelajari ini sebelum anda masuk. Setiap perkataan disertakan maksud dan contoh ayat."
+      ],
+      "phrasal-verbs-daily-en": [
+        "phrasal-verbs-harian",
+        "8 phrasal verbs yang anda dengar setiap hari",
+        "Wake up, give up, find out, hang out: phrasal verbs bahasa Inggeris yang paling biasa, dengan maksud dan contoh ayat.",
+        "Satu kata kerja ditambah perkataan kecil memberi maksud baharu. Ini muncul dalam setiap perbualan."
+      ],
+      "airport-en": [
+        "bahasa-inggeris-di-lapangan-terbang",
+        "8 perkataan bahasa Inggeris untuk lapangan terbang",
+        "Check in, boarding pass, gate, delay: bahasa Inggeris yang anda perlukan di lapangan terbang, dengan contoh ayat.",
+        "Dari daftar masuk hingga pintu berlepas. Setiap perkataan disertakan ayat yang boleh anda guna dalam perjalanan."
+      ],
+      "ordering-food-en": [
+        "memesan-makanan-bahasa-inggeris",
+        "8 frasa bahasa Inggeris untuk memesan makanan",
+        "A table for two, menu, the bill: frasa bahasa Inggeris untuk memesan makanan di restoran, dengan contoh.",
+        "Dari tiba sehingga membayar bil. Frasa pendek yang boleh anda guna di restoran hari ini."
+      ],
+      "idioms-1-en": [
+        "idiom-bahasa-inggeris",
+        "8 idiom bahasa Inggeris dan maksudnya",
+        "A piece of cake, break the ice dan idiom bahasa Inggeris yang lain, dengan maksud dan contoh ayat.",
+        "Ungkapan yang sentiasa digunakan penutur asli. Jika diterjemah perkataan demi perkataan, ia tidak masuk akal."
+      ],
+      "uk-vs-us-en": [
+        "inggeris-british-vs-amerika",
+        "8 perkataan berbeza antara Inggeris British dan Amerika",
+        "Flat atau apartment, lift atau elevator: perkataan yang berbeza dalam bahasa Inggeris British dan Amerika, dengan contoh.",
+        "Benda yang sama dengan dua nama. Lihat yang mana digunakan di UK dan yang mana di Amerika Syarikat."
+      ],
+      "say-or-tell-en": [
+        "say-atau-tell",
+        "Say atau tell? 6 kesilapan yang perlu dihentikan",
+        "Bila perlu guna say dan bila perlu guna tell dalam bahasa Inggeris: 6 kesilapan biasa, setiap satu dengan ayat yang betul.",
+        "Dalam bahasa Melayu, “kata” atau “cakap” sering mencukupi untuk kedua-duanya. Bahasa Inggeris menggunakan say dan tell dengan cara berbeza. Peraturannya muat dalam satu baris."
+      ],
+      "since-for-ago-en": [
+        "since-for-ago",
+        "Since, for atau ago? 6 kesilapan yang perlu dibetulkan",
+        "Cara menggunakan since, for dan ago dalam bahasa Inggeris: 6 kesilapan biasa, setiap satu dengan ayat yang betul.",
+        "Tiga perkataan ini sering bercampur aduk. Setiap satu ada peraturan sendiri, dan peraturannya mudah diingat."
+      ]
+    }
+  }
+}

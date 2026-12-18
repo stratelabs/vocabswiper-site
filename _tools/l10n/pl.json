@@ -1,0 +1,192 @@
+{
+  "deck": "pl",
+  "code": "pl",
+  "dir": "ltr",
+  "folder": "pl",
+  "hub": "angielski",
+  "home": true,
+  "store_tag": "pl",
+  "ui": {
+    "get": "Pobierz aplikację",
+    "badge": [
+      [
+        "Download on the App Store",
+        "Pobierz w App Store"
+      ],
+      [
+        "DOWNLOAD ON THE",
+        "POBIERZ W"
+      ],
+      [
+        "Get it on Google Play",
+        "Pobierz z Google Play"
+      ],
+      [
+        "GET IT ON",
+        "POBIERZ Z"
+      ]
+    ],
+    "foot": [
+      [
+        "Flashcard app",
+        "Aplikacja z fiszkami"
+      ],
+      [
+        "Languages",
+        "Języki"
+      ],
+      [
+        "Privacy",
+        "Prywatność"
+      ],
+      [
+        "Support",
+        "Pomoc"
+      ]
+    ]
+  },
+  "common": {
+    "slug": "najczestsze-angielskie-slowa",
+    "title": "1000 najczęstszych angielskich słów (z tłumaczeniem)",
+    "desc": "1000 angielskich słów, które najczęściej padają w filmach i serialach, w kolejności, z wymową, tłumaczeniem na polski i poziomem od A1 do C2.",
+    "h1": "1000 najczęstszych angielskich słów",
+    "lede": "W kolejności, w jakiej najczęściej padają w filmach i serialach, każde z wymową, tłumaczeniem i poziomem. Kliknij głośnik, żeby usłyszeć słowo.",
+    "home": "Strona główna",
+    "hub_crumb": "Angielski",
+    "crumb": "1000 najczęstszych słów",
+    "facts": [
+      [
+        "{p100} %",
+        "słów wypowiadanych w filmach i serialach to jedno z pierwszych 100 słów z tej listy."
+      ],
+      [
+        "{p1000} %",
+        "to jedno z tych 1000 słów. Naucz się ich najpierw, a zrozumiesz sporo codziennego angielskiego."
+      ],
+      [
+        "10 000+",
+        "angielskich słów w talii Vocab Swiper, od A1 do C2, z tłumaczeniem na polski."
+      ]
+    ],
+    "hide": "Ukryj tłumaczenia i sprawdź się",
+    "tap": "Gdy tłumaczenia są ukryte, kliknij jedno, żeby je sprawdzić.",
+    "jump": "Przejdź do",
+    "col_word": "Słowo",
+    "col_ipa": "Wymowa",
+    "col_mean": "Tłumaczenie",
+    "col_level": "Poziom",
+    "hear": "Posłuchaj",
+    "how_h": "Jak uczyć się tych słów",
+    "how": [
+      [
+        "Ucz się w kolejności",
+        "Lista zaczyna się od słów, które słyszysz najczęściej. Pierwsze 100 to około {p100} % wszystkiego, co ludzie mówią, więc zwracają się najszybciej."
+      ],
+      [
+        "Sprawdź się, zanim spojrzysz",
+        "Ukryj tłumaczenia, przeczytaj każde słowo i powiedz, co znaczy, zanim sprawdzisz. Wyciąganie słowa z pamięci utrwala je dużo lepiej niż ponowne czytanie."
+      ],
+      [
+        "Słuchaj ich w prawdziwych zdaniach",
+        "Słowo usłyszane w prawdziwym zdaniu łatwiej zapamiętać. Krótkie filmy z napisami pokazują każde słowo wiele razy, w kontekście."
+      ]
+    ],
+    "faq_h": "Pytania",
+    "faq": [
+      [
+        "Jakie są najczęstsze słowa w angielskim?",
+        "Najczęstsze angielskie słowa są krótkie i codzienne: you, the, to, it, and, of, is, in. Ta lista ustawia je w kolejności, w jakiej padają w filmach i serialach, więc odzwierciedla mówiony angielski."
+      ],
+      [
+        "Ile angielskich słów trzeba znać?",
+        "Pierwsze 1000 słów z tej listy to około {p1000} % słów wypowiadanych w filmach i serialach. Żeby zrozumieć większość rozmów, potrzebujesz kilku tysięcy. Badacze mówią o 6 000 do 7 000 rodzin wyrazów do filmów i rozmów (Nation, 2006)."
+      ],
+      [
+        "Jak powstała ta lista?",
+        "Słowa pochodzą z angielskiej talii Vocab Swiper, tych samych ponad 10 000 słów, których uczy aplikacja. Kolejność zależy od tego, jak często każde słowo pada w napisach do filmów i seriali. Pominęliśmy zwroty z łącznikiem, imiona i oznaczenia dźwięków, takie jak [śmiech]."
+      ],
+      [
+        "Jak szybko nauczyć się tych słów?",
+        "Ucz się kilku dziennie i sprawdzaj się zamiast czytać jeszcze raz. Aplikacja Vocab Swiper pokazuje angielskie słowa w krótkich filmach z napisami, które możesz klikać, a potem przywraca je jako fiszki tuż przed tym, zanim je zapomnisz."
+      ]
+    ],
+    "cta_h": "Ucz się tych słów z Vocab Swiper",
+    "cta_p": "Oglądaj krótkie filmy po angielsku, klikaj słowa, których nie znasz, i przesuwaj fiszki, żeby je zapamiętać. Za darmo na iPhone i Androida.",
+    "more_h": "Więcej darmowej nauki angielskiego",
+    "lessons": "Lekcje angielskiego: słowa, phrasal verbs i idiomy",
+    "home_link": "",
+    "credit": "Słowa, wymowa i poziomy: angielska talia Vocab Swiper. Kolejność: częstość w napisach do filmów i seriali."
+  },
+  "en_lessons": {
+    "crumbs": [
+      "Strona główna",
+      "Angielski"
+    ],
+    "hub_title": "Darmowe lekcje angielskiego: słówka, zwroty i częste błędy",
+    "hub_desc": "Krótkie listy angielskiego dla Polaków: słówka do pracy i podróży, phrasal verbs, idiomy i częste błędy, każda lista ze zdaniami przykładowymi.",
+    "hub_h1": "Angielski dla Polaków",
+    "hub_lede": "Krótkie listy, przy każdym słówku angielskie zdanie przykładowe. Kliknij głośnik, żeby je usłyszeć.",
+    "hear": "Posłuchaj",
+    "mean": "Znaczenie prostym angielskim:",
+    "wrong": "Źle",
+    "right": "Dobrze",
+    "cta_h": "Ucz się angielskiego z prawdziwymi filmami",
+    "cta_p": "Kliknij słówko, którego nie znasz, i zobacz, co znaczy po polsku. Każde zapisane słówko wraca jako fiszka. Za darmo, bez reklam i bez konta.",
+    "more": "Więcej list angielskiego",
+    "all": "Wszystkie listy angielskiego →",
+    "test": [
+      "Test słownictwa angielskiego",
+      "sprawdź swój poziom (A1 do C2) i ile słów znasz. 36 pytań, około 4 minut."
+    ],
+    "lessons": {
+      "job-interview-en": [
+        "angielskie-slowka-rozmowa-o-prace",
+        "8 angielskich słówek na rozmowę o pracę",
+        "Angielskie słówka, które usłyszysz na rozmowie o pracę, jak hire, skills i salary, każde ze zdaniem przykładowym.",
+        "Naucz się ich przed wejściem. Każde słówko ma znaczenie i zdanie przykładowe."
+      ],
+      "phrasal-verbs-daily-en": [
+        "phrasal-verbs-na-co-dzien",
+        "8 phrasal verbs, które słyszysz codziennie po angielsku",
+        "Wake up, give up, find out, hang out: najczęstsze angielskie phrasal verbs, ze znaczeniem i zdaniem przykładowym.",
+        "Czasownik plus małe słówko dają nowe znaczenie. Te pojawiają się w każdej rozmowie."
+      ],
+      "airport-en": [
+        "angielski-na-lotnisku",
+        "8 angielskich słówek na lotnisko",
+        "Check in, boarding pass, gate, delay: angielski, którego potrzebujesz na lotnisku, ze zdaniami przykładowymi.",
+        "Od odprawy do bramki. Każde słówko ma zdanie, którego użyjesz w podróży."
+      ],
+      "ordering-food-en": [
+        "zamawianie-jedzenia-po-angielsku",
+        "8 angielskich zwrotów do zamawiania jedzenia",
+        "A table for two, menu, the bill: angielskie zwroty do zamawiania w restauracji, z przykładami.",
+        "Od wejścia do zapłacenia rachunku. Krótkie zwroty, których możesz użyć w restauracji już dziś."
+      ],
+      "idioms-1-en": [
+        "angielskie-idiomy",
+        "8 angielskich idiomów i co oznaczają",
+        "A piece of cake, break the ice i inne angielskie idiomy, ze znaczeniem i zdaniem przykładowym.",
+        "Wyrażenia, których native speakerzy używają cały czas. Przetłumaczone słowo w słowo nie mają sensu."
+      ],
+      "uk-vs-us-en": [
+        "brytyjski-i-amerykanski-angielski",
+        "8 słówek różnych w brytyjskim i amerykańskim angielskim",
+        "Flat czy apartment, lift czy elevator: słówka różne w brytyjskim i amerykańskim angielskim, z przykładami.",
+        "To samo i dwie nazwy. Zobacz, która jest w użyciu w Wielkiej Brytanii, a która w USA."
+      ],
+      "say-or-tell-en": [
+        "say-czy-tell",
+        "Say czy tell? 6 błędów, które warto przestać robić",
+        "Kiedy użyć say, a kiedy tell po angielsku: 6 częstych błędów, każdy z poprawnym zdaniem.",
+        "Po polsku jedno słowo („powiedzieć”) pasuje do obu, ale po angielsku używa się ich inaczej. Zasada mieści się w jednej linijce."
+      ],
+      "since-for-ago-en": [
+        "since-for-ago",
+        "Since, for czy ago? 6 błędów do poprawienia",
+        "Jak używać since, for i ago po angielsku: 6 częstych błędów, każdy z poprawnym zdaniem.",
+        "Po polsku mówisz „od”, „przez” i „temu”, a po angielsku since, for i ago mają osobne reguły."
+      ]
+    }
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "deck": "nl",
+  "code": "nl",
+  "dir": "ltr",
+  "folder": "nl",
+  "hub": "engels",
+  "home": true,
+  "store_tag": "nl",
+  "ui": {
+    "get": "Download de app",
+    "badge": [
+      [
+        "Download on the App Store",
+        "Download in de App Store"
+      ],
+      [
+        "DOWNLOAD ON THE",
+        "DOWNLOAD IN DE"
+      ],
+      [
+        "Get it on Google Play",
+        "Ontdek het op Google Play"
+      ],
+      [
+        "GET IT ON",
+        "ONTDEK HET OP"
+      ]
+    ],
+    "foot": [
+      [
+        "Flashcard app",
+        "Flashcard-app"
+      ],
+      [
+        "Languages",
+        "Talen"
+      ],
+      [
+        "Privacy",
+        "Privacy"
+      ],
+      [
+        "Support",
+        "Hulp"
+      ]
+    ]
+  },
+  "common": {
+    "slug": "meest-gebruikte-engelse-woorden",
+    "title": "De 1000 meest gebruikte Engelse woorden (met vertaling)",
+    "desc": "De 1000 Engelse woorden die het vaakst voorkomen in films en series, op volgorde, met uitspraak, vertaling in het Nederlands en niveau, van A1 tot C2.",
+    "h1": "De 1000 meest gebruikte Engelse woorden",
+    "lede": "In de volgorde waarin ze het vaakst voorkomen in films en series, elk met uitspraak, vertaling en niveau. Tik op de luidspreker om een woord te horen.",
+    "home": "Home",
+    "hub_crumb": "Engels",
+    "crumb": "1000 meest gebruikte woorden",
+    "facts": [
+      [
+        "{p100}%",
+        "van de woorden die in films en series gezegd worden, staat in de eerste 100 van deze lijst."
+      ],
+      [
+        "{p1000}%",
+        "staat in deze 1000 woorden. Leer ze eerst en je kunt al veel van het alledaagse Engels volgen."
+      ],
+      [
+        "10.000+",
+        "Engelse woorden in het deck van Vocab Swiper, van A1 tot C2, voor als je deze kent."
+      ]
+    ],
+    "hide": "Verberg de vertalingen en test jezelf",
+    "tap": "Als de vertalingen verborgen zijn, tik je op een woord om het te controleren.",
+    "jump": "Ga naar",
+    "col_word": "Woord",
+    "col_ipa": "Uitspraak",
+    "col_mean": "Vertaling",
+    "col_level": "Niveau",
+    "hear": "Luisteren",
+    "how_h": "Zo leer je deze woorden",
+    "how": [
+      [
+        "Leer ze op volgorde",
+        "De lijst begint met de woorden die je het vaakst hoort. De eerste 100 zijn ongeveer {p100}% van alles wat mensen zeggen, dus die helpen je het snelst."
+      ],
+      [
+        "Test jezelf voordat je kijkt",
+        "Verberg de vertalingen, lees elk woord en zeg wat het betekent voordat je het controleert. Een woord uit je geheugen halen blijft veel beter hangen dan het nog eens lezen."
+      ],
+      [
+        "Hoor ze in echte zinnen",
+        "Een woord dat je in een echte zin hebt gehoord, onthoud je makkelijker. Korte video's met ondertitels laten je elk woord vaak zien, in context."
+      ]
+    ],
+    "faq_h": "Vragen",
+    "faq": [
+      [
+        "Wat zijn de meest gebruikte woorden in het Engels?",
+        "Het zijn korte woorden uit het dagelijks leven: you, the, to, it, and, of, is, in. Deze lijst zet ze in de volgorde waarin ze in films en series gezegd worden, dus ze laat gesproken Engels zien."
+      ],
+      [
+        "Hoeveel Engelse woorden moet ik kennen?",
+        "De eerste 1000 woorden van deze lijst zijn ongeveer {p1000}% van de woorden die in films en series gezegd worden. Om de meeste gesprekken te volgen heb je er een paar duizend nodig. Onderzoekers noemen 6.000 tot 7.000 woordfamilies voor films en gesprekken (Nation, 2006)."
+      ],
+      [
+        "Hoe is deze lijst gemaakt?",
+        "De woorden komen uit het Engelse deck van Vocab Swiper, dezelfde meer dan 10.000 woorden die de app leert. De volgorde is hoe vaak elk woord voorkomt in ondertitels van films en series. Woorden met een koppelteken, namen en geluidsaanduidingen zoals [gelach] zijn weggelaten."
+      ],
+      [
+        "Hoe kan ik deze woorden snel leren?",
+        "Leer er elke dag een paar en test jezelf in plaats van opnieuw te lezen. De Vocab Swiper-app toont woorden in korte video's met ondertitels waar je op kunt tikken en brengt ze daarna terug als flashcards, vlak voordat je ze zou vergeten."
+      ]
+    ],
+    "cta_h": "Leer deze woorden met Vocab Swiper",
+    "cta_p": "Kijk naar korte video's in het Engels, tik op een woord dat je niet kent om de betekenis in het Nederlands te zien en bewaar het als flashcard. Gratis op iPhone en Android.",
+    "more_h": "Meer gratis Engels oefenen",
+    "lessons": "Engelse lessen: woorden, phrasal verbs en uitdrukkingen",
+    "home_link": "",
+    "credit": "Woorden, uitspraak en niveaus: Engels deck van Vocab Swiper. Volgorde: hoe vaak elk woord voorkomt in ondertitels van films en series."
+  },
+  "en_lessons": {
+    "crumbs": [
+      "Home",
+      "Engels"
+    ],
+    "hub_title": "Gratis Engelse les: woorden, zinnen en veelgemaakte fouten",
+    "hub_desc": "Korte Engelse lijsten voor Nederlandstaligen: woorden voor werk en reizen, phrasal verbs, uitdrukkingen en veelgemaakte fouten, elk met voorbeeldzinnen.",
+    "hub_h1": "Engels voor Nederlandstaligen",
+    "hub_lede": "Korte lijsten, elk woord met een Engelse voorbeeldzin. Tik op de luidspreker om het te horen.",
+    "hear": "Luisteren",
+    "mean": "Betekenis in eenvoudig Engels:",
+    "wrong": "Fout",
+    "right": "Goed",
+    "cta_h": "Leer Engels met echte video's",
+    "cta_p": "Tik op het woord dat je niet kent en zie wat het in het Nederlands betekent. Elk woord dat je bewaart komt terug als flashcard. Gratis, zonder advertenties en zonder account.",
+    "more": "Meer Engelse lijsten",
+    "all": "Alle Engelse lijsten →",
+    "test": [
+      "Engelse woordenschattest",
+      "ontdek je niveau (A1 tot C2) en hoeveel woorden je kent. 36 vragen, ongeveer 4 minuten."
+    ],
+    "lessons": {
+      "job-interview-en": [
+        "engelse-woorden-sollicitatiegesprek",
+        "8 Engelse woorden voor een sollicitatiegesprek",
+        "De Engelse woorden die je hoort in een sollicitatiegesprek, zoals hire, skills en salary, elk met een voorbeeldzin.",
+        "Leer ze voordat je binnenloopt. Bij elk woord hoort de betekenis en een voorbeeldzin."
+      ],
+      "phrasal-verbs-daily-en": [
+        "phrasal-verbs-dagelijks-engels",
+        "8 phrasal verbs die je elke dag hoort in het Engels",
+        "Wake up, give up, find out, hang out: de meest gebruikte Engelse phrasal verbs, met betekenis en voorbeeldzin.",
+        "Een werkwoord plus een klein woord geeft een nieuwe betekenis. Deze komen in elk gesprek voor."
+      ],
+      "airport-en": [
+        "engels-op-het-vliegveld",
+        "8 Engelse woorden voor op het vliegveld",
+        "Check in, boarding pass, gate, delay: het Engels dat je nodig hebt op het vliegveld, met voorbeeldzinnen.",
+        "Van inchecken tot de gate. Bij elk woord hoort een zin die je op reis kunt gebruiken."
+      ],
+      "ordering-food-en": [
+        "eten-bestellen-in-het-engels",
+        "8 Engelse zinnen om eten te bestellen",
+        "A table for two, menu, the bill: Engelse zinnen om te bestellen in een restaurant, met voorbeelden.",
+        "Van binnenkomen tot afrekenen. Korte zinnen die je vandaag al in een restaurant kunt gebruiken."
+      ],
+      "idioms-1-en": [
+        "engelse-uitdrukkingen",
+        "8 Engelse uitdrukkingen en wat ze betekenen",
+        "A piece of cake, break the ice en andere Engelse idioomuitdrukkingen, met betekenis en een voorbeeldzin.",
+        "Uitdrukkingen die moedertaalsprekers de hele tijd gebruiken. Woord voor woord vertaald slaan ze nergens op."
+      ],
+      "uk-vs-us-en": [
+        "brits-en-amerikaans-engels",
+        "8 woorden die verschillen tussen Brits en Amerikaans Engels",
+        "Flat of apartment, lift of elevator: woorden die verschillen tussen Brits en Amerikaans Engels, met voorbeelden.",
+        "Hetzelfde ding met twee namen. Zie welke in het Verenigd Koninkrijk wordt gebruikt en welke in de Verenigde Staten."
+      ],
+      "say-or-tell-en": [
+        "say-of-tell",
+        "Say of tell? 6 fouten om niet meer te maken",
+        "Wanneer je say gebruikt en wanneer tell in het Engels: 6 veelgemaakte fouten, elk met de juiste zin.",
+        "Je kent zeggen en vertellen, maar say en tell werken net iets anders. De regel past op één regel."
+      ],
+      "since-for-ago-en": [
+        "since-for-ago",
+        "Since, for of ago? 6 fouten om te verbeteren",
+        "Hoe je since, for en ago gebruikt in het Engels: 6 veelgemaakte fouten, elk met de juiste zin.",
+        "Het Nederlands zegt “sinds”, “al” en “geleden”, en dat loopt anders dan in het Engels. Hier staat de regel per woord."
+      ]
+    }
+  }
+}

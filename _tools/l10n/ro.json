@@ -1,0 +1,120 @@
+{
+ "deck": "ro",
+ "code": "ro",
+ "dir": "ltr",
+ "folder": "ro",
+ "hub": "",
+ "home": false,
+ "store_tag": "ro",
+ "ui": {
+  "get": "Descarcă aplicația",
+  "badge": [
+   [
+    "Download on the App Store",
+    "Descarcă din App Store"
+   ],
+   [
+    "DOWNLOAD ON THE",
+    "DESCARCĂ DIN"
+   ],
+   [
+    "Get it on Google Play",
+    "Disponibil pe Google Play"
+   ],
+   [
+    "GET IT ON",
+    "DISPONIBIL PE"
+   ]
+  ],
+  "foot": [
+   [
+    "Flashcard app",
+    "Aplicație cu flashcard-uri"
+   ],
+   [
+    "Languages",
+    "Limbi"
+   ],
+   [
+    "Privacy",
+    "Confidențialitate"
+   ],
+   [
+    "Support",
+    "Asistență"
+   ]
+  ]
+ },
+ "common": {
+  "slug": "cele-mai-folosite-cuvinte-engleza",
+  "title": "Cele mai folosite 1000 de cuvinte în engleză (cu traducere)",
+  "desc": "Cele 1000 de cuvinte englezești care se aud cel mai des în filme și seriale, în ordine, cu pronunție, traducere în română și nivel de la A1 la C2.",
+  "h1": "Cele mai folosite 1000 de cuvinte în engleză",
+  "lede": "În ordinea în care se aud în filme și seriale, fiecare cu pronunție, traducere și nivel. Atinge difuzorul ca să auzi cuvântul.",
+  "home": "Acasă",
+  "hub_crumb": "",
+  "crumb": "Cele mai folosite 1000 de cuvinte",
+  "facts": [
+   [
+    "{p100} %",
+    "dintre cuvintele rostite în filme și seriale sunt printre primele 100 din această listă."
+   ],
+   [
+    "{p1000} %",
+    "sunt printre aceste 1000 de cuvinte. Învață-le mai întâi și vei înțelege o mare parte din engleza de zi cu zi."
+   ],
+   [
+    "10.000+",
+    "de cuvinte englezești în pachetul Vocab Swiper, de la A1 la C2, cu traducere în română."
+   ]
+  ],
+  "hide": "Ascunde traducerile și testează-te",
+  "tap": "Cu traducerile ascunse, atinge una ca să o verifici.",
+  "jump": "Mergi la",
+  "col_word": "Cuvânt",
+  "col_ipa": "Pronunție",
+  "col_mean": "Traducere",
+  "col_level": "Nivel",
+  "hear": "Ascultă",
+  "how_h": "Cum să înveți aceste cuvinte",
+  "how": [
+   [
+    "Învață-le în ordine",
+    "Lista începe cu cuvintele pe care le auzi cel mai des. Primele 100 reprezintă cam {p100} % din tot ce spun oamenii, deci se amortizează cel mai repede."
+   ],
+   [
+    "Testează-te înainte să te uiți",
+    "Ascunde traducerile, citește fiecare cuvânt și spune ce înseamnă înainte să verifici. Scoaterea cuvântului din memorie îl fixează mult mai bine decât recitirea."
+   ],
+   [
+    "Ascultă-le în propoziții reale",
+    "Un cuvânt auzit într-o propoziție reală se ține minte mai ușor. Videoclipurile scurte cu subtitrări îți arată fiecare cuvânt de multe ori, în context."
+   ]
+  ],
+  "faq_h": "Întrebări",
+  "faq": [
+   [
+    "Care sunt cele mai folosite cuvinte în engleză?",
+    "Cele mai folosite cuvinte englezești sunt scurte și de zi cu zi: you, the, to, it, and, of, is, in. Lista le pune în ordinea în care se aud în filme și seriale, așa că reflectă engleza vorbită."
+   ],
+   [
+    "Câte cuvinte englezești trebuie să știu?",
+    "Primele 1000 de cuvinte din această listă reprezintă cam {p1000} % din cuvintele rostite în filme și seriale. Ca să urmărești majoritatea conversațiilor ai nevoie de câteva mii. Cercetătorii vorbesc despre 6.000 până la 7.000 de familii de cuvinte pentru filme și conversație (Nation, 2006)."
+   ],
+   [
+    "Cum a fost făcută această listă?",
+    "Cuvintele vin din pachetul de engleză Vocab Swiper, aceleași peste 10.000 de cuvinte pe care le predă aplicația. Ordinea arată cât de des apare fiecare cuvânt în subtitrările de filme și seriale. Expresiile cu cratimă, numele și etichetele de sunet precum [râsete] au fost lăsate deoparte."
+   ],
+   [
+    "Cum pot învăța repede aceste cuvinte?",
+    "Învață câteva pe zi și testează-te în loc să recitești. Aplicația Vocab Swiper arată cuvintele englezești în videoclipuri scurte cu subtitrări pe care le poți atinge, apoi le readuce ca flashcard-uri chiar înainte să le uiți."
+   ]
+  ],
+  "cta_h": "Învață aceste cuvinte cu Vocab Swiper",
+  "cta_p": "Urmărește videoclipuri scurte în engleză, atinge cuvântul pe care nu-l știi și glisează flashcard-urile ca să-l ții minte. Gratuit pe iPhone și Android.",
+  "more_h": "Mai multă engleză gratuită",
+  "lessons": "",
+  "home_link": "",
+  "credit": "Cuvinte, pronunție și niveluri: pachetul de engleză Vocab Swiper. Ordine: frecvența în subtitrările de filme și seriale."
+ }
+}

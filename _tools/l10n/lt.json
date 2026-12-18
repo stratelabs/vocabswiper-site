@@ -1,0 +1,47 @@
+{
+  "deck": "lt", "code": "lt", "dir": "ltr", "folder": "lt", "hub": "", "home": false, "store_tag": "lt",
+  "ui": {
+    "get": "Atsisiųsti programėlę",
+    "badge": [["Download on the App Store", "Atsisiųskite iš App Store"], ["DOWNLOAD ON THE", "ATSISIŲSKITE IŠ"], ["Get it on Google Play", "Gaukite per Google Play"], ["GET IT ON", "GAUKITE PER"]],
+    "foot": [["Flashcard app", "Kortelių programėlė"], ["Languages", "Kalbos"], ["Privacy", "Privatumas"], ["Support", "Pagalba"]]
+  },
+  "common": {
+    "slug": "daznausi-anglu-kalbos-zodziai",
+    "title": "1000 dažniausių anglų kalbos žodžių (su vertimu)",
+    "desc": "1000 anglų kalbos žodžių, dažniausiai girdimų filmuose ir serialuose, iš eilės, su tarimu, vertimu į lietuvių kalbą ir lygiu nuo A1 iki C2.",
+    "h1": "1000 dažniausių anglų kalbos žodžių",
+    "lede": "Ta tvarka, kuria jie girdimi filmuose ir serialuose, kiekvienas su tarimu, vertimu ir lygiu. Palieskite garsiakalbį, kad išgirstumėte žodį.",
+    "home": "Pradžia",
+    "hub_crumb": "",
+    "crumb": "1000 dažniausių žodžių",
+    "facts": [
+      ["{p100} %", "filmuose ir serialuose ištartų žodžių yra vienas iš pirmųjų 100 šio sąrašo žodžių."],
+      ["{p1000} %", "yra vienas iš šių 1000 žodžių. Išmokite juos pirmiausia ir suprasite daug kasdienės anglų kalbos."],
+      ["10 000+", "anglų kalbos žodžių Vocab Swiper kortelių rinkinyje, nuo A1 iki C2, kai šiuos jau mokėsite."]
+    ],
+    "hide": "Paslėpti vertimus ir pasitikrinti",
+    "tap": "Kai vertimai paslėpti, palieskite vieną, kad patikrintumėte.",
+    "jump": "Pereiti į",
+    "col_word": "Žodis", "col_ipa": "Tarimas", "col_mean": "Vertimas", "col_level": "Lygis",
+    "hear": "Klausyti",
+    "how_h": "Kaip išmokti šiuos žodžius",
+    "how": [
+      ["Mokykitės iš eilės", "Sąrašas prasideda žodžiais, kuriuos girdite dažniausiai. Pirmieji 100 sudaro apie {p100} % viso žmonių tariamo teksto, todėl jie atsiperka greičiausiai."],
+      ["Pasitikrinkite prieš žiūrėdami", "Paslėpkite vertimus, perskaitykite kiekvieną žodį ir pasakykite, ką jis reiškia, prieš tikrindami. Žodį prisiminti iš atminties daug naudingiau nei perskaityti dar kartą."],
+      ["Klausykite jų tikruose sakiniuose", "Žodį, kurį girdėjote tikrame sakinyje, lengviau prisiminti. Trumpi vaizdo įrašai su subtitrais parodo kiekvieną žodį daug kartų, kontekste."]
+    ],
+    "faq_h": "Klausimai",
+    "faq": [
+      ["Kokie yra dažniausi anglų kalbos žodžiai?", "Dažniausi anglų kalbos žodžiai yra trumpi kasdieniai žodžiai: you, the, to, it, and, of, is, in. Sąrašas juos išdėsto ta tvarka, kuria jie girdimi filmuose ir serialuose, todėl jis rodo šnekamąją anglų kalbą."],
+      ["Kiek anglų kalbos žodžių reikia žinoti?", "Pirmieji 1000 sąrašo žodžių sudaro apie {p1000} % filmuose ir serialuose ištartų žodžių. Norint suprasti daugumą pokalbių, reikia kelių tūkstančių. Tyrėjai filmams ir pokalbiams nurodo nuo 6 000 iki 7 000 žodžių šeimų (Nation, 2006)."],
+      ["Kaip sudarytas šis sąrašas?", "Žodžiai paimti iš Vocab Swiper anglų kalbos kortelių rinkinio, tų pačių 10 000+ žodžių, kuriuos moko programėlė. Jie išdėstyti pagal tai, kaip dažnai kiekvienas žodis girdimas filmų ir serialų subtituose. Posakiai su brūkšneliu, vardai ir garsų žymos, pavyzdžiui, [juokas], praleisti."],
+      ["Kaip greitai išmokti šiuos žodžius?", "Mokykitės po kelis per dieną ir pasitikrinkite, užuot skaitę iš naujo. Programėlė Vocab Swiper rodo anglų kalbos žodžius trumpuose vaizdo įrašuose su subtitrais, kuriuos galima paliesti, o paskui grąžina juos kaip korteles prieš pat tai, kai juos pamirštumėte."]
+    ],
+    "cta_h": "Išmokite šiuos žodžius su Vocab Swiper",
+    "cta_p": "Žiūrėkite trumpus vaizdo įrašus angliškai, palieskite nežinomą žodį ir braukite korteles, kad jį įsimintumėte. Nemokama iPhone ir Android.",
+    "more_h": "Daugiau nemokamos anglų kalbos",
+    "lessons": "",
+    "home_link": "",
+    "credit": "Žodžiai, tarimas ir lygiai: Vocab Swiper anglų kalbos kortelių rinkinys. Tvarka: kaip dažnai kiekvienas žodis girdimas filmų ir serialų subtituose."
+  }
+}

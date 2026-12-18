@@ -1,0 +1,796 @@
+{
+ "k": "ko",
+ "code": "ko",
+ "path": "ko/",
+ "dir": "ltr",
+ "endonym": "한국어",
+ "store_tag": "ko",
+ "own_clip": "kr",
+ "english": "영어",
+ "caption_en": true,
+ "text": [
+  [
+   "<title>Vocab Swiper: Learn Languages with Short Videos &amp; Flashcards</title>",
+   "<title>Vocab Swiper: 영어 공부 영상으로 진짜 영어를 배워요</title>"
+  ],
+  [
+   "Scroll short videos in the language you're learning, tap any word in the captions to see what it means, then swipe flashcards to remember it. 56 languages. Free on iPhone and Android.",
+   "영어 공부를 진짜 영상으로 해 보세요. 모르는 단어를 누르면 한국어 뜻이 나오고, 바로 단어장에 저장할 수 있어요. iPhone과 Android에서 무료예요."
+  ],
+  [
+   "Vocab Swiper: Learn a language by watching videos",
+   "Vocab Swiper: 영어 공부, 진짜 영상으로"
+  ],
+  [
+   "Short videos in the language you're learning, captions you can tap word by word, and flashcards that make it stick.",
+   "영어 숏폼 영상, 단어 하나하나 누를 수 있는 자막, 오래 기억하게 해 주는 플래시카드가 있어요."
+  ],
+  [
+   "<nav aria-label=\"Main\">",
+   "<nav aria-label=\"메인\">"
+  ],
+  [
+   ">Features</a>",
+   ">기능</a>"
+  ],
+  [
+   "<a href=\"#pro\">Free vs Pro</a>",
+   "<a href=\"#pro\">무료와 Pro</a>"
+  ],
+  [
+   "<a href=\"#languages\">Languages</a>",
+   "<a href=\"#languages\">언어</a>"
+  ],
+  [
+   "<a href=\"#faq\">FAQ</a>",
+   "<a href=\"#faq\">자주 묻는 질문</a>"
+  ],
+  [
+   ">Get the app</a>",
+   ">앱 받기</a>"
+  ],
+  [
+   "<h1>Learn a language by watching videos</h1>",
+   "<h1>영어 공부, 진짜 영상으로</h1>"
+  ],
+  [
+   "Real short videos in the language you're learning. Tap any word to see what it means.",
+   "모르는 단어를 누르면 한국어 뜻이 바로 나와요."
+  ],
+  [
+   "aria-label=\"Download on the App Store\"",
+   "aria-label=\"App Store에서 다운로드하기\""
+  ],
+  [
+   "<small>DOWNLOAD ON THE</small>",
+   "<small>다운로드하기</small>"
+  ],
+  [
+   "aria-label=\"Get it on Google Play\"",
+   "aria-label=\"Google Play에서 다운로드하기\""
+  ],
+  [
+   "<small>GET IT ON</small>",
+   "<small>다운로드하기</small>"
+  ],
+  [
+   "Free · 56 languages · No account needed",
+   "무료 · 광고 없음 · 회원가입 필요 없음"
+  ],
+  [
+   "aria-label=\"Demo: a video with captions you can tap\"",
+   "aria-label=\"데모: 눌러서 볼 수 있는 자막이 있는 영상\""
+  ],
+  [
+   "aria-label=\"Sound\"",
+   "aria-label=\"소리\""
+  ],
+  [
+   "<span id=\"pill-name\">Spanish</span>",
+   "<span id=\"pill-name\">영어</span>"
+  ],
+  [
+   "<button type=\"button\" id=\"wc-add\">Add</button>",
+   "<button type=\"button\" id=\"wc-add\">저장</button>"
+  ],
+  [
+   "A real video from the feed. Tap any word.",
+   "앱 피드에 나오는 진짜 영상이에요. 아무 단어나 눌러 보세요."
+  ],
+  [
+   "<p class=\"credit\">Video by ",
+   "<p class=\"credit\">영상: "
+  ],
+  [
+   "</a> on YouTube</p>",
+   "</a> (YouTube)</p>"
+  ],
+  [
+   "The video feed",
+   "영상 피드"
+  ],
+  [
+   "<h2>Short videos in the language you're learning</h2>",
+   "<h2>배우는 언어의 짧은 영상</h2>"
+  ],
+  [
+   "Real people talking at real speed",
+   "실제 속도로 말하는 진짜 사람들"
+  ],
+  [
+   "Every video checked to be in your language",
+   "모든 영상이 선택한 언어가 맞는지 확인해요"
+  ],
+  [
+   "New videos daily in 30+ languages",
+   "30개 이상의 언어로 매일 새 영상이 올라와요"
+  ],
+  [
+   "aria-label=\"Languages with a video feed\"",
+   "aria-label=\"영상 피드가 있는 언어\""
+  ],
+  [
+   "aria-label=\"Example captions: an English sentence with a word looked up\"",
+   "aria-label=\"자막 예시: 단어 뜻을 찾아본 영어 문장\""
+  ],
+  [
+   "<b>baker</b><span>baker</span>",
+   "<b>baker</b><span>제빵사</span>"
+  ],
+  [
+   "aria-hidden=\"true\">Add</button>",
+   "aria-hidden=\"true\">저장</button>"
+  ],
+  [
+   "I've been a baker for ten years.",
+   "저는 10년째 제빵사로 일하고 있어요."
+  ],
+  [
+   "Tappable captions",
+   "눌러 볼 수 있는 자막"
+  ],
+  [
+   "Tap any word while you watch",
+   "영상을 보다가 아무 단어나 눌러 보세요"
+  ],
+  [
+   "Words light up as they're said",
+   "말하는 순간 단어에 불이 들어와요"
+  ],
+  [
+   "Tap one to pause and see what it means",
+   "누르면 영상이 멈추고 뜻이 나와요"
+  ],
+  [
+   "Save it to your flashcards in one tap",
+   "한 번 눌러서 플래시카드에 저장해요"
+  ],
+  [
+   "Works for Japanese, Chinese and Korean too",
+   "일본어, 중국어, 한국어에서도 쓸 수 있어요"
+  ],
+  [
+   "Vocab swiping",
+   "스와이프로 단어 익히기"
+  ],
+  [
+   "Swipe flashcards so the words stick",
+   "플래시카드를 넘기며 단어를 오래 기억해요"
+  ],
+  [
+   "Swipe right if you knew it, left if you didn't",
+   "알면 오른쪽, 모르면 왼쪽으로 넘겨요"
+  ],
+  [
+   "Spaced repetition brings each word back just in time",
+   "간격 반복으로 잊을 때쯤 단어가 다시 나와요"
+  ],
+  [
+   "Thousands of ready-made words per language",
+   "언어마다 수천 개의 단어가 미리 들어 있어요"
+  ],
+  [
+   "More about the flashcard app →",
+   "플래시카드 앱 더 알아보기 (영어) →"
+  ],
+  [
+   "A quiz question: pick the picture that matches the Spanish word rey",
+   "퀴즈 문제: 스페인어 단어 rey에 맞는 그림 고르기"
+  ],
+  [
+   "A Spanish flashcard for copa with its meaning and an example sentence",
+   "스페인어 단어 copa의 플래시카드. 뜻과 예문이 있어요"
+  ],
+  [
+   "The dictionary: every word in the language, lighting up as you learn it",
+   "사전: 배울 때마다 그 언어의 모든 단어에 불이 들어와요"
+  ],
+  [
+   "<h3>Graded decks</h3><p>Levelled to JLPT, CEFR and HSK.</p>",
+   "<h3>레벨별 단어장</h3><p>JLPT, CEFR, HSK 레벨에 맞춰 나눴어요.</p>"
+  ],
+  [
+   "<h3>Hear every word</h3><p>Audio for words and sentences.</p>",
+   "<h3>모든 단어를 들어 보세요</h3><p>단어와 문장 음성이 있어요.</p>"
+  ],
+  [
+   "<h3>Spell it, type it, say it</h3><p>Harder practice as a word sticks.</p>",
+   "<h3>쓰고, 입력하고, 말하기</h3><p>익숙해질수록 연습이 어려워져요.</p>"
+  ],
+  [
+   "<h3>Read it in context</h3><p>Stories and sentences at your level.</p>",
+   "<h3>문맥 속에서 읽기</h3><p>내 레벨에 맞는 이야기와 문장이에요.</p>"
+  ],
+  [
+   "<h3>Add your own words</h3><p>From a video, a lesson or a menu.</p>",
+   "<h3>내 단어 추가하기</h3><p>영상, 수업, 메뉴판에서 만난 단어를 넣을 수 있어요.</p>"
+  ],
+  [
+   "<h3>Lock screen widget</h3><p>A new word through the day.</p>",
+   "<h3>잠금 화면 위젯</h3><p>하루 동안 새 단어가 나와요.</p>"
+  ],
+  [
+   "A chat with Kito the fox in Spanish, with a correction under the learner's message",
+   "여우 키토와 스페인어로 나누는 대화. 학습자의 메시지 아래에 교정이 보여요"
+  ],
+  [
+   "Meet Kito",
+   "키토를 소개해요"
+  ],
+  [
+   "Practise talking with Kito the fox",
+   "여우 키토와 말하기 연습"
+  ],
+  [
+   "Chat or call in the language you're learning",
+   "배우는 언어로 채팅하거나 통화할 수 있어요"
+  ],
+  [
+   "He fixes your mistakes as you go",
+   "틀린 부분은 바로 고쳐 줘요"
+  ],
+  [
+   "Roleplays: order a coffee, check in at the airport",
+   "롤플레이: 커피 주문하기, 공항에서 체크인하기"
+  ],
+  [
+   "Tap any message to see what it means",
+   "메시지를 누르면 뜻이 나와요"
+  ],
+  [
+   "<p class=\"eyebrow\">Free vs Pro</p>",
+   "<p class=\"eyebrow\">무료와 Pro</p>"
+  ],
+  [
+   "Free gets you a long way",
+   "무료만으로도 충분히 멀리 갈 수 있어요"
+  ],
+  [
+   "<h3>Free<small>No account needed</small></h3>",
+   "<h3>무료<small>회원가입 필요 없음</small></h3>"
+  ],
+  [
+   "Every deck in all 56 languages",
+   "56개 언어의 모든 단어장"
+  ],
+  [
+   "<li><div>100 flashcards a day</div></li>",
+   "<li><div>하루 플래시카드 100장</div></li>"
+  ],
+  [
+   "Spaced repetition, streaks and quizzes",
+   "간격 반복, 연속 학습, 퀴즈"
+  ],
+  [
+   "<li><div>Your own words</div></li>",
+   "<li><div>내가 만든 단어</div></li>"
+  ],
+  [
+   "<small>For when you're hooked</small>",
+   "<small>푹 빠졌다면</small>"
+  ],
+  [
+   "<li><div>Unlimited swiping</div></li>",
+   "<li><div>무제한 스와이프</div></li>"
+  ],
+  [
+   "<li><div>Natural-sounding voices</div></li>",
+   "<li><div>자연스러운 음성</div></li>"
+  ],
+  [
+   "Any word in three real sentences",
+   "모든 단어를 실제 예문 세 개로"
+  ],
+  [
+   "Custom decks on any topic",
+   "어떤 주제든 나만의 단어장"
+  ],
+  [
+   "<p class=\"eyebrow\">56 languages</p>",
+   "<p class=\"eyebrow\">56개 언어</p>"
+  ],
+  [
+   "<h2>Pick yours</h2>",
+   "<h2>배우고 싶은 언어를 고르세요</h2>"
+  ],
+  [
+   "All 56 languages and word lists",
+   "56개 언어와 단어 목록 모두 보기 (영어)"
+  ],
+  [
+   "How the flashcards work",
+   "플래시카드는 이렇게 작동해요 (영어)"
+  ],
+  [
+   "Vocab Swiper vs Quizlet",
+   "Vocab Swiper와 Quizlet 비교 (영어)"
+  ],
+  [
+   "<li><a href=\"privacy/\">Privacy</a></li>",
+   "<li><a href=\"privacy/\">개인정보처리방침 (영어)</a></li>"
+  ],
+  [
+   "<h2>Questions</h2>",
+   "<h2>자주 묻는 질문</h2>"
+  ],
+  [
+   "alt=\"Vocab Swiper app icon\"",
+   "alt=\"Vocab Swiper 앱 아이콘\""
+  ],
+  [
+   "Learn your first word in a minute",
+   "첫 단어를 1분 만에 배워 보세요"
+  ],
+  [
+   "<p>Free on iPhone and Android.</p>",
+   "<p>iPhone과 Android에서 무료예요.</p>"
+  ],
+  [
+   "Free to download · Pro unlocks premium voices and more",
+   "다운로드는 무료 · Pro에서는 프리미엄 음성 등을 쓸 수 있어요"
+  ],
+  [
+   "aria-label=\"Languages\"><b>Learn a language</b>",
+   "aria-label=\"언어\"><b>언어 배우기</b>"
+  ],
+  [
+   "<a href=\"flashcards/\">Flashcard app</a>",
+   "<a href=\"flashcards/\">단어장 앱</a>"
+  ],
+  [
+   "<a href=\"learn/\">Languages</a>",
+   "<a href=\"learn/\">언어</a>"
+  ],
+  [
+   "<a href=\"privacy/\">Privacy</a> &nbsp;",
+   "<a href=\"privacy/\">개인정보처리방침</a> &nbsp;"
+  ],
+  [
+   "<a href=\"terms/\">Terms</a>",
+   "<a href=\"terms/\">이용약관</a>"
+  ],
+  [
+   "<a href=\"support/\">Support</a>",
+   "<a href=\"support/\">고객지원</a>"
+  ],
+  [
+   "<a href=\"affiliates/\">Earn with us</a>",
+   "<a href=\"affiliates/\">함께 수익 내기</a>"
+  ],
+  [
+   "inDeck ? 'In deck' : 'Add'",
+   "inDeck ? '추가됨' : '저장'"
+  ],
+  [
+   "textContent = 'Saved'",
+   "textContent = '저장했어요'"
+  ]
+ ],
+ "faq": [
+  [
+   "Vocab Swiper로 영어를 배울 수 있나요?",
+   "네. 피드에는 영어를 쓰는 사람들이 만든 짧은 영상과 긴 영상이 있어요. 자막에서 아무 단어나 누르면 한국어 뜻과 발음을 확인하고 저장할 수 있어요. 저장한 단어는 플래시카드로 다시 나오고, A1부터 C2까지 레벨이 있어요."
+  ],
+  [
+   "짧은 영상만 봐도 정말 언어를 배울 수 있나요?",
+   "짧은 영상은 평소 속도의 말을 듣고, 사람들이 실제로 쓰는 단어를 익힐 수 있어요. Vocab Swiper는 자막을 단어 하나씩 누를 수 있게 해 주고, 저장한 단어는 외울 때까지 플래시카드로 계속 돌아와요."
+  ],
+  [
+   "누를 수 있는 자막은 어떻게 쓰나요?",
+   "자막은 영상 아래에 나와요. 말하는 단어에 불이 들어오고, 그 아래에 번역이 보여요. 단어를 누르면 영상이 멈추고 뜻이 나와요. 한 번 더 누르면 내 단어장에 들어가요."
+  ],
+  [
+   "어떤 언어를 배울 수 있나요?",
+   "플래시카드 단어장은 56개 언어를 지원해요. 영어, 일본어, 한국어, 중국어, 스페인어, 프랑스어, 독일어, 이탈리아어, 러시아어, 아랍어, 힌디어 등이 있어요. 영상 피드는 그중 30개 이상의 언어로 볼 수 있어요. <a href=\"learn/\">모든 언어와 단어 보기 (영어) →</a>"
+  ],
+  [
+   "Vocab Swiper는 무료인가요?",
+   "네. iPhone과 Android에서 무료로 받을 수 있고, 모든 단어장, 간격 반복, 연속 학습, 퀴즈를 무료로 쓸 수 있어요. 무료 플랜에서는 하루에 플래시카드 100장을 학습할 수 있어요. 선택 사항인 Pro 구독에서는 플래시카드 무제한, 자연스러운 음성, 예문, AI 읽기 자료 무제한, 주제별 맞춤 단어장을 쓸 수 있어요."
+  ],
+  [
+   "다른 언어 앱과 무엇이 다른가요?",
+   "Vocab Swiper는 원어민이 만든 영상에서 시작하고, FSRS 간격 반복 플래시카드로 단어를 오래 기억하게 해 줘요. 플래시카드 앱을 쓰고 계신가요? <a href=\"compare/quizlet-alternative/\">Quizlet과 비교해 보기 (영어) →</a>"
+  ],
+  [
+   "오프라인에서도 쓸 수 있나요?",
+   "플래시카드 단어장과 복습 내용은 휴대폰에 저장되어 있어서 비행기 안에서도 공부할 수 있어요. 영상, AI 예문, 프리미엄 음성은 인터넷 연결이 필요해요."
+  ]
+ ],
+ "ld_desc": "진짜 영상으로 영어를 배우는 앱이에요. 모르는 단어를 누르면 한국어 뜻이 나오고, 스와이프 플래시카드와 FSRS 간격 반복으로 오래 기억할 수 있어요. 다른 55개 언어도 배울 수 있어요.",
+ "names": {
+  "Albanian": "알바니아어",
+  "Amharic": "암하라어",
+  "Arabic": "아랍어",
+  "Armenian": "아르메니아어",
+  "Bengali": "벵골어",
+  "Bulgarian": "불가리아어",
+  "Chinese": "중국어",
+  "Croatian": "크로아티아어",
+  "Czech": "체코어",
+  "Danish": "덴마크어",
+  "Dutch": "네덜란드어",
+  "Estonian": "에스토니아어",
+  "Filipino": "필리핀어",
+  "Finnish": "핀란드어",
+  "French": "프랑스어",
+  "Georgian": "조지아어",
+  "German": "독일어",
+  "Greek": "그리스어",
+  "Gujarati": "구자라트어",
+  "Hebrew": "히브리어",
+  "Hindi": "힌디어",
+  "Hungarian": "헝가리어",
+  "Icelandic": "아이슬란드어",
+  "Indonesian": "인도네시아어",
+  "Irish": "아일랜드어",
+  "Italian": "이탈리아어",
+  "Japanese": "일본어",
+  "Korean": "한국어",
+  "Latvian": "라트비아어",
+  "Lithuanian": "리투아니아어",
+  "Malay": "말레이어",
+  "Marathi": "마라티어",
+  "Norwegian": "노르웨이어",
+  "Persian": "페르시아어",
+  "Polish": "폴란드어",
+  "Portuguese": "포르투갈어",
+  "Punjabi": "펀자브어",
+  "Romanian": "루마니아어",
+  "Russian": "러시아어",
+  "Samoan": "사모아어",
+  "Serbian": "세르비아어",
+  "Slovak": "슬로바키아어",
+  "Slovenian": "슬로베니아어",
+  "Spanish": "스페인어",
+  "Swahili": "스와힐리어",
+  "Swedish": "스웨덴어",
+  "Tamil": "타밀어",
+  "Thai": "태국어",
+  "Turkish": "튀르키예어",
+  "Ukrainian": "우크라이나어",
+  "Urdu": "우르두어",
+  "Vietnamese": "베트남어",
+  "Welsh": "웨일스어",
+  "Yoruba": "요루바어",
+  "Zulu": "줄루어",
+  "Māori": "마오리어"
+ },
+ "en_lines": [
+  {
+   "tr": "아침으로 카푸치노와 코르네토를 샀어요.",
+   "w": [
+    [
+     "For",
+     "~으로"
+    ],
+    [
+     "breakfast,*",
+     "아침 식사"
+    ],
+    [
+     "I",
+     "나는"
+    ],
+    [
+     "grabbed",
+     "샀다, 집어 들었다"
+    ],
+    [
+     "a",
+     "하나의"
+    ],
+    [
+     "cappuccino",
+     "카푸치노"
+    ],
+    [
+     "and*",
+     "그리고"
+    ],
+    [
+     "a",
+     "하나의"
+    ],
+    [
+     "cornetto.",
+     "코르네토 (이탈리아 빵)"
+    ]
+   ]
+  },
+  {
+   "tr": "그러다 이 오렌지 나무 옆을 지나가서 하나 땄는데,",
+   "w": [
+    [
+     "Then",
+     "그러고 나서"
+    ],
+    [
+     "I",
+     "나는"
+    ],
+    [
+     "passed",
+     "지나갔다"
+    ],
+    [
+     "by",
+     "옆을"
+    ],
+    [
+     "this*",
+     "이"
+    ],
+    [
+     "orange*",
+     "오렌지"
+    ],
+    [
+     "tree,*",
+     "나무"
+    ],
+    [
+     "so",
+     "그래서"
+    ],
+    [
+     "I",
+     "나는"
+    ],
+    [
+     "picked",
+     "땄다"
+    ],
+    [
+     "one,",
+     "하나"
+    ]
+   ]
+  },
+  {
+   "tr": "속이 좀 이상하게 생겼더라고요.",
+   "w": [
+    [
+     "but*",
+     "하지만"
+    ],
+    [
+     "it",
+     "그것 (오렌지)"
+    ],
+    [
+     "looked",
+     "~해 보였다"
+    ],
+    [
+     "a",
+     "조금"
+    ],
+    [
+     "little",
+     "조금"
+    ],
+    [
+     "weird",
+     "이상한"
+    ],
+    [
+     "on",
+     "~의"
+    ],
+    [
+     "the",
+     "그"
+    ],
+    [
+     "inside,",
+     "안쪽, 속"
+    ]
+   ]
+  },
+  {
+   "tr": "그래서 계속 걷다가 갓 짠 석류 주스를 파는 이곳을 찾았어요.",
+   "w": [
+    [
+     "so",
+     "그래서"
+    ],
+    [
+     "I",
+     "나는"
+    ],
+    [
+     "kept",
+     "계속 ~했다"
+    ],
+    [
+     "walking*",
+     "걷기"
+    ],
+    [
+     "and",
+     "그리고"
+    ],
+    [
+     "found*",
+     "찾았다"
+    ],
+    [
+     "this",
+     "이"
+    ],
+    [
+     "place*",
+     "곳"
+    ],
+    [
+     "to",
+     "~하러"
+    ],
+    [
+     "get",
+     "얻다, 마시다"
+    ],
+    [
+     "fresh*",
+     "신선한, 갓 짠"
+    ],
+    [
+     "pomegranate",
+     "석류"
+    ],
+    [
+     "juice,*",
+     "주스"
+    ]
+   ]
+  }
+ ],
+ "lines": {
+  "I want you to tell me three sources of energy.": "에너지원 세 가지를 말해 주셨으면 해요.",
+  "Three sources of energy. Uh, you got me there.": "에너지원 세 가지요. 음, 이건 제가 졌어요.",
+  "And what's that, so fast?": "그게 뭐예요, 그렇게 빨리요?",
+  "Tell me three sources of energy.": "에너지원 세 가지를 말해 보세요.",
+  "Five of the newest street food picks in Kawagoe.": "가와고에의 최신 길거리 음식 다섯 곳이에요.",
+  "First, a place that only just opened": "먼저, 막 문을 연 가게예요.",
+  "with crêpes that are a hit all over Japan.": "일본 전역에서 인기인 크레이프가 있어요.",
+  "\"Crêpe and Espresso and\".": "\"Crêpe and Espresso and\".",
+  "The one you can only get in Kawagoe…": "가와고에에서만 먹을 수 있는 것…",
+  "And at home, my parents speak English to each other.": "그리고 집에서 부모님은 서로 영어로 말해요.",
+  "We speak French between brothers and sisters.": "형제자매끼리는 프랑스어로 말해요.",
+  "We speak Swedish to my mum.": "엄마와는 스웨덴어로 말해요.",
+  "We don't speak to my dad.": "아빠와는 말을 안 해요.",
+  "As you can see, people here are so hot": "보시다시피 여기 사람들은 너무 더워서",
+  "that they've started speaking \"sweaty German\".": "\"땀 흘리는 독일어\"를 쓰기 시작했어요.",
+  "What else do you call a heatwave?": "폭염을 달리 뭐라고 부를까요?",
+  "No idea.": "모르겠어요."
+ },
+ "mean": {
+  "I": "나",
+  "I want": "나는 ~하고 싶다",
+  "that": "~라는 것",
+  "you": "당신",
+  "me": "나에게",
+  "tell (after \"quiero que\")": "말하다 (quiero que 뒤)",
+  "three": "셋",
+  "sources": "원천",
+  "of": "~의",
+  "energy": "에너지",
+  "uh": "음…",
+  "me, myself": "나",
+  "I got burned": "당했다",
+  "there": "거기서",
+  "and": "그리고",
+  "what": "무엇",
+  "is": "~이다",
+  "so": "그렇게",
+  "fast": "빠른",
+  "tell me": "말해 줘",
+  "Kawagoe, a town near Tokyo": "가와고에, 도쿄 근처 도시",
+  "newest": "가장 새로운",
+  "eating as you walk around": "돌아다니며 먹기",
+  "recommended": "추천",
+  "five picks": "다섯 곳",
+  "first of all": "우선",
+  "recently": "최근에",
+  "opened": "문을 열었다",
+  "only just (casual)": "막 ~했다 (구어)",
+  "all over Japan": "일본 전역",
+  "hugely popular": "엄청난 인기",
+  "crêpes": "크레이프",
+  "can eat": "먹을 수 있다",
+  "crêpe and": "크레이프와",
+  "espresso and": "에스프레소와",
+  "in Kawagoe": "가와고에에서",
+  "only (with a negative)": "~만 (부정과 함께)",
+  "can't eat": "먹을 수 없다",
+  "the one that": "~하는 것",
+  "my": "나의",
+  "parents": "부모님",
+  "at home": "집에서",
+  "they": "그들",
+  "speak": "말하다",
+  "English": "영어",
+  "between": "~끼리, 사이",
+  "them": "그들",
+  "us": "우리",
+  "we (everyday)": "우리 (일상)",
+  "French": "프랑스어",
+  "brothers": "형제",
+  "sisters": "자매",
+  "Swedish": "스웨덴어",
+  "to": "~에게",
+  "mother": "어머니",
+  "not": "~않다",
+  "father": "아버지",
+  "as": "~다시피",
+  "you (formal)": "여러분, 당신 (정중)",
+  "see": "보다",
+  "the": "그",
+  "people": "사람들",
+  "here": "여기",
+  "hot": "더운",
+  "start": "시작하다",
+  "a pun: schwitzen (to sweat) + Swiss German": "말장난: schwitzen (땀 흘리다) + 스위스 독일어",
+  "how": "어떻게",
+  "calls": "부르다",
+  "one, you": "사람들은, 당신은",
+  "a": "하나의",
+  "heatwave": "폭염",
+  "else": "달리",
+  "no": "없다",
+  "idea": "생각",
+  "when": "언제"
+ },
+ "mean_at": [
+  [
+   "eso",
+   "that",
+   "그것"
+  ],
+  [
+   "ist",
+   "is",
+   "~이다"
+  ],
+  [
+   "parlent",
+   "speak",
+   "말하다"
+  ],
+  [
+   "ma",
+   "my",
+   "나의"
+  ],
+  [
+   "mon",
+   "my",
+   "나의"
+  ],
+  [
+   "zu",
+   "to",
+   "~로, ~에"
+  ]
+ ]
+}

@@ -1,0 +1,198 @@
+{
+  "deck": "fr",
+  "code": "fr",
+  "dir": "ltr",
+  "folder": "fr",
+  "hub": "anglais",
+  "home": true,
+  "store_tag": "fr",
+  "ui": {
+    "get": "Télécharger l'appli",
+    "badge": [
+      [
+        "Download on the App Store",
+        "Télécharger dans l'App Store"
+      ],
+      [
+        "DOWNLOAD ON THE",
+        "TÉLÉCHARGER DANS L'"
+      ],
+      [
+        "Get it on Google Play",
+        "Disponible sur Google Play"
+      ],
+      [
+        "GET IT ON",
+        "DISPONIBLE SUR"
+      ]
+    ],
+    "foot": [
+      [
+        "Flashcard app",
+        "Appli de flashcards"
+      ],
+      [
+        "Languages",
+        "Langues"
+      ],
+      [
+        "Privacy",
+        "Confidentialité"
+      ],
+      [
+        "Support",
+        "Assistance"
+      ]
+    ]
+  },
+  "common": {
+    "slug": "mots-anglais-les-plus-utilises",
+    "title": "Les 1000 mots anglais les plus utilisés (avec traduction)",
+    "desc": "Les 1000 mots anglais les plus dits dans les films et séries, dans l'ordre, avec la prononciation, la traduction en français et le niveau, de A1 à C2.",
+    "h1": "Les 1000 mots anglais les plus utilisés",
+    "lede": "Dans l'ordre où on les entend le plus dans les films et séries, chacun avec sa prononciation, sa traduction et son niveau. Appuie sur le haut-parleur pour écouter un mot.",
+    "home": "Accueil",
+    "hub_crumb": "Anglais",
+    "crumb": "1000 mots les plus utilisés",
+    "facts": [
+      [
+        "{p100} %",
+        "des mots prononcés dans les films et séries font partie des 100 premiers de cette liste."
+      ],
+      [
+        "{p1000} %",
+        "font partie de ces 1000 mots. Apprends-les d'abord et tu pourras déjà suivre une bonne partie de l'anglais de tous les jours."
+      ],
+      [
+        "10 000+",
+        "mots anglais dans le deck de Vocab Swiper, de A1 à C2, pour quand tu connaîtras ceux-ci."
+      ]
+    ],
+    "hide": "Masquer les traductions et te tester",
+    "tap": "Quand les traductions sont masquées, appuie sur l'une d'elles pour la vérifier.",
+    "jump": "Aller à",
+    "col_word": "Mot",
+    "col_ipa": "Prononciation",
+    "col_mean": "Traduction",
+    "col_level": "Niveau",
+    "hear": "Écouter",
+    "how_h": "Comment apprendre ces mots",
+    "how": [
+      [
+        "Apprends-les dans l'ordre",
+        "La liste commence par les mots que tu entends le plus. Les 100 premiers représentent environ {p100} % de tout ce qui se dit, ce sont donc ceux qui servent le plus vite."
+      ],
+      [
+        "Teste-toi avant de regarder",
+        "Masque les traductions, lis chaque mot et dis ce qu'il veut dire avant de vérifier. Aller chercher le mot dans ta mémoire le fixe bien mieux que le relire."
+      ],
+      [
+        "Écoute-les dans de vraies phrases",
+        "Un mot entendu dans une vraie phrase est plus facile à retenir. Les vidéos courtes avec sous-titres te montrent chaque mot plusieurs fois, en contexte."
+      ]
+    ],
+    "faq_h": "Questions",
+    "faq": [
+      [
+        "Quels sont les mots les plus utilisés en anglais ?",
+        "Ce sont des mots courts du quotidien : you, the, to, it, and, of, is, in. Cette liste les classe dans l'ordre où on les dit dans les films et séries, elle reflète donc l'anglais parlé."
+      ],
+      [
+        "Combien de mots anglais faut-il connaître ?",
+        "Les 1000 premiers mots de cette liste représentent environ {p1000} % des mots prononcés dans les films et séries. Pour suivre la plupart des conversations, il en faut quelques milliers. Les chercheurs parlent de 6 000 à 7 000 familles de mots pour les films et la conversation (Nation, 2006)."
+      ],
+      [
+        "Comment cette liste a-t-elle été faite ?",
+        "Les mots viennent du deck d'anglais de Vocab Swiper, les mêmes plus de 10 000 mots que l'appli enseigne. L'ordre suit la fréquence de chaque mot dans les sous-titres de films et séries. Les expressions avec un trait d'union, les noms propres et les indications sonores comme [rires] ont été exclus."
+      ],
+      [
+        "Comment apprendre ces mots rapidement ?",
+        "Apprends-en quelques-uns par jour et teste-toi au lieu de relire. L'appli Vocab Swiper montre les mots dans de courtes vidéos avec des sous-titres sur lesquels tu peux appuyer, puis te les repropose sous forme de flashcards juste avant que tu les oublies."
+      ]
+    ],
+    "cta_h": "Apprends ces mots avec Vocab Swiper",
+    "cta_p": "Regarde de courtes vidéos en anglais, appuie sur un mot que tu ne connais pas pour voir sa traduction en français et enregistre-le comme flashcard. Gratuit sur iPhone et Android.",
+    "more_h": "Plus d'anglais gratuit",
+    "lessons": "Cours d’anglais : mots, phrasal verbs et expressions",
+    "home_link": "",
+    "credit": "Mots, prononciation et niveaux : deck d'anglais de Vocab Swiper. Ordre : fréquence dans les sous-titres de films et séries."
+  },
+  "en_lessons": {
+    "crumbs": [
+      "Accueil",
+      "Anglais"
+    ],
+    "hub_title": "Anglais gratuit : mots, expressions et erreurs courantes",
+    "hub_desc": "De courtes listes d'anglais pour francophones : mots du travail et du voyage, phrasal verbs, expressions et erreurs, avec des phrases d'exemple.",
+    "hub_h1": "L'anglais pour les francophones",
+    "hub_lede": "De courtes listes, chaque mot avec une phrase d'exemple en anglais. Appuie sur le haut-parleur pour l'écouter.",
+    "hear": "Écouter",
+    "mean": "Sens en anglais simple :",
+    "wrong": "Faux",
+    "right": "Correct",
+    "cta_h": "Apprends l'anglais avec de vraies vidéos",
+    "cta_p": "Appuie sur le mot que tu ne connais pas et vois ce qu'il veut dire en français. Chaque mot enregistré revient sous forme de flashcard. Gratuit, sans pub et sans compte.",
+    "more": "Plus de listes d'anglais",
+    "all": "Toutes les listes d'anglais →",
+    "test": [
+      "Test de vocabulaire anglais",
+      "trouve ton niveau (A1 à C2) et combien de mots tu connais. 36 questions, environ 4 minutes."
+    ],
+    "lessons": {
+      "job-interview-en": [
+        "mots-anglais-entretien-d-embauche",
+        "8 mots anglais pour un entretien d'embauche",
+        "Les mots anglais que tu entendras en entretien d'embauche, comme hire, skills et salary, chacun avec une phrase d'exemple.",
+        "Apprends-les avant d'entrer. Chaque mot vient avec son sens et une phrase d'exemple."
+      ],
+      "phrasal-verbs-daily-en": [
+        "phrasal-verbs-du-quotidien",
+        "8 phrasal verbs que tu entends tous les jours en anglais",
+        "Wake up, give up, find out, hang out : les phrasal verbs les plus courants en anglais, avec le sens et une phrase d'exemple.",
+        "Un verbe plus un petit mot donnent un nouveau sens. Ceux-ci reviennent dans toutes les conversations."
+      ],
+      "airport-en": [
+        "anglais-a-l-aeroport",
+        "8 mots anglais pour l'aéroport",
+        "Check in, boarding pass, gate, delay : l'anglais dont tu as besoin à l'aéroport, avec des phrases d'exemple.",
+        "De l'enregistrement à la porte d'embarquement. Chaque mot vient avec une phrase utile pour ton voyage."
+      ],
+      "ordering-food-en": [
+        "commander-a-manger-en-anglais",
+        "8 phrases anglaises pour commander à manger",
+        "A table for two, menu, the bill : les phrases anglaises pour commander au restaurant, avec des exemples.",
+        "De l'arrivée jusqu'à l'addition. De courtes phrases que tu peux utiliser dès aujourd'hui au restaurant."
+      ],
+      "idioms-1-en": [
+        "expressions-anglaises",
+        "8 expressions anglaises et ce qu'elles veulent dire",
+        "A piece of cake, break the ice et d'autres expressions idiomatiques anglaises, avec leur sens et une phrase d'exemple.",
+        "Des expressions que les natifs utilisent tout le temps. Traduites mot à mot, elles n'ont aucun sens."
+      ],
+      "uk-vs-us-en": [
+        "anglais-britannique-et-americain",
+        "8 mots qui changent entre l'anglais britannique et américain",
+        "Flat ou apartment, lift ou elevator : des mots différents en anglais britannique et américain, avec des exemples.",
+        "La même chose avec deux noms. Vois lequel s'emploie au Royaume-Uni et lequel aux États-Unis."
+      ],
+      "say-or-tell-en": [
+        "say-ou-tell",
+        "Say ou tell ? 6 erreurs à ne plus faire",
+        "Quand utiliser say et quand utiliser tell en anglais : 6 erreurs courantes, chacune avec la bonne phrase.",
+        "Le français emploie un seul verbe pour les deux (« dire »), mais l'anglais les utilise différemment. La règle tient en une ligne."
+      ],
+      "since-for-ago-en": [
+        "since-for-ago",
+        "Since, for ou ago ? 6 erreurs à corriger",
+        "Comment utiliser since, for et ago en anglais : 6 erreurs courantes, chacune avec la bonne phrase.",
+        "En français, « depuis » et « il y a » couvrent les trois. L'anglais a trois mots avec des règles différentes."
+      ],
+      "mistakes-1-en": [
+        "erreurs-courantes-en-anglais",
+        "6 erreurs en anglais que font les francophones",
+        "I have 25 years, I am agree, depends of : les erreurs d'anglais les plus courantes des francophones et comment corriger chacune.",
+        "Elles viennent toutes d'une traduction mot à mot. Vois la phrase fausse, la bonne et pourquoi."
+      ]
+    }
+  }
+}

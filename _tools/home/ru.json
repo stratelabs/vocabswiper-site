@@ -1,0 +1,814 @@
+{
+ "k": "ru",
+ "code": "ru",
+ "path": "ru/",
+ "dir": "ltr",
+ "endonym": "Русский",
+ "store_tag": "ru",
+ "own_clip": "",
+ "english": "Английский",
+ "caption_en": true,
+ "hub_label": "Списки английского: слова, фразовые глаголы и частые ошибки",
+ "text": [
+  [
+   "<title>Vocab Swiper: Learn Languages with Short Videos &amp; Flashcards</title>",
+   "<title>Vocab Swiper: учи английский по настоящим видео</title>"
+  ],
+  [
+   "Scroll short videos in the language you're learning, tap any word in the captions to see what it means, then swipe flashcards to remember it. 56 languages. Free on iPhone and Android.",
+   "Учи английский по настоящим видео. Нажимай на незнакомое слово, чтобы увидеть перевод на русский, и сохраняй его как карточку. Бесплатно на iPhone и Android."
+  ],
+  [
+   "Vocab Swiper: Learn a language by watching videos",
+   "Vocab Swiper: учи английский по настоящим видео"
+  ],
+  [
+   "Short videos in the language you're learning, captions you can tap word by word, and flashcards that make it stick.",
+   "Короткие видео на английском, субтитры, на которые можно нажимать по словам, и карточки, чтобы слова запоминались."
+  ],
+  [
+   "<nav aria-label=\"Main\">",
+   "<nav aria-label=\"Главное меню\">"
+  ],
+  [
+   ">Features</a>",
+   ">Возможности</a>"
+  ],
+  [
+   "<a href=\"#pro\">Free vs Pro</a>",
+   "<a href=\"#pro\">Бесплатно и Pro</a>"
+  ],
+  [
+   "<a href=\"#languages\">Languages</a>",
+   "<a href=\"#languages\">Языки</a>"
+  ],
+  [
+   "<a href=\"#faq\">FAQ</a>",
+   "<a href=\"#faq\">Вопросы</a>"
+  ],
+  [
+   ">Get the app</a>",
+   ">Скачать приложение</a>"
+  ],
+  [
+   "<h1>Learn a language by watching videos</h1>",
+   "<h1>Учи английский по настоящим видео</h1>"
+  ],
+  [
+   "Real short videos in the language you're learning. Tap any word to see what it means.",
+   "Нажми на слово, которого не знаешь, и увидишь его значение на русском."
+  ],
+  [
+   "aria-label=\"Download on the App Store\"",
+   "aria-label=\"Скачать в App Store\""
+  ],
+  [
+   "<small>DOWNLOAD ON THE</small>",
+   "<small>СКАЧАТЬ В</small>"
+  ],
+  [
+   "aria-label=\"Get it on Google Play\"",
+   "aria-label=\"Доступно в Google Play\""
+  ],
+  [
+   "<small>GET IT ON</small>",
+   "<small>ДОСТУПНО В</small>"
+  ],
+  [
+   "Free · 56 languages · No account needed",
+   "Бесплатно · Без рекламы · Без регистрации"
+  ],
+  [
+   "aria-label=\"Demo: a video with captions you can tap\"",
+   "aria-label=\"Демо: видео с субтитрами, на которые можно нажимать\""
+  ],
+  [
+   "aria-label=\"Sound\"",
+   "aria-label=\"Звук\""
+  ],
+  [
+   "<span id=\"pill-name\">Spanish</span>",
+   "<span id=\"pill-name\">Английский</span>"
+  ],
+  [
+   "<button type=\"button\" id=\"wc-add\">Add</button>",
+   "<button type=\"button\" id=\"wc-add\">Добавить</button>"
+  ],
+  [
+   "A real video from the feed. Tap any word.",
+   "Настоящее видео из ленты. Нажми на любое слово."
+  ],
+  [
+   "<p class=\"credit\">Video by ",
+   "<p class=\"credit\">Видео: "
+  ],
+  [
+   "</a> on YouTube</p>",
+   "</a> на YouTube</p>"
+  ],
+  [
+   "The video feed",
+   "Лента видео"
+  ],
+  [
+   "<h2>Short videos in the language you're learning</h2>",
+   "<h2>Короткие видео на языке, который ты учишь</h2>"
+  ],
+  [
+   "Real people talking at real speed",
+   "Настоящие люди говорят в обычном темпе"
+  ],
+  [
+   "Every video checked to be in your language",
+   "Каждое видео проверено: оно на нужном тебе языке"
+  ],
+  [
+   "New videos daily in 30+ languages",
+   "Новые видео каждый день, более чем на 30 языках"
+  ],
+  [
+   "aria-label=\"Languages with a video feed\"",
+   "aria-label=\"Языки с лентой видео\""
+  ],
+  [
+   "aria-label=\"Example captions: an English sentence with a word looked up\"",
+   "aria-label=\"Пример субтитров: английское предложение с найденным словом\""
+  ],
+  [
+   "<b>baker</b><span>baker</span>",
+   "<b>baker</b><span>пекарь</span>"
+  ],
+  [
+   "aria-hidden=\"true\">Add</button>",
+   "aria-hidden=\"true\">Добавить</button>"
+  ],
+  [
+   "I've been a baker for ten years.",
+   "Я работаю пекарем уже десять лет."
+  ],
+  [
+   "Tappable captions",
+   "Субтитры, на которые можно нажимать"
+  ],
+  [
+   "Tap any word while you watch",
+   "Нажимай на любое слово, пока смотришь"
+  ],
+  [
+   "Words light up as they're said",
+   "Слова подсвечиваются в момент, когда их произносят"
+  ],
+  [
+   "Tap one to pause and see what it means",
+   "Нажми на слово: видео встанет на паузу, и ты увидишь значение"
+  ],
+  [
+   "Save it to your flashcards in one tap",
+   "Сохрани слово в карточки одним касанием"
+  ],
+  [
+   "Works for Japanese, Chinese and Korean too",
+   "Работает и для японского, китайского и корейского"
+  ],
+  [
+   "Vocab swiping",
+   "Свайпы для слов"
+  ],
+  [
+   "Swipe flashcards so the words stick",
+   "Листай карточки, чтобы слова запоминались"
+  ],
+  [
+   "Swipe right if you knew it, left if you didn't",
+   "Свайп вправо, если слово знакомо, влево, если нет"
+  ],
+  [
+   "Spaced repetition brings each word back just in time",
+   "Интервальное повторение возвращает каждое слово как раз вовремя"
+  ],
+  [
+   "Thousands of ready-made words per language",
+   "Тысячи готовых слов для каждого языка"
+  ],
+  [
+   "More about the flashcard app →",
+   "Подробнее о приложении с карточками (на английском) →"
+  ],
+  [
+   "A quiz question: pick the picture that matches the Spanish word rey",
+   "Вопрос викторины: выбери картинку, которая подходит к испанскому слову rey"
+  ],
+  [
+   "A Spanish flashcard for copa with its meaning and an example sentence",
+   "Испанская карточка слова copa со значением и примером предложения"
+  ],
+  [
+   "The dictionary: every word in the language, lighting up as you learn it",
+   "Словарь: все слова языка, которые загораются по мере того, как ты их учишь"
+  ],
+  [
+   "<h3>Graded decks</h3><p>Levelled to JLPT, CEFR and HSK.</p>",
+   "<h3>Колоды по уровням</h3><p>Разделены по JLPT, CEFR и HSK.</p>"
+  ],
+  [
+   "<h3>Hear every word</h3><p>Audio for words and sentences.</p>",
+   "<h3>Слушай каждое слово</h3><p>Озвучка слов и предложений.</p>"
+  ],
+  [
+   "<h3>Spell it, type it, say it</h3><p>Harder practice as a word sticks.</p>",
+   "<h3>Пиши, набирай, говори</h3><p>Чем лучше запомнилось слово, тем сложнее задание.</p>"
+  ],
+  [
+   "<h3>Read it in context</h3><p>Stories and sentences at your level.</p>",
+   "<h3>Читай в контексте</h3><p>Истории и предложения твоего уровня.</p>"
+  ],
+  [
+   "<h3>Add your own words</h3><p>From a video, a lesson or a menu.</p>",
+   "<h3>Добавляй свои слова</h3><p>Из видео, с урока или из меню.</p>"
+  ],
+  [
+   "<h3>Lock screen widget</h3><p>A new word through the day.</p>",
+   "<h3>Виджет на экране блокировки</h3><p>Новое слово в течение дня.</p>"
+  ],
+  [
+   "A chat with Kito the fox in Spanish, with a correction under the learner's message",
+   "Чат с лисом Кито на испанском: под сообщением ученика есть исправление"
+  ],
+  [
+   "Meet Kito",
+   "Знакомься, Кито"
+  ],
+  [
+   "Practise talking with Kito the fox",
+   "Практикуй разговор с лисом Кито"
+  ],
+  [
+   "Chat or call in the language you're learning",
+   "Общайся в чате или по звонку на языке, который ты учишь"
+  ],
+  [
+   "He fixes your mistakes as you go",
+   "Он исправляет твои ошибки по ходу разговора"
+  ],
+  [
+   "Roleplays: order a coffee, check in at the airport",
+   "Ролевые сценки: заказать кофе, пройти регистрацию в аэропорту"
+  ],
+  [
+   "Tap any message to see what it means",
+   "Нажми на любое сообщение, чтобы увидеть его значение"
+  ],
+  [
+   "<p class=\"eyebrow\">Free vs Pro</p>",
+   "<p class=\"eyebrow\">Бесплатно и Pro</p>"
+  ],
+  [
+   "Free gets you a long way",
+   "Бесплатной версии хватит надолго"
+  ],
+  [
+   "<h3>Free<small>No account needed</small></h3>",
+   "<h3>Бесплатно<small>Без регистрации</small></h3>"
+  ],
+  [
+   "Every deck in all 56 languages",
+   "Все колоды на всех 56 языках"
+  ],
+  [
+   "<li><div>100 flashcards a day</div></li>",
+   "<li><div>100 карточек в день</div></li>"
+  ],
+  [
+   "Spaced repetition, streaks and quizzes",
+   "Интервальное повторение, серии и викторины"
+  ],
+  [
+   "<li><div>Your own words</div></li>",
+   "<li><div>Твои собственные слова</div></li>"
+  ],
+  [
+   "<small>For when you're hooked</small>",
+   "<small>Когда втянешься</small>"
+  ],
+  [
+   "<li><div>Unlimited swiping</div></li>",
+   "<li><div>Безлимитные свайпы</div></li>"
+  ],
+  [
+   "<li><div>Natural-sounding voices</div></li>",
+   "<li><div>Естественно звучащие голоса</div></li>"
+  ],
+  [
+   "Any word in three real sentences",
+   "Любое слово в трёх настоящих предложениях"
+  ],
+  [
+   "Custom decks on any topic",
+   "Свои колоды на любую тему"
+  ],
+  [
+   "<p class=\"eyebrow\">56 languages</p>",
+   "<p class=\"eyebrow\">56 языков</p>"
+  ],
+  [
+   "<h2>Pick yours</h2>",
+   "<h2>Выбери свой</h2>"
+  ],
+  [
+   "All 56 languages and word lists",
+   "Все 56 языков и списки слов (на английском)"
+  ],
+  [
+   "How the flashcards work",
+   "Как работают карточки (на английском)"
+  ],
+  [
+   "Vocab Swiper vs Quizlet",
+   "Vocab Swiper и Quizlet (на английском)"
+  ],
+  [
+   "<li><a href=\"privacy/\">Privacy</a></li>",
+   "<li><a href=\"privacy/\">Конфиденциальность (на английском)</a></li>"
+  ],
+  [
+   "<h2>Questions</h2>",
+   "<h2>Вопросы</h2>"
+  ],
+  [
+   "alt=\"Vocab Swiper app icon\"",
+   "alt=\"Значок приложения Vocab Swiper\""
+  ],
+  [
+   "Learn your first word in a minute",
+   "Выучи первое слово за минуту"
+  ],
+  [
+   "<p>Free on iPhone and Android.</p>",
+   "<p>Бесплатно на iPhone и Android.</p>"
+  ],
+  [
+   "Free to download · Pro unlocks premium voices and more",
+   "Скачать бесплатно · Pro открывает премиальные голоса и многое другое"
+  ],
+  [
+   "aria-label=\"Languages\"><b>Learn a language</b>",
+   "aria-label=\"Языки\"><b>Учи язык</b>"
+  ],
+  [
+   "<a href=\"flashcards/\">Flashcard app</a>",
+   "<a href=\"flashcards/\">Приложение с карточками</a>"
+  ],
+  [
+   "<a href=\"learn/\">Languages</a>",
+   "<a href=\"learn/\">Языки</a>"
+  ],
+  [
+   "<a href=\"privacy/\">Privacy</a> &nbsp;",
+   "<a href=\"privacy/\">Конфиденциальность</a> &nbsp;"
+  ],
+  [
+   "<a href=\"terms/\">Terms</a>",
+   "<a href=\"terms/\">Условия</a>"
+  ],
+  [
+   "<a href=\"support/\">Support</a>",
+   "<a href=\"support/\">Поддержка</a>"
+  ],
+  [
+   "<a href=\"affiliates/\">Earn with us</a>",
+   "<a href=\"affiliates/\">Зарабатывай с нами</a>"
+  ],
+  [
+   "inDeck ? 'In deck' : 'Add'",
+   "inDeck ? 'В колоде' : 'Добавить'"
+  ],
+  [
+   "textContent = 'Saved'",
+   "textContent = 'Сохранено'"
+  ]
+ ],
+ "faq": [
+  [
+   "Можно ли учить английский в Vocab Swiper?",
+   "Да. В ленте есть короткие и длинные видео на английском, которые снимают люди, для которых английский родной. Нажми на любое слово в субтитрах, чтобы увидеть перевод на русский, услышать произношение и сохранить слово. Сохранённые слова возвращаются карточками, от уровня A1 до C2."
+  ],
+  [
+   "Правда ли, что язык можно учить по коротким видео?",
+   "Короткие видео тренируют восприятие на слух в обычном темпе и учат словам, которые люди используют каждый день. В Vocab Swiper к этому добавлены субтитры, на которые можно нажимать по словам, а каждое сохранённое слово превращается в карточку и возвращается, пока ты его не запомнишь."
+  ],
+  [
+   "Как работают субтитры, на которые можно нажимать?",
+   "Субтитры идут внизу каждого видео: слово подсвечивается, когда его произносят, а перевод появляется сразу под ним. Нажми на слово, и видео встанет на паузу, чтобы показать значение. Ещё одно касание, и слово попадёт в твою колоду."
+  ],
+  [
+   "Какие языки можно учить?",
+   "Колоды карточек есть на пятидесяти шести языках, среди них английский, японский, корейский, китайский, испанский, французский, немецкий, итальянский, русский, арабский и хинди. Лента видео есть больше чем на тридцати из них. <a href=\"learn/\">Все языки и их слова (на английском) →</a>"
+  ],
+  [
+   "Vocab Swiper бесплатный?",
+   "Да. Приложение можно скачать бесплатно на iPhone и Android, и все колоды, интервальное повторение, серии и викторины тоже бесплатны. В бесплатной версии доступно 100 карточек в день. Необязательная подписка Pro открывает безлимитные карточки, естественно звучащие голоса, примеры предложений и чтение с ИИ без ограничений и свои колоды на любую тему."
+  ],
+  [
+   "Чем он отличается от других приложений для изучения языков?",
+   "Vocab Swiper начинается с видео, которые снимают носители языка, а потом закрепляет слова карточками с интервальным повторением FSRS. Пришёл из приложения с карточками? <a href=\"compare/quizlet-alternative/\">Сравнение с Quizlet (на английском) →</a>"
+  ],
+  [
+   "Работает ли без интернета?",
+   "Колоды карточек и твои повторения хранятся на телефоне, так что заниматься можно даже в самолёте. Для видео, примеров предложений от ИИ и премиальных голосов нужно подключение к интернету."
+  ]
+ ],
+ "ld_desc": "Приложение для изучения английского по настоящим видео: нажимай на незнакомое слово, чтобы увидеть его значение на русском, и запоминай слова с помощью карточек со свайпами и интервального повторения FSRS. Здесь можно учить ещё 55 языков.",
+ "names": {
+  "Albanian": "Албанский",
+  "Amharic": "Амхарский",
+  "Arabic": "Арабский",
+  "Armenian": "Армянский",
+  "Bengali": "Бенгальский",
+  "Bulgarian": "Болгарский",
+  "Chinese": "Китайский",
+  "Croatian": "Хорватский",
+  "Czech": "Чешский",
+  "Danish": "Датский",
+  "Dutch": "Нидерландский",
+  "Estonian": "Эстонский",
+  "Filipino": "Филиппинский",
+  "Finnish": "Финский",
+  "French": "Французский",
+  "Georgian": "Грузинский",
+  "German": "Немецкий",
+  "Greek": "Греческий",
+  "Gujarati": "Гуджарати",
+  "Hebrew": "Иврит",
+  "Hindi": "Хинди",
+  "Hungarian": "Венгерский",
+  "Icelandic": "Исландский",
+  "Indonesian": "Индонезийский",
+  "Irish": "Ирландский",
+  "Italian": "Итальянский",
+  "Japanese": "Японский",
+  "Korean": "Корейский",
+  "Latvian": "Латышский",
+  "Lithuanian": "Литовский",
+  "Malay": "Малайский",
+  "Marathi": "Маратхи",
+  "Māori": "Маори",
+  "Norwegian": "Норвежский",
+  "Persian": "Персидский",
+  "Polish": "Польский",
+  "Portuguese": "Португальский",
+  "Punjabi": "Панджаби",
+  "Romanian": "Румынский",
+  "Russian": "Русский",
+  "Samoan": "Самоанский",
+  "Serbian": "Сербский",
+  "Slovak": "Словацкий",
+  "Slovenian": "Словенский",
+  "Spanish": "Испанский",
+  "Swahili": "Суахили",
+  "Swedish": "Шведский",
+  "Tamil": "Тамильский",
+  "Thai": "Тайский",
+  "Turkish": "Турецкий",
+  "Ukrainian": "Украинский",
+  "Urdu": "Урду",
+  "Vietnamese": "Вьетнамский",
+  "Welsh": "Валлийский",
+  "Yoruba": "Йоруба",
+  "Zulu": "Зулу"
+ },
+ "en_lines": [
+  {
+   "tr": "На завтрак я взял капучино и корнетто.",
+   "w": [
+    [
+     "For",
+     "на"
+    ],
+    [
+     "breakfast,*",
+     "завтрак"
+    ],
+    [
+     "I",
+     "я"
+    ],
+    [
+     "grabbed",
+     "взял"
+    ],
+    [
+     "a",
+     "один"
+    ],
+    [
+     "cappuccino",
+     "капучино"
+    ],
+    [
+     "and*",
+     "и"
+    ],
+    [
+     "a",
+     "один"
+    ],
+    [
+     "cornetto.",
+     "итальянский круассан"
+    ]
+   ]
+  },
+  {
+   "tr": "Потом я прошёл мимо этого апельсинового дерева и сорвал один,",
+   "w": [
+    [
+     "Then",
+     "потом"
+    ],
+    [
+     "I",
+     "я"
+    ],
+    [
+     "passed",
+     "прошёл"
+    ],
+    [
+     "by",
+     "мимо"
+    ],
+    [
+     "this*",
+     "это, этот"
+    ],
+    [
+     "orange*",
+     "апельсиновый"
+    ],
+    [
+     "tree,*",
+     "дерево"
+    ],
+    [
+     "so",
+     "поэтому"
+    ],
+    [
+     "I",
+     "я"
+    ],
+    [
+     "picked",
+     "сорвал"
+    ],
+    [
+     "one,",
+     "один"
+    ]
+   ]
+  },
+  {
+   "tr": "но внутри он выглядел как-то странно,",
+   "w": [
+    [
+     "but*",
+     "но"
+    ],
+    [
+     "it",
+     "он (апельсин)"
+    ],
+    [
+     "looked",
+     "выглядел"
+    ],
+    [
+     "a",
+     "немного"
+    ],
+    [
+     "little",
+     "немного"
+    ],
+    [
+     "weird",
+     "странный"
+    ],
+    [
+     "on",
+     "на"
+    ],
+    [
+     "the",
+     "этот"
+    ],
+    [
+     "inside,",
+     "внутренняя часть"
+    ]
+   ]
+  },
+  {
+   "tr": "так что я пошёл дальше и нашёл место, где продают свежий гранатовый сок,",
+   "w": [
+    [
+     "so",
+     "так что"
+    ],
+    [
+     "I",
+     "я"
+    ],
+    [
+     "kept",
+     "продолжал"
+    ],
+    [
+     "walking*",
+     "идти"
+    ],
+    [
+     "and",
+     "и"
+    ],
+    [
+     "found*",
+     "нашёл"
+    ],
+    [
+     "this",
+     "это"
+    ],
+    [
+     "place*",
+     "место"
+    ],
+    [
+     "to",
+     "чтобы"
+    ],
+    [
+     "get",
+     "получить, взять"
+    ],
+    [
+     "fresh*",
+     "свежий"
+    ],
+    [
+     "pomegranate",
+     "гранат"
+    ],
+    [
+     "juice,*",
+     "сок"
+    ]
+   ]
+  }
+ ],
+ "lines": {
+  "I want you to tell me three sources of energy.": "Я хочу, чтобы ты назвал мне три источника энергии.",
+  "Three sources of energy. Uh, you got me there.": "Три источника энергии. Ну, тут ты меня поймал.",
+  "And what's that, so fast?": "А что это, так быстро?",
+  "Tell me three sources of energy.": "Назови мне три источника энергии.",
+  "Five of the newest street food picks in Kawagoe.": "Пять новых мест с уличной едой в Кавагое.",
+  "First, a place that only just opened": "Для начала, место, которое только что открылось,",
+  "with crêpes that are a hit all over Japan.": "с блинчиками крепами, которые популярны по всей Японии.",
+  "\"Crêpe and Espresso and\".": "\"Crêpe and Espresso and\".",
+  "The one you can only get in Kawagoe…": "Тот, который можно попробовать только в Кавагое…",
+  "And at home, my parents speak English to each other.": "А дома мои родители говорят друг с другом по-английски.",
+  "We speak French between brothers and sisters.": "Мы с братьями и сёстрами говорим по-французски.",
+  "We speak Swedish to my mum.": "С мамой мы говорим по-шведски.",
+  "We don't speak to my dad.": "С папой мы не разговариваем.",
+  "What nagging do you hate hearing at Chuseok?": "Какие надоедливые вопросы ты ненавидишь слышать на Чхусок?",
+  "Are you dating? When will you get a boyfriend?": "У тебя есть парень или девушка? Когда заведёшь парня?",
+  "Got a girlfriend yet?": "Девушка уже есть?",
+  "When are you going to date?": "Когда ты начнёшь встречаться?",
+  "As you can see, people here are so hot": "Как видите, здесь людям так жарко,",
+  "that they've started speaking \"sweaty German\".": "что они начали говорить на «потном немецком».",
+  "What else do you call a heatwave?": "Как ещё можно назвать волну жары?",
+  "No idea.": "Понятия не имею."
+ },
+ "mean": {
+  "I": "я",
+  "I want": "я хочу",
+  "that": "чтобы",
+  "you": "ты",
+  "me": "мне",
+  "tell (after \"quiero que\")": "скажи (после \"quiero que\")",
+  "three": "три",
+  "sources": "источники",
+  "of": "из",
+  "energy": "энергия",
+  "uh": "э-э…",
+  "me, myself": "меня",
+  "I got burned": "я попался",
+  "there": "тут",
+  "and": "и",
+  "what": "что",
+  "is": "это",
+  "so": "так",
+  "fast": "быстро",
+  "tell me": "скажи мне",
+  "Kawagoe, a town near Tokyo": "Кавагоэ, город рядом с Токио",
+  "newest": "новейший",
+  "eating as you walk around": "еда на ходу",
+  "recommended": "рекомендуемый",
+  "five picks": "пять мест",
+  "first of all": "во-первых",
+  "recently": "недавно",
+  "opened": "открылось",
+  "only just (casual)": "только что (разг.)",
+  "all over Japan": "по всей Японии",
+  "hugely popular": "очень популярный",
+  "crêpes": "креп",
+  "can eat": "можно поесть",
+  "crêpe and": "креп и",
+  "espresso and": "эспрессо и",
+  "in Kawagoe": "в Кавагое",
+  "only (with a negative)": "только (с отрицанием)",
+  "can't eat": "нельзя поесть",
+  "the one that": "тот, который",
+  "my": "мои",
+  "parents": "родители",
+  "at home": "дома",
+  "they": "они",
+  "speak": "говорят",
+  "English": "английский",
+  "between": "между",
+  "them": "собой",
+  "us": "нами",
+  "we (everyday)": "мы (разг.)",
+  "French": "французский",
+  "brothers": "братья",
+  "sisters": "сёстры",
+  "Swedish": "шведский",
+  "to": "с",
+  "mother": "мама",
+  "not": "не",
+  "father": "папа",
+  "Chuseok, the harvest holiday": "Чхусок, праздник урожая",
+  "at the time of": "во время",
+  "hearing": "слышать",
+  "hated, unwanted": "ненавистный",
+  "nagging": "надоедливые вопросы",
+  "if there is": "есть ли",
+  "are you dating?": "ты встречаешься?",
+  "boyfriend": "парень",
+  "when": "когда",
+  "will you make": "ты заведёшь",
+  "girlfriend": "девушка",
+  "got one?": "уже есть?",
+  "dating": "свидания",
+  "will you do": "ты будешь",
+  "as": "как",
+  "you (formal)": "вы",
+  "see": "видите",
+  "the": "эти",
+  "people": "люди",
+  "here": "здесь",
+  "hot": "жарко",
+  "start": "начинают",
+  "a pun: schwitzen (to sweat) + Swiss German": "каламбур: schwitzen (потеть) + швейцарский немецкий",
+  "how": "как",
+  "calls": "называют",
+  "one, you": "можно, ты",
+  "a": "одна",
+  "heatwave": "волна жары",
+  "else": "ещё",
+  "no": "никакого",
+  "idea": "понятия"
+ },
+ "mean_at": [
+  [
+   "eso",
+   "that",
+   "это"
+  ],
+  [
+   "ist",
+   "is",
+   "есть"
+  ],
+  [
+   "parlent",
+   "speak",
+   "говорят"
+  ],
+  [
+   "ma",
+   "my",
+   "моя"
+  ],
+  [
+   "mon",
+   "my",
+   "мой"
+  ],
+  [
+   "zu",
+   "to",
+   "к"
+  ]
+ ]
+}

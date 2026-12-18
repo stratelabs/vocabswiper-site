@@ -1,0 +1,47 @@
+{
+  "deck": "fi", "code": "fi", "dir": "ltr", "folder": "fi", "hub": "", "home": false, "store_tag": "fi",
+  "ui": {
+    "get": "Lataa sovellus",
+    "badge": [["Download on the App Store", "Lataa App Storesta"], ["DOWNLOAD ON THE", "LATAA PALVELUSTA"], ["Get it on Google Play", "Hanki Google Playstä"], ["GET IT ON", "HANKI"]],
+    "foot": [["Flashcard app", "Korttisovellus"], ["Languages", "Kielet"], ["Privacy", "Tietosuoja"], ["Support", "Tuki"]]
+  },
+  "common": {
+    "slug": "yleisimmat-englannin-sanat",
+    "title": "1000 yleisintä englannin sanaa (suomennoksineen)",
+    "desc": "1000 englannin sanaa, joita elokuvissa ja sarjoissa sanotaan eniten, järjestyksessä, ääntämisen, suomennoksen ja tason A1 ja C2 välillä kanssa.",
+    "h1": "1000 yleisintä englannin sanaa",
+    "lede": "Siinä järjestyksessä kuin ne kuullaan elokuvissa ja sarjoissa, jokaisella ääntäminen, suomennos ja taso. Kuuntele sana napauttamalla kaiutinta.",
+    "home": "Etusivu",
+    "hub_crumb": "",
+    "crumb": "1000 yleisintä sanaa",
+    "facts": [
+      ["{p100} %", "elokuvissa ja sarjoissa sanotuista sanoista on jokin listan 100 ensimmäisestä sanasta."],
+      ["{p1000} %", "on jokin näistä 1000 sanasta. Opettele ne ensin, niin ymmärrät jo paljon arkienglantia."],
+      ["10 000+", "englannin sanaa Vocab Swiperin korttipakassa, tasoilta A1 - C2, kun nämä sujuvat."]
+    ],
+    "hide": "Piilota suomennokset ja testaa itseäsi",
+    "tap": "Kun suomennokset on piilotettu, voit tarkistaa yhden napauttamalla sitä.",
+    "jump": "Siirry kohtaan",
+    "col_word": "Sana", "col_ipa": "Ääntäminen", "col_mean": "Suomennos", "col_level": "Taso",
+    "hear": "Kuuntele",
+    "how_h": "Näin opit nämä sanat",
+    "how": [
+      ["Opettele ne järjestyksessä", "Lista alkaa sanoista, jotka kuulet useimmin. 100 ensimmäistä kattavat noin {p100} % kaikesta puheesta, joten ne kannattavat nopeimmin."],
+      ["Testaa itseäsi ennen kuin katsot", "Piilota suomennokset, lue jokainen sana ja sano, mitä se tarkoittaa, ennen kuin tarkistat. Kun palautat sanan mieleen muistista, se jää mieleen paljon paremmin kuin lukemalla uudelleen."],
+      ["Kuule ne oikeissa lauseissa", "Sana, jonka olet kuullut oikeassa lauseessa, on helpompi muistaa. Lyhyet tekstitetyt videot näyttävät jokaisen sanan monta kertaa asiayhteydessä."]
+    ],
+    "faq_h": "Kysymyksiä",
+    "faq": [
+      ["Mitkä ovat englannin yleisimmät sanat?", "Englannin yleisimmät sanat ovat lyhyitä arkisia sanoja: you, the, to, it, and, of, is, in. Lista järjestää ne siihen järjestykseen, jossa ne kuullaan elokuvissa ja sarjoissa, joten se kuvaa puhuttua englantia."],
+      ["Kuinka monta englannin sanaa minun pitää osata?", "Listan 1000 ensimmäistä sanaa kattavat noin {p1000} % elokuvissa ja sarjoissa sanotuista sanoista. Useimpien keskustelujen seuraamiseen tarvitaan muutama tuhat. Tutkijat arvioivat elokuviin ja keskusteluun tarvittavan 6 000 - 7 000 sanaperhettä (Nation, 2006)."],
+      ["Miten lista on tehty?", "Sanat ovat Vocab Swiperin englannin korttipakasta, samoista yli 10 000 sanasta, joita sovellus opettaa. Ne ovat siinä järjestyksessä, kuinka usein kukin sana esiintyy elokuvien ja sarjojen tekstityksissä. Yhdysmerkillä kirjoitetut ilmaukset, nimet ja äänimerkinnät kuten [naurua] jätettiin pois."],
+      ["Miten opin nämä sanat nopeasti?", "Opettele muutama päivässä ja testaa itseäsi uudelleenlukemisen sijaan. Vocab Swiper -sovellus näyttää englannin sanat lyhyissä videoissa, joiden tekstityksiä voi napauttaa, ja tuo ne takaisin korteilla juuri ennen kuin ehdit unohtaa ne."]
+    ],
+    "cta_h": "Opettele nämä sanat Vocab Swiperillä",
+    "cta_p": "Katso lyhyitä englanninkielisiä videoita, napauta sanaa, jota et tunne, ja pyyhkäise kortteja, niin sana jää mieleen. Ilmainen iPhonelle ja Androidille.",
+    "more_h": "Lisää ilmaista englantia",
+    "lessons": "",
+    "home_link": "",
+    "credit": "Sanat, ääntäminen ja tasot: Vocab Swiperin englannin korttipakka. Järjestys: kuinka usein kukin sana esiintyy elokuvien ja sarjojen tekstityksissä."
+  }
+}

@@ -1,17 +1,23 @@
 #!/usr/bin/env python3
-"""English lessons for Portuguese and Spanish speakers: /pt-br/ingles/<slug>/ and /es/ingles/<slug>/.
+"""English lessons in the languages the app speaks: /pt-br/ingles/<slug>/, /es/ingles/<slug>/, /fr/anglais/<slug>/ …
 
 Ten of the English carousels (vocabswiper-content/carousels/year_en_q*.py) as search pages, so
 "palavras em inglês para entrevista" or "errores comunes en inglés" land on a page with the whole
 list and one pair of store buttons. The carousel items are the source: the words, their plain-
 English meanings and the example sentences are shown as posted. Only the page text around them is
-in Portuguese or Spanish.
+in the visitor's language.
 
-    python3 _tools/english_pages.py          # writes the 22 pages
+Portuguese and Spanish are in LOC and LESSONS below. Every other language comes from the
+"en_lessons" block of _tools/l10n/<k>.json, with only the lessons that suit its speakers: the
+false-friends list and the notes on the mistake lists ("From PT ... / ES ...") are about Portuguese
+and Spanish, so other languages leave out the false friends and show the mistakes without the notes.
+
+    python3 _tools/english_pages.py          # writes the pages
     python3 _tools/learn_pages.py            # also calls this, and lists the pages in the sitemap
 
-Add a lesson by adding a row to LESSONS.
+Add a lesson by adding a row to LESSONS (and to the en_lessons of the languages it suits).
 """
+import glob
 import html
 import importlib
 import json
@@ -39,7 +45,7 @@ def _content_dir():
 
 
 LOC = {
-    "pt": dict(code="pt-BR", dir="pt-br", hub="ingles", store_tag="ptbr",
+    "pt": dict(code="pt-BR", dir="pt-br", hub="ingles", store_tag="ptbr", notes=True,
                test=("teste-de-vocabulario", "Teste de vocabulário em inglês",
                      "descubra seu nível (A1 a C2) e quantas palavras você sabe. 36 perguntas, uns 4 minutos."),
                hub_title="Aulas de inglês grátis: palavras, expressões e erros comuns",
@@ -54,7 +60,7 @@ LOC = {
                badge=(("Download on the App Store", "Baixar na App Store"), ("DOWNLOAD ON THE", "BAIXAR NA"),
                       ("Get it on Google Play", "Disponível no Google Play"), ("GET IT ON", "DISPONÍVEL NO")),
                foot=(("Flashcard app", "App de flashcards"), ("Languages", "Idiomas"), ("Privacy", "Privacidade"), ("Support", "Suporte"))),
-    "es": dict(code="es-419", dir="es", hub="ingles", store_tag="es",
+    "es": dict(code="es-419", dir="es", hub="ingles", store_tag="es", notes=True,
                test=("test-de-vocabulario", "Test de vocabulario en inglés",
                      "descubre tu nivel (A1 a C2) y cuántas palabras sabes. 36 preguntas, unos 4 minutos."),
                hub_title="Clases de inglés gratis: palabras, expresiones y errores comunes",
@@ -186,6 +192,7 @@ def specs():
 
 
 def rows(spec, L):
+    ltr = ' dir="ltr"' if L.get("rtl") else ""
     out = []
     for it in spec["items"]:
         if spec["fmt"] == "fix":
@@ -193,10 +200,10 @@ def rows(spec, L):
             say = re.sub(r"\*\*", "", second)
             out.append(f'<li><span class="w">{esc(tag)}</span>'
                        f'<button class="say" type="button" data-say="{esc(say)}" aria-label="{L["hear"]}: {esc(say)}"></button>'
-                       f'<span class="g"><span class="x">✗ {L["wrong"]}:</span> <s lang="en">{esc(first)}</s>'
-                       + (f' <small>({esc(note)})</small>' if note else "") + '</span>'
-                       f'<span class="g"><span class="ok">✓ {L["right"]}:</span> <span lang="en">{esc(second)}</span></span>'
-                       f'<span class="nt" lang="en">{bold(why)}</span></li>')
+                       f'<span class="g"><span class="x">✗ {L["wrong"]}:</span> <s lang="en"{ltr}>{esc(first)}</s>'
+                       + (f' <small>({esc(note)})</small>' if note and L.get("notes") else "") + '</span>'
+                       f'<span class="g"><span class="ok">✓ {L["right"]}:</span> <span lang="en"{ltr}>{esc(second)}</span></span>'
+                       f'<span class="nt" lang="en"{ltr}>{bold(why)}</span></li>')
             continue
         if spec["fmt"] == "ffen":
             word, meaning, looks, example = it
@@ -207,16 +214,17 @@ def rows(spec, L):
         else:
             word, meaning, example = it
             sound, extra = None, ""
-        out.append(f'<li><span class="w" lang="en">{esc(word)}</span>'
+        out.append(f'<li><span class="w" lang="en"{ltr}>{esc(word)}</span>'
                    f'<button class="say" type="button" data-say="{esc(word)}" aria-label="{L["hear"]}: {esc(word)}"></button>'
                    + (f'<span class="rd">{esc(sound)}</span>' if sound else "")
-                   + f'<span class="g"><small>{L["mean"]}</small> <span lang="en">{esc(meaning)}</span></span>'
-                   + extra + f'<span class="nt" lang="en">{bold(example)}</span></li>')
+                   + f'<span class="g"><small>{L["mean"]}</small> <span lang="en"{ltr}>{esc(meaning)}</span></span>'
+                   + extra + f'<span class="nt" lang="en"{ltr}>{bold(example)}</span></li>')
     return "".join(out)
 
 
 def localise(s, L, H):
-    s = s.replace('<html lang="en">', f'<html lang="{L["code"]}">', 1)
+    rtl = ' dir="rtl"' if L.get("rtl") else ""
+    s = s.replace('<html lang="en">', f'<html lang="{L["code"]}"{rtl}>', 1)
     s = s.replace(">Get the app</a>", f">{L['get']}</a>")
     for en, out in L["badge"] + L["foot"]:
         s = s.replace(en, out)
@@ -234,12 +242,20 @@ def test_line(L, up):
     return f'<a class="testlink" href="{up}{slug}/"><b>{esc(title)}</b>: {esc(desc)}</a>'
 
 
+def words_line(L, up):
+    """The 1000 most common English words in this language (common_words.py), where it has them."""
+    if not L.get("words"):
+        return ""
+    slug, title = L["words"]
+    return f'<a class="testlink" href="{up}{slug}/"><b>{esc(title)}</b></a>'
+
+
 def alternates(paths):
-    return "".join(f'<link rel="alternate" hreflang="{LOC[k]["code"]}" href="{SITE}/{p}">' for k, p in paths.items())
+    """paths: language code -> path."""
+    return "".join(f'<link rel="alternate" hreflang="{c}" href="{SITE}/{p}">' for c, p in paths.items())
 
 
-def lesson(k, spec, meta, others, alt, H):
-    L = LOC[k]
+def lesson(L, spec, meta, others, alt, H):
     slug, title, desc, intro = meta
     path = f'{L["dir"]}/{L["hub"]}/{slug}/'
     url, up = f"{SITE}/{path}", "../../../"
@@ -273,7 +289,7 @@ def lesson(k, spec, meta, others, alt, H):
 
 <nav class="more" aria-label="{L['more']}">
   <h2>{L['more']}</h2>
-  <div class="related">{more}</div>{test_line(L, "../")}
+  <div class="related">{more}</div>{test_line(L, "../")}{words_line(L, "../")}
   <p style="margin-top:18px"><a class="all" href="../">{L['all']}</a></p>
 </nav>
 </main>
@@ -283,11 +299,9 @@ def lesson(k, spec, meta, others, alt, H):
     return path, localise(page, L, H)
 
 
-def hub(k, items, H):
-    L = LOC[k]
+def hub(L, items, alt, H):
     path = f'{L["dir"]}/{L["hub"]}/'
     url, up = f"{SITE}/{path}", "../../"
-    alt = alternates({kk: f'{LOC[kk]["dir"]}/{LOC[kk]["hub"]}/' for kk in LOC})
     links = "".join(f'<li><a href="{s}/"><b>{esc(t)}</b></a><br><span style="color:var(--muted);font-size:14.5px">{esc(d)}</span></li>'
                     for s, t, d in items)
     page = H["HEAD"].format(title=esc(L["hub_title"] + " | Vocab Swiper"), desc=esc(L["hub_desc"]), url=url, site=SITE,
@@ -298,7 +312,7 @@ def hub(k, items, H):
   <h1>{L['hub_h1']}</h1>
   <p class="lede">{L['hub_lede']}</p>
 </header>
-{test_line(L, "")}<section class="card">
+{test_line(L, "")}{words_line(L, "")}<section class="card">
   <ul style="list-style:none;display:grid;gap:16px;margin-top:6px">{links}</ul>
 </section>
 <section class="cta">
@@ -312,20 +326,71 @@ def hub(k, items, H):
     return path, localise(page, L, H)
 
 
+def languages():
+    """Portuguese and Spanish (LOC, LESSONS), then every _tools/l10n/<k>.json with an "en_lessons" block.
+    Each: the page strings, its lessons as carousel -> (slug, title, description, intro), and links."""
+    order = [name for name, _ in LESSONS]
+    out = {}
+    for k, L in LOC.items():
+        out[k] = dict(L, metas={name: m[k] for name, m in LESSONS})
+    for f in sorted(glob.glob(os.path.join(HERE, "l10n", "*.json"))):
+        try:
+            W = json.load(open(f, encoding="utf-8"))
+        except ValueError as e:  # half written by someone else right now: build the rest
+            print(f"note: left out {os.path.basename(f)} ({e})", file=sys.stderr)
+            continue
+        E = W.get("en_lessons")
+        if not E or W["deck"] in out:
+            continue
+        ui = W["ui"]
+        L = dict(code=W["code"], dir=W["folder"], hub=W["hub"], store_tag=W["store_tag"], rtl=W.get("dir") == "rtl",
+                 get=ui["get"], badge=[tuple(x) for x in ui["badge"]], foot=[tuple(x) for x in ui["foot"]],
+                 crumbs=tuple(E["crumbs"]), metas={c: tuple(m) for c, m in E["lessons"].items()},
+                 **{x: E[x] for x in ("hub_title", "hub_desc", "hub_h1", "hub_lede", "hear", "mean", "wrong",
+                                      "right", "cta_h", "cta_p", "more", "all")})
+        unknown = [c for c in L["metas"] if c not in order]
+        if unknown:
+            raise SystemExit(f'{W["deck"]}: no such lesson {unknown}')
+        tf = os.path.join(HERE, "entest", f'{W["deck"]}.json')
+        if E.get("test") and os.path.exists(tf):
+            T = json.load(open(tf, encoding="utf-8"))
+            hub_path = f'{W["folder"]}/{W["hub"]}/'
+            if not T["path"].startswith(hub_path):
+                raise SystemExit(f'{W["deck"]}: the test page {T["path"]} is not under {hub_path}')
+            L["test"] = (T["path"][len(hub_path):].strip("/"), E["test"][0], E["test"][1])
+        out[W["deck"]] = L
+    for k, L in out.items():
+        f = os.path.join(HERE, "l10n", f"{k}.json")
+        try:
+            W = json.load(open(f, encoding="utf-8")) if os.path.exists(f) else {}
+        except ValueError:
+            W = {}
+        if "common" in W and W.get("hub") == L["hub"] and W.get("folder") == L["dir"]:
+            L["words"] = (W["common"]["slug"], W["common"]["h1"])
+    for L in out.values():
+        L["metas"] = {n: L["metas"][n] for n in order if n in L["metas"]}
+        bad = [t for m in L["metas"].values() for t in m if "\u2014" in t]
+        if bad:
+            raise SystemExit(f'{L["code"]}: em dash in {bad}')
+    return out
+
+
 def write_all(H):
     """Writes every page; returns their paths for the sitemap."""
     sp = specs()
+    langs = languages()
     paths = []
-    for k in LOC:
-        L = LOC[k]
-        listed = [(m[k][0], m[k][1], m[k][2]) for _, m in LESSONS]
-        for name, metas in LESSONS:
+    for k, L in langs.items():
+        listed = [(m[0], m[1], m[2]) for m in L["metas"].values()]
+        for name, meta in L["metas"].items():
             if name not in sp:
                 raise SystemExit(f"carousel not found: {name}")
-            others = [(s, t) for s, t, _ in listed if s != metas[k][0]]
-            alt = alternates({kk: f'{LOC[kk]["dir"]}/{LOC[kk]["hub"]}/{metas[kk][0]}/' for kk in LOC})
-            paths.append(lesson(k, sp[name], metas[k], others, alt, H))
-        paths.append(hub(k, listed, H))
+            others = [(s, t) for s, t, _ in listed if s != meta[0]]
+            alt = alternates({LL["code"]: f'{LL["dir"]}/{LL["hub"]}/{LL["metas"][name][0]}/'
+                              for LL in langs.values() if name in LL["metas"]})
+            paths.append(lesson(L, sp[name], meta, others, alt, H))
+        alt = alternates({LL["code"]: f'{LL["dir"]}/{LL["hub"]}/' for LL in langs.values()})
+        paths.append(hub(L, listed, alt, H))
     for path, page in paths:
         os.makedirs(os.path.join(ROOT, path), exist_ok=True)
         open(os.path.join(ROOT, path, "index.html"), "w", encoding="utf-8").write(page)

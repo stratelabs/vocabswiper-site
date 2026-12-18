@@ -1,0 +1,120 @@
+{
+ "deck": "hr",
+ "code": "hr",
+ "dir": "ltr",
+ "folder": "hr",
+ "hub": "",
+ "home": false,
+ "store_tag": "hr",
+ "ui": {
+  "get": "Preuzmi aplikaciju",
+  "badge": [
+   [
+    "Download on the App Store",
+    "Preuzmite iz trgovine App Store"
+   ],
+   [
+    "DOWNLOAD ON THE",
+    "PREUZMITE IZ"
+   ],
+   [
+    "Get it on Google Play",
+    "Nabavite na usluzi Google Play"
+   ],
+   [
+    "GET IT ON",
+    "NABAVITE NA"
+   ]
+  ],
+  "foot": [
+   [
+    "Flashcard app",
+    "Aplikacija s karticama"
+   ],
+   [
+    "Languages",
+    "Jezici"
+   ],
+   [
+    "Privacy",
+    "Privatnost"
+   ],
+   [
+    "Support",
+    "Podrška"
+   ]
+  ]
+ },
+ "common": {
+  "slug": "najcesce-engleske-rijeci",
+  "title": "1000 najčešćih engleskih riječi (s prijevodom)",
+  "desc": "1000 engleskih riječi koje se najčešće čuju u filmovima i serijama, redom, s izgovorom, prijevodom na hrvatski i razinom od A1 do C2.",
+  "h1": "1000 najčešćih engleskih riječi",
+  "lede": "Redom kako se čuju u filmovima i serijama, svaka s izgovorom, prijevodom i razinom. Dodirni zvučnik da čuješ riječ.",
+  "home": "Početna",
+  "hub_crumb": "",
+  "crumb": "1000 najčešćih riječi",
+  "facts": [
+   [
+    "{p100} %",
+    "riječi izgovorenih u filmovima i serijama jedna je od prvih 100 riječi s ovog popisa."
+   ],
+   [
+    "{p1000} %",
+    "jedna je od ovih 1000 riječi. Nauči ih prve i pratit ćeš velik dio svakodnevnog engleskog."
+   ],
+   [
+    "10.000+",
+    "engleskih riječi u kompletu Vocab Swiper, od A1 do C2, s prijevodom na hrvatski."
+   ]
+  ],
+  "hide": "Sakrij prijevode i provjeri se",
+  "tap": "Kad su prijevodi skriveni, dodirni jedan da ga provjeriš.",
+  "jump": "Idi na",
+  "col_word": "Riječ",
+  "col_ipa": "Izgovor",
+  "col_mean": "Prijevod",
+  "col_level": "Razina",
+  "hear": "Poslušaj",
+  "how_h": "Kako učiti ove riječi",
+  "how": [
+   [
+    "Uči ih redom",
+    "Popis počinje riječima koje najčešće čuješ. Prvih 100 čini otprilike {p100} % svega što ljudi kažu, pa se isplate najbrže."
+   ],
+   [
+    "Provjeri se prije nego pogledaš",
+    "Sakrij prijevode, pročitaj svaku riječ i reci što znači prije nego provjeriš. Dozivanje riječi iz sjećanja učvrsti je puno bolje nego ponovno čitanje."
+   ],
+   [
+    "Slušaj ih u pravim rečenicama",
+    "Riječ koju si čuo u pravoj rečenici lakše se pamti. Kratki videi s titlovima pokazuju svaku riječ mnogo puta, u kontekstu."
+   ]
+  ],
+  "faq_h": "Pitanja",
+  "faq": [
+   [
+    "Koje su najčešće riječi u engleskom?",
+    "Najčešće engleske riječi kratke su i svakodnevne: you, the, to, it, and, of, is, in. Ovaj popis ih slaže redom kako se čuju u filmovima i serijama, pa odražava govorni engleski."
+   ],
+   [
+    "Koliko engleskih riječi moram znati?",
+    "Prvih 1000 riječi s ovog popisa čini otprilike {p1000} % riječi izgovorenih u filmovima i serijama. Za praćenje većine razgovora treba ti nekoliko tisuća riječi. Istraživači navode 6.000 do 7.000 obitelji riječi za filmove i razgovor (Nation, 2006)."
+   ],
+   [
+    "Kako je napravljen ovaj popis?",
+    "Riječi dolaze iz engleskog kompleta Vocab Swiper, istih više od 10.000 riječi koje aplikacija uči. Redoslijed prati koliko se često svaka riječ pojavljuje u titlovima filmova i serija. Izrazi sa spojnicom, imena i oznake zvukova poput [smijeh] izostavljeni su."
+   ],
+   [
+    "Kako brzo naučiti ove riječi?",
+    "Uči nekoliko riječi dnevno i provjeravaj se umjesto da ih iznova čitaš. Aplikacija Vocab Swiper prikazuje engleske riječi u kratkim videima s titlovima na koje možeš dodirnuti, a zatim ih vraća kao kartice netom prije nego što bi ih zaboravio."
+   ]
+  ],
+  "cta_h": "Uči ove riječi uz Vocab Swiper",
+  "cta_p": "Gledaj kratke videe na engleskom, dodirni riječ koju ne znaš i povuci kartice da je zapamtiš. Besplatno za iPhone i Android.",
+  "more_h": "Još besplatnog vježbanja engleskog",
+  "lessons": "",
+  "home_link": "",
+  "credit": "Riječi, izgovor i razine: engleski komplet Vocab Swiper. Redoslijed: učestalost u titlovima filmova i serija."
+ }
+}

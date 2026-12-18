@@ -1,0 +1,47 @@
+{
+  "deck": "no", "code": "no", "dir": "ltr", "folder": "no", "hub": "", "home": false, "store_tag": "no",
+  "ui": {
+    "get": "Last ned appen",
+    "badge": [["Download on the App Store", "Last ned i App Store"], ["DOWNLOAD ON THE", "LAST NED I"], ["Get it on Google Play", "Få den på Google Play"], ["GET IT ON", "FÅ DEN PÅ"]],
+    "foot": [["Flashcard app", "Flashcard-app"], ["Languages", "Språk"], ["Privacy", "Personvern"], ["Support", "Kundestøtte"]]
+  },
+  "common": {
+    "slug": "vanligste-engelske-ord",
+    "title": "De 1000 vanligste engelske ordene (med oversettelse)",
+    "desc": "De 1000 engelske ordene som sies mest i filmer og serier, i rekkefølge, med uttale, oversettelse til norsk og nivå fra A1 til C2.",
+    "h1": "De 1000 vanligste engelske ordene",
+    "lede": "I den rekkefølgen de sies i filmer og serier, hvert med uttale, oversettelse og nivå. Trykk på høyttaleren for å høre et ord.",
+    "home": "Hjem",
+    "hub_crumb": "",
+    "crumb": "1000 vanligste ord",
+    "facts": [
+      ["{p100} %", "av ordene som sies i filmer og serier er blant de første 100 ordene på listen."],
+      ["{p1000} %", "er blant disse 1000 ordene. Lær dem først, så kan du følge mye av hverdagsengelsken."],
+      ["10 000+", "engelske ord i Vocab Swiper-kortstokken, fra A1 til C2, til når du kan disse."]
+    ],
+    "hide": "Skjul oversettelsene og test deg selv",
+    "tap": "Når oversettelsene er skjult, kan du trykke på en for å sjekke den.",
+    "jump": "Gå til",
+    "col_word": "Ord", "col_ipa": "Uttale", "col_mean": "Oversettelse", "col_level": "Nivå",
+    "hear": "Lytt",
+    "how_h": "Slik lærer du ordene",
+    "how": [
+      ["Lær dem i rekkefølge", "Listen starter med ordene du hører oftest. De første 100 utgjør omtrent {p100} % av alt folk sier, så de lønner seg raskest."],
+      ["Test deg selv før du ser", "Skjul oversettelsene, les hvert ord og si hva det betyr før du sjekker. Når du henter et ord fram fra hukommelsen, sitter det mye bedre enn om du leser det igjen."],
+      ["Hør dem i ekte setninger", "Et ord du har hørt i en ekte setning, er lettere å huske. Korte videoer med tekst viser deg hvert ord mange ganger, i sammenheng."]
+    ],
+    "faq_h": "Spørsmål",
+    "faq": [
+      ["Hva er de vanligste ordene på engelsk?", "De vanligste engelske ordene er korte hverdagsord: you, the, to, it, and, of, is, in. Listen setter dem i den rekkefølgen de sies i filmer og serier, så den viser talt engelsk."],
+      ["Hvor mange engelske ord må jeg kunne?", "De første 1000 ordene på listen utgjør omtrent {p1000} % av ordene som sies i filmer og serier. For å følge de fleste samtaler trenger du noen tusen. Forskere nevner 6 000 til 7 000 ordfamilier for film og samtale (Nation, 2006)."],
+      ["Hvordan ble listen laget?", "Ordene kommer fra den engelske kortstokken i Vocab Swiper, de samme 10 000+ ordene appen lærer deg. De står i rekkefølge etter hvor ofte hvert ord sies i teksting av filmer og serier. Uttrykk med bindestrek, navn og lydmerker som [latter] er utelatt."],
+      ["Hvordan lærer jeg ordene raskt?", "Lær noen få hver dag og test deg selv i stedet for å lese om igjen. Vocab Swiper-appen viser engelske ord i korte videoer med tekst du kan trykke på, og tar dem tilbake som flashcards rett før du glemmer dem."]
+    ],
+    "cta_h": "Lær ordene med Vocab Swiper",
+    "cta_p": "Se korte videoer på engelsk, trykk på et ord du ikke kan, og sveip flashcards for å huske det. Gratis på iPhone og Android.",
+    "more_h": "Mer gratis engelsk",
+    "lessons": "",
+    "home_link": "",
+    "credit": "Ord, uttale og nivåer: den engelske kortstokken i Vocab Swiper. Rekkefølge: hvor ofte hvert ord sies i teksting av filmer og serier."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "deck": "it", "code": "it", "dir": "ltr", "folder": "it", "hub": "", "home": false, "store_tag": "it",
+  "ui": {
+    "get": "Scarica l'app",
+    "badge": [["Download on the App Store", "Scarica dall'App Store"], ["DOWNLOAD ON THE", "SCARICA DALL'"], ["Get it on Google Play", "Disponibile su Google Play"], ["GET IT ON", "DISPONIBILE SU"]],
+    "foot": [["Flashcard app", "App di flashcard"], ["Languages", "Lingue"], ["Privacy", "Privacy"], ["Support", "Assistenza"]]
+  },
+  "common": {
+    "slug": "parole-inglesi-piu-usate",
+    "title": "Le 1000 parole inglesi più usate (con traduzione)",
+    "desc": "Le 1000 parole inglesi più dette in film e serie TV, in ordine, con pronuncia, traduzione in italiano e livello, da A1 a C2.",
+    "h1": "Le 1000 parole inglesi più usate",
+    "lede": "Nell'ordine in cui compaiono più spesso in film e serie TV, ognuna con pronuncia, traduzione e livello. Tocca l'altoparlante per ascoltare una parola.",
+    "home": "Home",
+    "hub_crumb": "",
+    "crumb": "1000 parole più usate",
+    "facts": [
+      ["{p100}%", "delle parole dette in film e serie TV è tra le prime 100 di questa lista."],
+      ["{p1000}%", "è tra queste 1000 parole. Imparale per prime e potrai già seguire gran parte dell'inglese di tutti i giorni."],
+      ["10.000+", "parole inglesi nel deck di Vocab Swiper, da A1 a C2, per quando conoscerai queste."]
+    ],
+    "hide": "Nascondi le traduzioni e mettiti alla prova",
+    "tap": "Con le traduzioni nascoste, tocca una parola per controllarla.",
+    "jump": "Vai a",
+    "col_word": "Parola", "col_ipa": "Pronuncia", "col_mean": "Traduzione", "col_level": "Livello",
+    "hear": "Ascolta",
+    "how_h": "Come imparare queste parole",
+    "how": [
+      ["Impara in ordine", "La lista parte dalle parole che senti più spesso. Le prime 100 sono circa il {p100}% di tutto ciò che si dice, quindi sono quelle che ti servono prima."],
+      ["Mettiti alla prova prima di guardare", "Nascondi le traduzioni, leggi ogni parola e di' cosa significa prima di controllare. Recuperare una parola dalla memoria la fissa molto meglio che rileggerla."],
+      ["Ascoltale in frasi vere", "Una parola sentita in una frase vera è più facile da ricordare. I video brevi con i sottotitoli ti mostrano ogni parola più volte, nel contesto."]
+    ],
+    "faq_h": "Domande",
+    "faq": [
+      ["Quali sono le parole più usate in inglese?", "Sono parole brevi di tutti i giorni: you, the, to, it, and, of, is, in. Questa lista le mette nell'ordine in cui si dicono in film e serie TV, quindi rispecchia l'inglese parlato."],
+      ["Quante parole inglesi devo conoscere?", "Le prime 1000 parole di questa lista sono circa il {p1000}% delle parole dette in film e serie TV. Per seguire la maggior parte delle conversazioni ne servono alcune migliaia. I ricercatori parlano di 6.000-7.000 famiglie di parole per film e conversazione (Nation, 2006)."],
+      ["Come è stata creata questa lista?", "Le parole vengono dal deck di inglese di Vocab Swiper, le stesse oltre 10.000 parole che insegna l'app. L'ordine segue la frequenza di ogni parola nei sottotitoli di film e serie TV. Sono rimaste fuori le espressioni con il trattino, i nomi propri e le indicazioni di suono come [risate]."],
+      ["Come posso imparare queste parole in fretta?", "Impara qualche parola al giorno e mettiti alla prova invece di rileggere. L'app Vocab Swiper mostra le parole in brevi video con sottotitoli su cui puoi toccare, poi te le riporta come flashcard poco prima che tu le dimentichi."]
+    ],
+    "cta_h": "Impara queste parole con Vocab Swiper",
+    "cta_p": "Guarda brevi video in inglese, tocca una parola che non conosci per vederne il significato in italiano e salvala come flashcard. Gratis su iPhone e Android.",
+    "more_h": "Altro inglese gratis da praticare",
+    "lessons": "",
+    "home_link": "",
+    "credit": "Parole, pronuncia e livelli: deck di inglese di Vocab Swiper. Ordine: frequenza nei sottotitoli di film e serie TV."
+  }
+}

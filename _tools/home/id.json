@@ -1,0 +1,814 @@
+{
+ "k": "id",
+ "code": "id",
+ "path": "id/",
+ "dir": "ltr",
+ "endonym": "Bahasa Indonesia",
+ "store_tag": "id",
+ "own_clip": "",
+ "english": "Inggris",
+ "hub_label": "Daftar bahasa Inggris: kata, phrasal verb, dan kesalahan umum",
+ "text": [
+  [
+   "<title>Vocab Swiper: Learn Languages with Short Videos &amp; Flashcards</title>",
+   "<title>Vocab Swiper: belajar bahasa Inggris dengan video asli</title>"
+  ],
+  [
+   "Scroll short videos in the language you're learning, tap any word in the captions to see what it means, then swipe flashcards to remember it. 56 languages. Free on iPhone and Android.",
+   "Belajar bahasa Inggris dengan video asli. Ketuk kata yang belum kamu tahu untuk melihat artinya dalam bahasa Indonesia, lalu simpan sebagai flashcard. Gratis di iPhone dan Android."
+  ],
+  [
+   "Vocab Swiper: Learn a language by watching videos",
+   "Vocab Swiper: belajar bahasa Inggris dengan video asli"
+  ],
+  [
+   "Short videos in the language you're learning, captions you can tap word by word, and flashcards that make it stick.",
+   "Video pendek berbahasa Inggris, subtitle yang bisa diketuk kata demi kata, dan flashcard supaya kata-katanya menempel."
+  ],
+  [
+   "<nav aria-label=\"Main\">",
+   "<nav aria-label=\"Menu utama\">"
+  ],
+  [
+   ">Features</a>",
+   ">Fitur</a>"
+  ],
+  [
+   "<a href=\"#pro\">Free vs Pro</a>",
+   "<a href=\"#pro\">Gratis dan Pro</a>"
+  ],
+  [
+   "<a href=\"#languages\">Languages</a>",
+   "<a href=\"#languages\">Bahasa</a>"
+  ],
+  [
+   "<a href=\"#faq\">FAQ</a>",
+   "<a href=\"#faq\">Tanya jawab</a>"
+  ],
+  [
+   ">Get the app</a>",
+   ">Unduh aplikasinya</a>"
+  ],
+  [
+   "<h1>Learn a language by watching videos</h1>",
+   "<h1>Belajar bahasa Inggris dengan video asli</h1>"
+  ],
+  [
+   "Real short videos in the language you're learning. Tap any word to see what it means.",
+   "Ketuk kata yang belum kamu tahu dan lihat artinya dalam bahasa Indonesia."
+  ],
+  [
+   "aria-label=\"Download on the App Store\"",
+   "aria-label=\"Unduh di App Store\""
+  ],
+  [
+   "<small>DOWNLOAD ON THE</small>",
+   "<small>UNDUH DI</small>"
+  ],
+  [
+   "aria-label=\"Get it on Google Play\"",
+   "aria-label=\"Tersedia di Google Play\""
+  ],
+  [
+   "<small>GET IT ON</small>",
+   "<small>TERSEDIA DI</small>"
+  ],
+  [
+   "Free · 56 languages · No account needed",
+   "Gratis · Tanpa iklan · Tanpa perlu akun"
+  ],
+  [
+   "aria-label=\"Demo: a video with captions you can tap\"",
+   "aria-label=\"Demo: video dengan subtitle yang bisa diketuk\""
+  ],
+  [
+   "aria-label=\"Sound\"",
+   "aria-label=\"Suara\""
+  ],
+  [
+   "<span id=\"pill-name\">Spanish</span>",
+   "<span id=\"pill-name\">Inggris</span>"
+  ],
+  [
+   "<button type=\"button\" id=\"wc-add\">Add</button>",
+   "<button type=\"button\" id=\"wc-add\">Simpan</button>"
+  ],
+  [
+   "A real video from the feed. Tap any word.",
+   "Video asli dari feed. Ketuk kata mana saja."
+  ],
+  [
+   "<p class=\"credit\">Video by ",
+   "<p class=\"credit\">Video oleh "
+  ],
+  [
+   "</a> on YouTube</p>",
+   "</a> di YouTube</p>"
+  ],
+  [
+   "The video feed",
+   "Feed video"
+  ],
+  [
+   "<h2>Short videos in the language you're learning</h2>",
+   "<h2>Video pendek dalam bahasa yang sedang kamu pelajari</h2>"
+  ],
+  [
+   "Real people talking at real speed",
+   "Orang sungguhan berbicara dengan kecepatan asli"
+  ],
+  [
+   "Every video checked to be in your language",
+   "Setiap video dicek supaya benar-benar dalam bahasa yang kamu pilih"
+  ],
+  [
+   "New videos daily in 30+ languages",
+   "Video baru setiap hari dalam lebih dari 30 bahasa"
+  ],
+  [
+   "aria-label=\"Languages with a video feed\"",
+   "aria-label=\"Bahasa dengan feed video\""
+  ],
+  [
+   "aria-label=\"Example captions: an English sentence with a word looked up\"",
+   "aria-label=\"Contoh subtitle: kalimat bahasa Inggris dengan satu kata yang dilihat artinya\""
+  ],
+  [
+   "<b>baker</b><span>baker</span>",
+   "<b>baker</b><span>tukang roti</span>"
+  ],
+  [
+   "aria-hidden=\"true\">Add</button>",
+   "aria-hidden=\"true\">Simpan</button>"
+  ],
+  [
+   "I've been a baker for ten years.",
+   "Aku sudah sepuluh tahun jadi tukang roti."
+  ],
+  [
+   "Tappable captions",
+   "Subtitle yang bisa diketuk"
+  ],
+  [
+   "Tap any word while you watch",
+   "Ketuk kata mana saja saat menonton"
+  ],
+  [
+   "Words light up as they're said",
+   "Kata menyala saat diucapkan"
+  ],
+  [
+   "Tap one to pause and see what it means",
+   "Ketuk satu kata untuk menjeda dan melihat artinya"
+  ],
+  [
+   "Save it to your flashcards in one tap",
+   "Simpan ke flashcard dengan satu ketukan"
+  ],
+  [
+   "Works for Japanese, Chinese and Korean too",
+   "Bisa juga untuk bahasa Jepang, Mandarin, dan Korea"
+  ],
+  [
+   "Vocab swiping",
+   "Geser untuk belajar"
+  ],
+  [
+   "Swipe flashcards so the words stick",
+   "Geser flashcard supaya kata-katanya menempel"
+  ],
+  [
+   "Swipe right if you knew it, left if you didn't",
+   "Geser ke kanan kalau kamu sudah tahu, ke kiri kalau belum"
+  ],
+  [
+   "Spaced repetition brings each word back just in time",
+   "Pengulangan berjarak memunculkan lagi setiap kata tepat waktu"
+  ],
+  [
+   "Thousands of ready-made words per language",
+   "Ribuan kata siap pakai untuk setiap bahasa"
+  ],
+  [
+   "More about the flashcard app →",
+   "Selengkapnya tentang aplikasi flashcard (dalam bahasa Inggris) →"
+  ],
+  [
+   "A quiz question: pick the picture that matches the Spanish word rey",
+   "Soal kuis: pilih gambar yang cocok dengan kata Spanyol rey"
+  ],
+  [
+   "A Spanish flashcard for copa with its meaning and an example sentence",
+   "Flashcard bahasa Spanyol untuk kata copa, lengkap dengan arti dan contoh kalimat"
+  ],
+  [
+   "The dictionary: every word in the language, lighting up as you learn it",
+   "Kamus: semua kata dalam bahasa itu, menyala satu per satu saat kamu mempelajarinya"
+  ],
+  [
+   "<h3>Graded decks</h3><p>Levelled to JLPT, CEFR and HSK.</p>",
+   "<h3>Dek berjenjang</h3><p>Disusun menurut JLPT, CEFR, dan HSK.</p>"
+  ],
+  [
+   "<h3>Hear every word</h3><p>Audio for words and sentences.</p>",
+   "<h3>Dengarkan setiap kata</h3><p>Audio untuk kata dan kalimat.</p>"
+  ],
+  [
+   "<h3>Spell it, type it, say it</h3><p>Harder practice as a word sticks.</p>",
+   "<h3>Eja, ketik, ucapkan</h3><p>Latihan makin sulit seiring kata makin melekat.</p>"
+  ],
+  [
+   "<h3>Read it in context</h3><p>Stories and sentences at your level.</p>",
+   "<h3>Baca dalam konteks</h3><p>Cerita dan kalimat sesuai levelmu.</p>"
+  ],
+  [
+   "<h3>Add your own words</h3><p>From a video, a lesson or a menu.</p>",
+   "<h3>Tambah kata sendiri</h3><p>Dari video, pelajaran, atau menu restoran.</p>"
+  ],
+  [
+   "<h3>Lock screen widget</h3><p>A new word through the day.</p>",
+   "<h3>Widget layar kunci</h3><p>Satu kata baru sepanjang hari.</p>"
+  ],
+  [
+   "A chat with Kito the fox in Spanish, with a correction under the learner's message",
+   "Obrolan dengan Kito si rubah dalam bahasa Spanyol, dengan koreksi di bawah pesan si pelajar"
+  ],
+  [
+   "Meet Kito",
+   "Kenalan dengan Kito"
+  ],
+  [
+   "Practise talking with Kito the fox",
+   "Latihan bicara bersama Kito si rubah"
+  ],
+  [
+   "Chat or call in the language you're learning",
+   "Ngobrol lewat chat atau telepon dalam bahasa yang sedang kamu pelajari"
+  ],
+  [
+   "He fixes your mistakes as you go",
+   "Dia membetulkan kesalahanmu sambil jalan"
+  ],
+  [
+   "Roleplays: order a coffee, check in at the airport",
+   "Bermain peran: memesan kopi, check-in di bandara"
+  ],
+  [
+   "Tap any message to see what it means",
+   "Ketuk pesan mana saja untuk melihat artinya"
+  ],
+  [
+   "<p class=\"eyebrow\">Free vs Pro</p>",
+   "<p class=\"eyebrow\">Gratis dan Pro</p>"
+  ],
+  [
+   "Free gets you a long way",
+   "Versi gratis sudah cukup jauh"
+  ],
+  [
+   "<h3>Free<small>No account needed</small></h3>",
+   "<h3>Gratis<small>Tanpa perlu akun</small></h3>"
+  ],
+  [
+   "Every deck in all 56 languages",
+   "Semua dek dalam 56 bahasa"
+  ],
+  [
+   "<li><div>100 flashcards a day</div></li>",
+   "<li><div>100 flashcard per hari</div></li>"
+  ],
+  [
+   "Spaced repetition, streaks and quizzes",
+   "Pengulangan berjarak, streak, dan kuis"
+  ],
+  [
+   "<li><div>Your own words</div></li>",
+   "<li><div>Kata buatanmu sendiri</div></li>"
+  ],
+  [
+   "<small>For when you're hooked</small>",
+   "<small>Kalau kamu sudah ketagihan</small>"
+  ],
+  [
+   "<li><div>Unlimited swiping</div></li>",
+   "<li><div>Geser flashcard tanpa batas</div></li>"
+  ],
+  [
+   "<li><div>Natural-sounding voices</div></li>",
+   "<li><div>Suara yang terdengar alami</div></li>"
+  ],
+  [
+   "Any word in three real sentences",
+   "Kata apa pun dalam tiga kalimat nyata"
+  ],
+  [
+   "Custom decks on any topic",
+   "Dek khusus tentang topik apa pun"
+  ],
+  [
+   "<p class=\"eyebrow\">56 languages</p>",
+   "<p class=\"eyebrow\">56 bahasa</p>"
+  ],
+  [
+   "<h2>Pick yours</h2>",
+   "<h2>Pilih bahasamu</h2>"
+  ],
+  [
+   "All 56 languages and word lists",
+   "Semua 56 bahasa dan daftar katanya (dalam bahasa Inggris)"
+  ],
+  [
+   "How the flashcards work",
+   "Cara kerja flashcard (dalam bahasa Inggris)"
+  ],
+  [
+   "Vocab Swiper vs Quizlet",
+   "Vocab Swiper dan Quizlet (dalam bahasa Inggris)"
+  ],
+  [
+   "<li><a href=\"privacy/\">Privacy</a></li>",
+   "<li><a href=\"privacy/\">Privasi (dalam bahasa Inggris)</a></li>"
+  ],
+  [
+   "<h2>Questions</h2>",
+   "<h2>Tanya jawab</h2>"
+  ],
+  [
+   "alt=\"Vocab Swiper app icon\"",
+   "alt=\"Ikon aplikasi Vocab Swiper\""
+  ],
+  [
+   "Learn your first word in a minute",
+   "Pelajari kata pertamamu dalam satu menit"
+  ],
+  [
+   "<p>Free on iPhone and Android.</p>",
+   "<p>Gratis di iPhone dan Android.</p>"
+  ],
+  [
+   "Free to download · Pro unlocks premium voices and more",
+   "Gratis diunduh · Pro membuka suara premium dan lainnya"
+  ],
+  [
+   "aria-label=\"Languages\"><b>Learn a language</b>",
+   "aria-label=\"Bahasa\"><b>Pelajari bahasa</b>"
+  ],
+  [
+   "<a href=\"flashcards/\">Flashcard app</a>",
+   "<a href=\"flashcards/\">Aplikasi flashcard</a>"
+  ],
+  [
+   "<a href=\"learn/\">Languages</a>",
+   "<a href=\"learn/\">Bahasa</a>"
+  ],
+  [
+   "<a href=\"privacy/\">Privacy</a> &nbsp;",
+   "<a href=\"privacy/\">Privasi</a> &nbsp;"
+  ],
+  [
+   "<a href=\"terms/\">Terms</a>",
+   "<a href=\"terms/\">Ketentuan</a>"
+  ],
+  [
+   "<a href=\"support/\">Support</a>",
+   "<a href=\"support/\">Bantuan</a>"
+  ],
+  [
+   "<a href=\"affiliates/\">Earn with us</a>",
+   "<a href=\"affiliates/\">Dapat penghasilan bareng kami</a>"
+  ],
+  [
+   "inDeck ? 'In deck' : 'Add'",
+   "inDeck ? 'Di dek' : 'Simpan'"
+  ],
+  [
+   "textContent = 'Saved'",
+   "textContent = 'Tersimpan'"
+  ]
+ ],
+ "faq": [
+  [
+   "Bisakah saya belajar bahasa Inggris dengan Vocab Swiper?",
+   "Bisa. Feed-nya berisi video pendek dan panjang berbahasa Inggris dari penutur asli. Ketuk kata mana saja di subtitle untuk melihat artinya dalam bahasa Indonesia, mendengar pengucapannya, dan menyimpannya. Kata yang kamu simpan muncul lagi sebagai flashcard, dari level A1 sampai C2."
+  ],
+  [
+   "Apa benar bisa belajar bahasa lewat video pendek?",
+   "Video pendek melatih kemampuan mendengarkan dengan kecepatan bicara yang alami, dengan kata-kata yang benar-benar dipakai orang sehari-hari. Vocab Swiper menambahkan subtitle yang bisa diketuk kata demi kata, dan setiap kata yang kamu simpan menjadi flashcard yang terus muncul sampai kamu hafal."
+  ],
+  [
+   "Bagaimana cara kerja subtitle yang bisa diketuk?",
+   "Subtitle muncul di bagian bawah setiap video: tiap kata menyala saat diucapkan, dan terjemahannya tampil tepat di bawahnya. Ketuk satu kata, dan video berhenti sebentar untuk menampilkan artinya. Ketuk sekali lagi, dan kata itu masuk ke dekmu."
+  ],
+  [
+   "Bahasa apa saja yang bisa saya pelajari?",
+   "Dek flashcard mencakup lima puluh enam bahasa, termasuk Inggris, Jepang, Korea, Mandarin, Spanyol, Prancis, Jerman, Italia, Rusia, Arab, dan Hindi. Feed video mencakup lebih dari tiga puluh di antaranya. <a href=\"learn/\">Lihat semua bahasa dan daftar katanya (dalam bahasa Inggris) →</a>"
+  ],
+  [
+   "Apakah Vocab Swiper gratis?",
+   "Ya. Gratis diunduh di iPhone dan Android, dan semua dek, pengulangan berjarak, streak, dan kuis bisa dipakai gratis. Di paket gratis, kamu bisa mengulang 100 flashcard per hari. Langganan Pro bersifat opsional dan membuka flashcard tanpa batas, suara yang terdengar alami, kalimat contoh dan bacaan AI tanpa batas, serta dek khusus untuk topik apa pun."
+  ],
+  [
+   "Apa bedanya dengan aplikasi belajar bahasa lain?",
+   "Vocab Swiper dimulai dari video penutur asli, lalu memakai flashcard dengan pengulangan berjarak FSRS supaya kata-katanya menempel. Biasa pakai aplikasi flashcard? <a href=\"compare/quizlet-alternative/\">Lihat perbandingannya dengan Quizlet (dalam bahasa Inggris) →</a>"
+  ],
+  [
+   "Apakah bisa dipakai tanpa internet?",
+   "Dek flashcard dan riwayat belajarmu tersimpan di ponsel, jadi kamu bisa belajar bahkan di pesawat. Video, kalimat contoh dari AI, dan suara premium butuh koneksi internet."
+  ]
+ ],
+ "ld_desc": "Aplikasi untuk belajar bahasa Inggris dengan video asli: ketuk kata yang belum kamu tahu untuk melihat artinya dalam bahasa Indonesia, lalu ingat kata itu dengan flashcard geser dan pengulangan berjarak FSRS. Aplikasi ini juga mengajarkan 55 bahasa lainnya.",
+ "names": {
+  "Albanian": "Albania",
+  "Amharic": "Amharik",
+  "Arabic": "Arab",
+  "Armenian": "Armenia",
+  "Bengali": "Bengali",
+  "Bulgarian": "Bulgaria",
+  "Chinese": "Tionghoa",
+  "Croatian": "Kroasia",
+  "Czech": "Ceko",
+  "Danish": "Denmark",
+  "Dutch": "Belanda",
+  "Estonian": "Estonia",
+  "Filipino": "Filipino",
+  "Finnish": "Finlandia",
+  "French": "Prancis",
+  "Georgian": "Georgia",
+  "German": "Jerman",
+  "Greek": "Yunani",
+  "Gujarati": "Gujarati",
+  "Hebrew": "Ibrani",
+  "Hindi": "Hindi",
+  "Hungarian": "Hungaria",
+  "Icelandic": "Islandia",
+  "Indonesian": "Indonesia",
+  "Irish": "Irlandia",
+  "Italian": "Italia",
+  "Japanese": "Jepang",
+  "Korean": "Korea",
+  "Latvian": "Latvia",
+  "Lithuanian": "Lituania",
+  "Malay": "Melayu",
+  "Marathi": "Marathi",
+  "Māori": "Maori",
+  "Norwegian": "Norwegia",
+  "Persian": "Persia",
+  "Polish": "Polandia",
+  "Portuguese": "Portugis",
+  "Punjabi": "Punjabi",
+  "Romanian": "Rumania",
+  "Russian": "Rusia",
+  "Samoan": "Samoa",
+  "Serbian": "Serbia",
+  "Slovak": "Slovakia",
+  "Slovenian": "Slovenia",
+  "Spanish": "Spanyol",
+  "Swahili": "Swahili",
+  "Swedish": "Swedia",
+  "Tamil": "Tamil",
+  "Thai": "Thailand",
+  "Turkish": "Turki",
+  "Ukrainian": "Ukraina",
+  "Urdu": "Urdu",
+  "Vietnamese": "Vietnam",
+  "Welsh": "Wales",
+  "Yoruba": "Yoruba",
+  "Zulu": "Zulu"
+ },
+ "en_lines": [
+  {
+   "tr": "Untuk sarapan, aku beli cappuccino dan cornetto.",
+   "w": [
+    [
+     "For",
+     "untuk"
+    ],
+    [
+     "breakfast,*",
+     "sarapan"
+    ],
+    [
+     "I",
+     "aku"
+    ],
+    [
+     "grabbed",
+     "membeli"
+    ],
+    [
+     "a",
+     "sebuah"
+    ],
+    [
+     "cappuccino",
+     "cappuccino"
+    ],
+    [
+     "and*",
+     "dan"
+    ],
+    [
+     "a",
+     "sebuah"
+    ],
+    [
+     "cornetto.",
+     "croissant Italia"
+    ]
+   ]
+  },
+  {
+   "tr": "Lalu aku lewat pohon jeruk ini, jadi aku petik satu,",
+   "w": [
+    [
+     "Then",
+     "lalu"
+    ],
+    [
+     "I",
+     "aku"
+    ],
+    [
+     "passed",
+     "melewati"
+    ],
+    [
+     "by",
+     "di dekat"
+    ],
+    [
+     "this*",
+     "ini"
+    ],
+    [
+     "orange*",
+     "jeruk"
+    ],
+    [
+     "tree,*",
+     "pohon"
+    ],
+    [
+     "so",
+     "jadi"
+    ],
+    [
+     "I",
+     "aku"
+    ],
+    [
+     "picked",
+     "memetik"
+    ],
+    [
+     "one,",
+     "satu"
+    ]
+   ]
+  },
+  {
+   "tr": "tapi bagian dalamnya kelihatan agak aneh,",
+   "w": [
+    [
+     "but*",
+     "tapi"
+    ],
+    [
+     "it",
+     "itu (jeruknya)"
+    ],
+    [
+     "looked",
+     "terlihat"
+    ],
+    [
+     "a",
+     "se-"
+    ],
+    [
+     "little",
+     "sedikit"
+    ],
+    [
+     "weird",
+     "aneh"
+    ],
+    [
+     "on",
+     "di"
+    ],
+    [
+     "the",
+     "(kata sandang)"
+    ],
+    [
+     "inside,",
+     "bagian dalam"
+    ]
+   ]
+  },
+  {
+   "tr": "jadi aku terus berjalan dan menemukan tempat ini untuk beli jus delima segar,",
+   "w": [
+    [
+     "so",
+     "jadi"
+    ],
+    [
+     "I",
+     "aku"
+    ],
+    [
+     "kept",
+     "terus"
+    ],
+    [
+     "walking*",
+     "berjalan"
+    ],
+    [
+     "and",
+     "dan"
+    ],
+    [
+     "found*",
+     "menemukan"
+    ],
+    [
+     "this",
+     "ini"
+    ],
+    [
+     "place*",
+     "tempat"
+    ],
+    [
+     "to",
+     "untuk"
+    ],
+    [
+     "get",
+     "membeli"
+    ],
+    [
+     "fresh*",
+     "segar"
+    ],
+    [
+     "pomegranate",
+     "delima"
+    ],
+    [
+     "juice,*",
+     "jus"
+    ]
+   ]
+  }
+ ],
+ "lines": {
+  "I want you to tell me three sources of energy.": "Aku mau kamu menyebutkan tiga sumber energi.",
+  "Three sources of energy. Uh, you got me there.": "Tiga sumber energi. Hmm, kamu menjebakku.",
+  "And what's that, so fast?": "Dan apa itu, cepat sekali?",
+  "Tell me three sources of energy.": "Sebutkan tiga sumber energi.",
+  "Five of the newest street food picks in Kawagoe.": "Lima pilihan jajanan kaki lima terbaru di Kawagoe.",
+  "First, a place that only just opened": "Pertama, tempat yang baru saja buka",
+  "with crêpes that are a hit all over Japan.": "dengan krep yang lagi hit di seluruh Jepang.",
+  "\"Crêpe and Espresso and\".": "\"Crêpe and Espresso and\".",
+  "The one you can only get in Kawagoe…": "Yang hanya bisa kamu dapat di Kawagoe…",
+  "And at home, my parents speak English to each other.": "Dan di rumah, orang tuaku bicara bahasa Inggris satu sama lain.",
+  "We speak French between brothers and sisters.": "Antar saudara, kami bicara bahasa Prancis.",
+  "We speak Swedish to my mum.": "Dengan ibuku, kami bicara bahasa Swedia.",
+  "We don't speak to my dad.": "Dengan ayahku, kami tidak bicara.",
+  "What nagging do you hate hearing at Chuseok?": "Omelan apa yang paling kamu benci di Chuseok?",
+  "Are you dating? When will you get a boyfriend?": "Sudah punya pacar? Kapan mau punya pacar?",
+  "Got a girlfriend yet?": "Sudah punya pacar belum?",
+  "When are you going to date?": "Kapan kamu mau pacaran?",
+  "As you can see, people here are so hot": "Seperti yang kamu lihat, orang-orang di sini begitu kepanasan",
+  "that they've started speaking \"sweaty German\".": "sampai mulai berbicara \"bahasa Jerman berkeringat\".",
+  "What else do you call a heatwave?": "Apa lagi sebutan untuk gelombang panas?",
+  "No idea.": "Tidak tahu."
+ },
+ "mean": {
+  "I": "aku",
+  "I want": "aku mau",
+  "that": "bahwa",
+  "you": "kamu",
+  "me": "aku",
+  "tell (after \"quiero que\")": "katakan (setelah \"quiero que\")",
+  "three": "tiga",
+  "sources": "sumber",
+  "of": "dari",
+  "energy": "energi",
+  "uh": "hmm…",
+  "me, myself": "aku",
+  "I got burned": "aku kena",
+  "there": "di situ",
+  "and": "dan",
+  "what": "apa",
+  "is": "adalah",
+  "so": "begitu",
+  "fast": "cepat",
+  "tell me": "beri tahu aku",
+  "Kawagoe, a town near Tokyo": "Kawagoe, kota dekat Tokyo",
+  "newest": "terbaru",
+  "eating as you walk around": "makan sambil jalan-jalan",
+  "recommended": "direkomendasikan",
+  "five picks": "lima pilihan",
+  "first of all": "pertama-tama",
+  "recently": "baru-baru ini",
+  "opened": "buka",
+  "only just (casual)": "baru saja (santai)",
+  "all over Japan": "di seluruh Jepang",
+  "hugely popular": "sangat populer",
+  "crêpes": "krep",
+  "can eat": "bisa dimakan",
+  "crêpe and": "krep dan",
+  "espresso and": "espreso dan",
+  "in Kawagoe": "di Kawagoe",
+  "only (with a negative)": "hanya (dengan kata negatif)",
+  "can't eat": "tidak bisa dimakan",
+  "the one that": "yang itu",
+  "my": "-ku",
+  "parents": "orang tua",
+  "at home": "di rumah",
+  "they": "mereka",
+  "speak": "berbicara",
+  "English": "bahasa Inggris",
+  "between": "antara",
+  "them": "mereka",
+  "us": "kami",
+  "we (everyday)": "kami (sehari-hari)",
+  "French": "bahasa Prancis",
+  "brothers": "saudara laki-laki",
+  "sisters": "saudara perempuan",
+  "Swedish": "bahasa Swedia",
+  "to": "kepada",
+  "mother": "ibu",
+  "not": "tidak",
+  "father": "ayah",
+  "Chuseok, the harvest holiday": "Chuseok, hari raya panen",
+  "at the time of": "pada saat",
+  "hearing": "mendengar",
+  "hated, unwanted": "yang dibenci",
+  "nagging": "omelan",
+  "if there is": "kalau ada",
+  "are you dating?": "sudah punya pacar?",
+  "boyfriend": "pacar laki-laki",
+  "when": "kapan",
+  "will you make": "kamu akan punya",
+  "girlfriend": "pacar perempuan",
+  "got one?": "sudah punya?",
+  "dating": "pacaran",
+  "will you do": "kamu akan melakukan",
+  "as": "seperti",
+  "you (formal)": "Anda (sopan)",
+  "see": "melihat",
+  "the": "(kata sandang)",
+  "people": "orang-orang",
+  "here": "di sini",
+  "hot": "kepanasan",
+  "start": "mulai",
+  "a pun: schwitzen (to sweat) + Swiss German": "plesetan: schwitzen (berkeringat) + bahasa Jerman Swiss",
+  "how": "bagaimana",
+  "calls": "menyebut",
+  "one, you": "orang, kita",
+  "a": "sebuah",
+  "heatwave": "gelombang panas",
+  "else": "lagi",
+  "no": "tidak ada",
+  "idea": "ide"
+ },
+ "mean_at": [
+  [
+   "eso",
+   "that",
+   "itu"
+  ],
+  [
+   "ist",
+   "is",
+   "adalah"
+  ],
+  [
+   "parlent",
+   "speak",
+   "berbicara"
+  ],
+  [
+   "ma",
+   "my",
+   "-ku"
+  ],
+  [
+   "mon",
+   "my",
+   "-ku"
+  ],
+  [
+   "zu",
+   "to",
+   "ke"
+  ]
+ ],
+ "caption_en": true
+}

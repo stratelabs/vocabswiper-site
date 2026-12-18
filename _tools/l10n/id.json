@@ -1,0 +1,192 @@
+{
+  "deck": "id",
+  "code": "id",
+  "dir": "ltr",
+  "folder": "id",
+  "hub": "bahasa-inggris",
+  "home": true,
+  "store_tag": "id",
+  "ui": {
+    "get": "Unduh aplikasinya",
+    "badge": [
+      [
+        "Download on the App Store",
+        "Download di App Store"
+      ],
+      [
+        "DOWNLOAD ON THE",
+        "DOWNLOAD DI"
+      ],
+      [
+        "Get it on Google Play",
+        "Tersedia di Google Play"
+      ],
+      [
+        "GET IT ON",
+        "TERSEDIA DI"
+      ]
+    ],
+    "foot": [
+      [
+        "Flashcard app",
+        "Aplikasi flashcard"
+      ],
+      [
+        "Languages",
+        "Bahasa"
+      ],
+      [
+        "Privacy",
+        "Privasi"
+      ],
+      [
+        "Support",
+        "Bantuan"
+      ]
+    ]
+  },
+  "common": {
+    "slug": "1000-kosakata-bahasa-inggris-sehari-hari",
+    "title": "1000 Kosakata Bahasa Inggris Sehari-hari (dengan Arti)",
+    "desc": "Kata bahasa Inggris yang paling sering diucapkan di film dan serial TV, berurutan, dengan cara baca, arti bahasa Indonesia, dan level A1 sampai C2.",
+    "h1": "1000 kata bahasa Inggris yang paling sering dipakai",
+    "lede": "Berurutan sesuai seberapa sering kata itu diucapkan di film dan serial TV, masing-masing dengan cara baca, arti, dan level. Ketuk ikon speaker untuk mendengarnya.",
+    "home": "Beranda",
+    "hub_crumb": "Bahasa Inggris",
+    "crumb": "1000 kata paling sering dipakai",
+    "facts": [
+      [
+        "{p100}%",
+        "dari kata yang diucapkan di film dan serial TV termasuk 100 kata pertama di daftar ini."
+      ],
+      [
+        "{p1000}%",
+        "termasuk 1000 kata ini. Pelajari dulu kata-kata ini dan kamu sudah bisa mengikuti banyak bahasa Inggris sehari-hari."
+      ],
+      [
+        "10.000+",
+        "kata bahasa Inggris di deck Vocab Swiper, dari A1 sampai C2, untuk tahap setelah kamu menguasai daftar ini."
+      ]
+    ],
+    "hide": "Sembunyikan arti dan uji dirimu",
+    "tap": "Saat arti disembunyikan, ketuk salah satunya untuk mengecek.",
+    "jump": "Langsung ke",
+    "col_word": "Kata",
+    "col_ipa": "Cara baca",
+    "col_mean": "Arti",
+    "col_level": "Level",
+    "hear": "Dengarkan",
+    "how_h": "Cara mempelajari kata-kata ini",
+    "how": [
+      [
+        "Pelajari berurutan",
+        "Daftar ini dimulai dari kata yang paling sering kamu dengar. 100 kata pertama mencakup sekitar {p100}% dari semua yang diucapkan, jadi hasilnya paling cepat terasa."
+      ],
+      [
+        "Uji dirimu sebelum melihat jawaban",
+        "Sembunyikan arti, baca tiap kata, dan sebutkan artinya sebelum mengecek. Mengingat kata dari memori membuatnya jauh lebih melekat daripada membacanya lagi."
+      ],
+      [
+        "Dengarkan dalam kalimat sungguhan",
+        "Kata yang pernah kamu dengar dalam kalimat sungguhan lebih mudah diingat. Video pendek dengan teks menampilkan tiap kata berkali-kali, lengkap dengan konteksnya."
+      ]
+    ],
+    "faq_h": "Pertanyaan",
+    "faq": [
+      [
+        "Apa saja kata bahasa Inggris yang paling sering dipakai?",
+        "Kata yang paling sering dipakai adalah kata pendek sehari-hari: you, the, to, it, and, of, is, in. Daftar ini mengurutkannya sesuai seberapa sering kata itu diucapkan di film dan serial TV, jadi mencerminkan bahasa Inggris lisan."
+      ],
+      [
+        "Berapa kata bahasa Inggris yang perlu saya tahu?",
+        "1000 kata pertama di daftar ini mencakup sekitar {p1000}% dari kata yang diucapkan di film dan serial TV. Untuk mengikuti sebagian besar percakapan, kamu butuh beberapa ribu kata. Para peneliti menyebut 6.000 sampai 7.000 keluarga kata untuk film dan percakapan (Nation, 2006)."
+      ],
+      [
+        "Bagaimana daftar ini dibuat?",
+        "Kata-katanya berasal dari deck bahasa Inggris Vocab Swiper, yaitu 10.000+ kata yang sama yang diajarkan aplikasinya. Urutannya berdasarkan seberapa sering tiap kata diucapkan di subtitle film dan serial TV. Frasa dengan tanda hubung, nama, dan label suara seperti [tawa] tidak dimasukkan."
+      ],
+      [
+        "Bagaimana cara menghafal kata-kata ini dengan cepat?",
+        "Pelajari beberapa kata setiap hari dan uji dirimu, jangan hanya membaca ulang. Aplikasi Vocab Swiper menampilkan kata bahasa Inggris di video pendek dengan teks yang bisa diketuk, lalu memunculkannya lagi sebagai flashcard tepat sebelum kamu lupa."
+      ]
+    ],
+    "cta_h": "Pelajari kata-kata ini dengan Vocab Swiper",
+    "cta_p": "Tonton video pendek berbahasa Inggris, ketuk kata yang belum kamu tahu, dan geser flashcard untuk menyimpannya. Gratis di iPhone dan Android.",
+    "more_h": "Latihan bahasa Inggris gratis lainnya",
+    "lessons": "Pelajaran bahasa Inggris: kata, phrasal verb, dan idiom",
+    "home_link": "",
+    "credit": "Kata, cara baca, dan level: deck bahasa Inggris Vocab Swiper. Urutan: seberapa sering tiap kata diucapkan di subtitle film dan serial TV."
+  },
+  "en_lessons": {
+    "crumbs": [
+      "Beranda",
+      "Inggris"
+    ],
+    "hub_title": "Pelajaran bahasa Inggris gratis: kata, frasa, kesalahan umum",
+    "hub_desc": "Daftar singkat bahasa Inggris untuk penutur bahasa Indonesia: kata untuk kerja dan bepergian, phrasal verbs, idiom, dan kesalahan umum.",
+    "hub_h1": "Bahasa Inggris untuk penutur bahasa Indonesia",
+    "hub_lede": "Daftar singkat, setiap kata dengan contoh kalimat bahasa Inggris. Ketuk ikon speaker untuk mendengarnya.",
+    "hear": "Dengarkan",
+    "mean": "Arti dalam bahasa Inggris sederhana:",
+    "wrong": "Salah",
+    "right": "Benar",
+    "cta_h": "Belajar bahasa Inggris dengan video asli",
+    "cta_p": "Ketuk kata yang belum kamu tahu dan lihat artinya dalam bahasa Indonesia. Setiap kata yang kamu simpan akan muncul lagi sebagai flashcard. Gratis, tanpa iklan, dan tanpa akun.",
+    "more": "Daftar bahasa Inggris lainnya",
+    "all": "Semua daftar bahasa Inggris →",
+    "test": [
+      "Tes kosakata bahasa Inggris",
+      "cek levelmu (A1 sampai C2) dan berapa banyak kata yang kamu tahu. 36 pertanyaan, sekitar 4 menit."
+    ],
+    "lessons": {
+      "job-interview-en": [
+        "kata-bahasa-inggris-wawancara-kerja",
+        "8 kata bahasa Inggris untuk wawancara kerja",
+        "Kata bahasa Inggris yang akan kamu dengar di wawancara kerja, seperti hire, skills, dan salary, masing-masing dengan contoh kalimat.",
+        "Pelajari ini sebelum masuk ruangan. Setiap kata dilengkapi arti dan contoh kalimat."
+      ],
+      "phrasal-verbs-daily-en": [
+        "phrasal-verbs-sehari-hari",
+        "8 phrasal verbs yang kamu dengar setiap hari",
+        "Wake up, give up, find out, hang out: phrasal verbs bahasa Inggris yang paling umum, dengan arti dan contoh kalimat.",
+        "Satu kata kerja ditambah kata kecil menghasilkan arti baru. Ini muncul di setiap percakapan."
+      ],
+      "airport-en": [
+        "bahasa-inggris-di-bandara",
+        "8 kata bahasa Inggris untuk di bandara",
+        "Check in, boarding pass, gate, delay: bahasa Inggris yang kamu butuhkan di bandara, dengan contoh kalimat.",
+        "Dari check-in sampai gerbang keberangkatan. Setiap kata dilengkapi kalimat yang bisa kamu pakai saat bepergian."
+      ],
+      "ordering-food-en": [
+        "memesan-makanan-bahasa-inggris",
+        "8 frasa bahasa Inggris untuk memesan makanan",
+        "A table for two, menu, the bill: frasa bahasa Inggris untuk memesan makanan di restoran, dengan contoh.",
+        "Dari saat tiba sampai membayar tagihan. Frasa pendek yang bisa kamu pakai di restoran hari ini."
+      ],
+      "idioms-1-en": [
+        "idiom-bahasa-inggris",
+        "8 idiom bahasa Inggris dan artinya",
+        "A piece of cake, break the ice, dan idiom bahasa Inggris lainnya, dengan arti dan contoh kalimat.",
+        "Ungkapan yang selalu dipakai penutur asli. Jika diterjemahkan kata demi kata, artinya tidak masuk akal."
+      ],
+      "uk-vs-us-en": [
+        "inggris-britania-vs-amerika",
+        "8 kata yang beda di Inggris Britania dan Amerika",
+        "Flat atau apartment, lift atau elevator: kata yang berbeda di bahasa Inggris Britania dan Amerika, dengan contoh.",
+        "Benda yang sama dengan dua nama. Lihat mana yang dipakai di Inggris dan mana di Amerika."
+      ],
+      "say-or-tell-en": [
+        "say-atau-tell",
+        "Say atau tell? 6 kesalahan yang perlu dihentikan",
+        "Kapan memakai say dan kapan memakai tell dalam bahasa Inggris: 6 kesalahan umum, masing-masing dengan kalimat yang benar.",
+        "Dalam bahasa Indonesia, “bilang” atau “mengatakan” bisa dipakai untuk keduanya. Bahasa Inggris memakai say dan tell dengan cara berbeda. Aturannya muat dalam satu baris."
+      ],
+      "since-for-ago-en": [
+        "since-for-ago",
+        "Since, for, atau ago? 6 kesalahan yang perlu diperbaiki",
+        "Cara memakai since, for, dan ago dalam bahasa Inggris: 6 kesalahan umum, masing-masing dengan kalimat yang benar.",
+        "Tiga kata ini sering tertukar. Masing-masing punya aturan sendiri, dan aturannya mudah diingat."
+      ]
+    }
+  }
+}

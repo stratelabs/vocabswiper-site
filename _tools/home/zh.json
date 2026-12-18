@@ -1,0 +1,813 @@
+{
+ "k": "zh",
+ "code": "zh-Hans",
+ "path": "zh/",
+ "dir": "ltr",
+ "endonym": "简体中文",
+ "store_tag": "zh",
+ "own_clip": "",
+ "english": "英语",
+ "caption_en": true,
+ "text": [
+  [
+   "<title>Vocab Swiper: Learn Languages with Short Videos &amp; Flashcards</title>",
+   "<title>Vocab Swiper：用真实视频学英语</title>"
+  ],
+  [
+   "Scroll short videos in the language you're learning, tap any word in the captions to see what it means, then swipe flashcards to remember it. 56 languages. Free on iPhone and Android.",
+   "用真实视频学英语。点一下你不认识的单词，就能看到它的中文意思，再存成单词卡。iPhone 和 Android 免费使用。"
+  ],
+  [
+   "Vocab Swiper: Learn a language by watching videos",
+   "Vocab Swiper：用真实视频学英语"
+  ],
+  [
+   "Short videos in the language you're learning, captions you can tap word by word, and flashcards that make it stick.",
+   "英语短视频，可以逐词点击的字幕，还有帮你把单词记牢的单词卡。"
+  ],
+  [
+   "<nav aria-label=\"Main\">",
+   "<nav aria-label=\"主导航\">"
+  ],
+  [
+   ">Features</a>",
+   ">功能</a>"
+  ],
+  [
+   "<a href=\"#pro\">Free vs Pro</a>",
+   "<a href=\"#pro\">免费版和 Pro</a>"
+  ],
+  [
+   "<a href=\"#languages\">Languages</a>",
+   "<a href=\"#languages\">语言</a>"
+  ],
+  [
+   "<a href=\"#faq\">FAQ</a>",
+   "<a href=\"#faq\">常见问题</a>"
+  ],
+  [
+   ">Get the app</a>",
+   ">下载 App</a>"
+  ],
+  [
+   "<h1>Learn a language by watching videos</h1>",
+   "<h1>用真实视频学英语</h1>"
+  ],
+  [
+   "Real short videos in the language you're learning. Tap any word to see what it means.",
+   "点一下你不认识的单词，就能看到它的中文意思。"
+  ],
+  [
+   "aria-label=\"Download on the App Store\"",
+   "aria-label=\"在 App Store 下载\""
+  ],
+  [
+   "<small>DOWNLOAD ON THE</small>",
+   "<small>下载于</small>"
+  ],
+  [
+   "aria-label=\"Get it on Google Play\"",
+   "aria-label=\"下载应用，请到 Google Play\""
+  ],
+  [
+   "<small>GET IT ON</small>",
+   "<small>下载应用，请到</small>"
+  ],
+  [
+   "Free · 56 languages · No account needed",
+   "免费 · 无广告 · 无需注册账号"
+  ],
+  [
+   "aria-label=\"Demo: a video with captions you can tap\"",
+   "aria-label=\"演示：带有可点击字幕的视频\""
+  ],
+  [
+   "aria-label=\"Sound\"",
+   "aria-label=\"声音\""
+  ],
+  [
+   "<span id=\"pill-name\">Spanish</span>",
+   "<span id=\"pill-name\">英语</span>"
+  ],
+  [
+   "<button type=\"button\" id=\"wc-add\">Add</button>",
+   "<button type=\"button\" id=\"wc-add\">保存</button>"
+  ],
+  [
+   "A real video from the feed. Tap any word.",
+   "来自视频流的真实视频。点一下任何单词试试。"
+  ],
+  [
+   "<p class=\"credit\">Video by ",
+   "<p class=\"credit\">视频来自 "
+  ],
+  [
+   "</a> on YouTube</p>",
+   "</a>（YouTube）</p>"
+  ],
+  [
+   "The video feed",
+   "视频流"
+  ],
+  [
+   "<h2>Short videos in the language you're learning</h2>",
+   "<h2>你正在学的语言的短视频</h2>"
+  ],
+  [
+   "Real people talking at real speed",
+   "真人以真实语速说话"
+  ],
+  [
+   "Every video checked to be in your language",
+   "每个视频都经过检查，确保是你选的语言"
+  ],
+  [
+   "New videos daily in 30+ languages",
+   "30多种语言每天都有新视频"
+  ],
+  [
+   "aria-label=\"Languages with a video feed\"",
+   "aria-label=\"有视频流的语言\""
+  ],
+  [
+   "aria-label=\"Example captions: an English sentence with a word looked up\"",
+   "aria-label=\"字幕示例：一句英语，其中一个单词被查了意思\""
+  ],
+  [
+   "<b>baker</b><span>baker</span>",
+   "<b>baker</b><span>面包师</span>"
+  ],
+  [
+   "aria-hidden=\"true\">Add</button>",
+   "aria-hidden=\"true\">保存</button>"
+  ],
+  [
+   "I've been a baker for ten years.",
+   "我做了十年面包师。"
+  ],
+  [
+   "Tappable captions",
+   "可点击的字幕"
+  ],
+  [
+   "Tap any word while you watch",
+   "边看边点任何单词"
+  ],
+  [
+   "Words light up as they're said",
+   "单词在说到时亮起来"
+  ],
+  [
+   "Tap one to pause and see what it means",
+   "点一下就会暂停，并显示意思"
+  ],
+  [
+   "Save it to your flashcards in one tap",
+   "一键存进你的单词卡"
+  ],
+  [
+   "Works for Japanese, Chinese and Korean too",
+   "日语、中文和韩语也可以用"
+  ],
+  [
+   "Vocab swiping",
+   "滑动学单词"
+  ],
+  [
+   "Swipe flashcards so the words stick",
+   "滑动单词卡，把单词记牢"
+  ],
+  [
+   "Swipe right if you knew it, left if you didn't",
+   "认识就右滑，不认识就左滑"
+  ],
+  [
+   "Spaced repetition brings each word back just in time",
+   "间隔重复会在恰当的时候把每个单词再推给你"
+  ],
+  [
+   "Thousands of ready-made words per language",
+   "每种语言都有数千个现成的单词"
+  ],
+  [
+   "More about the flashcard app →",
+   "更多关于单词卡 App 的内容（英文）→"
+  ],
+  [
+   "A quiz question: pick the picture that matches the Spanish word rey",
+   "一道测验题：选出和西班牙语单词 rey 对应的图片"
+  ],
+  [
+   "A Spanish flashcard for copa with its meaning and an example sentence",
+   "一张西班牙语单词 copa 的单词卡，有意思和例句"
+  ],
+  [
+   "The dictionary: every word in the language, lighting up as you learn it",
+   "词典：这门语言的每个单词，学会一个就亮一个"
+  ],
+  [
+   "<h3>Graded decks</h3><p>Levelled to JLPT, CEFR and HSK.</p>",
+   "<h3>分级词库</h3><p>按 JLPT、CEFR 和 HSK 分级。</p>"
+  ],
+  [
+   "<h3>Hear every word</h3><p>Audio for words and sentences.</p>",
+   "<h3>每个单词都能听</h3><p>单词和句子都有音频。</p>"
+  ],
+  [
+   "<h3>Spell it, type it, say it</h3><p>Harder practice as a word sticks.</p>",
+   "<h3>拼写、输入、开口说</h3><p>单词越熟，练习越难。</p>"
+  ],
+  [
+   "<h3>Read it in context</h3><p>Stories and sentences at your level.</p>",
+   "<h3>在语境中阅读</h3><p>适合你水平的故事和句子。</p>"
+  ],
+  [
+   "<h3>Add your own words</h3><p>From a video, a lesson or a menu.</p>",
+   "<h3>添加你自己的单词</h3><p>来自视频、课堂或菜单。</p>"
+  ],
+  [
+   "<h3>Lock screen widget</h3><p>A new word through the day.</p>",
+   "<h3>锁屏小组件</h3><p>一整天都有新单词。</p>"
+  ],
+  [
+   "A chat with Kito the fox in Spanish, with a correction under the learner's message",
+   "与小狐狸 Kito 的西班牙语聊天，学习者的消息下方有纠错"
+  ],
+  [
+   "Meet Kito",
+   "认识 Kito"
+  ],
+  [
+   "Practise talking with Kito the fox",
+   "和小狐狸 Kito 练口语"
+  ],
+  [
+   "Chat or call in the language you're learning",
+   "用你正在学的语言聊天或通话"
+  ],
+  [
+   "He fixes your mistakes as you go",
+   "他会随时纠正你的错误"
+  ],
+  [
+   "Roleplays: order a coffee, check in at the airport",
+   "角色扮演：点一杯咖啡，在机场办理登机"
+  ],
+  [
+   "Tap any message to see what it means",
+   "点任何一条消息就能看到意思"
+  ],
+  [
+   "<p class=\"eyebrow\">Free vs Pro</p>",
+   "<p class=\"eyebrow\">免费版和 Pro</p>"
+  ],
+  [
+   "Free gets you a long way",
+   "免费版已经能走很远"
+  ],
+  [
+   "<h3>Free<small>No account needed</small></h3>",
+   "<h3>免费<small>无需注册账号</small></h3>"
+  ],
+  [
+   "Every deck in all 56 languages",
+   "全部56种语言的所有词库"
+  ],
+  [
+   "<li><div>100 flashcards a day</div></li>",
+   "<li><div>每天100张单词卡</div></li>"
+  ],
+  [
+   "Spaced repetition, streaks and quizzes",
+   "间隔重复、连续打卡和测验"
+  ],
+  [
+   "<li><div>Your own words</div></li>",
+   "<li><div>你自己的单词</div></li>"
+  ],
+  [
+   "<small>For when you're hooked</small>",
+   "<small>学上瘾了再升级</small>"
+  ],
+  [
+   "<li><div>Unlimited swiping</div></li>",
+   "<li><div>不限量滑动</div></li>"
+  ],
+  [
+   "<li><div>Natural-sounding voices</div></li>",
+   "<li><div>听起来很自然的语音</div></li>"
+  ],
+  [
+   "Any word in three real sentences",
+   "任何单词配三个真实例句"
+  ],
+  [
+   "Custom decks on any topic",
+   "任何主题的自定义词库"
+  ],
+  [
+   "<p class=\"eyebrow\">56 languages</p>",
+   "<p class=\"eyebrow\">56种语言</p>"
+  ],
+  [
+   "<h2>Pick yours</h2>",
+   "<h2>选一个你想学的</h2>"
+  ],
+  [
+   "All 56 languages and word lists",
+   "全部56种语言和单词表（英文）"
+  ],
+  [
+   "How the flashcards work",
+   "单词卡怎么用（英文）"
+  ],
+  [
+   "Vocab Swiper vs Quizlet",
+   "Vocab Swiper 和 Quizlet 的对比（英文）"
+  ],
+  [
+   "<li><a href=\"privacy/\">Privacy</a></li>",
+   "<li><a href=\"privacy/\">隐私（英文）</a></li>"
+  ],
+  [
+   "<h2>Questions</h2>",
+   "<h2>常见问题</h2>"
+  ],
+  [
+   "alt=\"Vocab Swiper app icon\"",
+   "alt=\"Vocab Swiper App 图标\""
+  ],
+  [
+   "Learn your first word in a minute",
+   "一分钟学会你的第一个单词"
+  ],
+  [
+   "<p>Free on iPhone and Android.</p>",
+   "<p>iPhone 和 Android 免费使用。</p>"
+  ],
+  [
+   "Free to download · Pro unlocks premium voices and more",
+   "免费下载 · Pro 解锁高级语音等更多功能"
+  ],
+  [
+   "aria-label=\"Languages\"><b>Learn a language</b>",
+   "aria-label=\"语言\"><b>学一门语言</b>"
+  ],
+  [
+   "<a href=\"flashcards/\">Flashcard app</a>",
+   "<a href=\"flashcards/\">单词卡 App</a>"
+  ],
+  [
+   "<a href=\"learn/\">Languages</a>",
+   "<a href=\"learn/\">语言</a>"
+  ],
+  [
+   "<a href=\"privacy/\">Privacy</a> &nbsp;",
+   "<a href=\"privacy/\">隐私</a> &nbsp;"
+  ],
+  [
+   "<a href=\"terms/\">Terms</a>",
+   "<a href=\"terms/\">条款</a>"
+  ],
+  [
+   "<a href=\"support/\">Support</a>",
+   "<a href=\"support/\">支持</a>"
+  ],
+  [
+   "<a href=\"affiliates/\">Earn with us</a>",
+   "<a href=\"affiliates/\">和我们一起赚钱</a>"
+  ],
+  [
+   "inDeck ? 'In deck' : 'Add'",
+   "inDeck ? '已在词库' : '保存'"
+  ],
+  [
+   "textContent = 'Saved'",
+   "textContent = '已保存'"
+  ]
+ ],
+ "faq": [
+  [
+   "可以用 Vocab Swiper 学英语吗？",
+   "可以。视频流里有英语母语者拍的短视频和长视频。点字幕里的任何单词，就能看到中文意思、听发音并保存。保存的单词会变成单词卡，从 A1 到 C2 各个级别都有。"
+  ],
+  [
+   "真的能靠看短视频学语言吗？",
+   "短视频能让你在正常语速下练听力，听到人们日常真正会用的词。Vocab Swiper 加上了可以逐词点击的字幕，你保存的每个单词都会变成单词卡，反复出现，直到你记住。"
+  ],
+  [
+   "可点击的字幕是怎么用的？",
+   "字幕显示在每个视频的下方：每个单词在说到时亮起，译文显示在它下面。点一个单词，视频会暂停并显示它的意思。再点一下，它就加入你的词库。"
+  ],
+  [
+   "我可以学哪些语言？",
+   "单词卡词库涵盖五十六种语言，包括英语、日语、韩语、中文、西班牙语、法语、德语、意大利语、俄语、阿拉伯语和印地语。视频流涵盖其中三十多种。<a href=\"learn/\">查看所有语言和单词（英文）→</a>"
+  ],
+  [
+   "Vocab Swiper 免费吗？",
+   "免费。iPhone 和 Android 上都可以免费下载，所有词库、间隔重复、连续打卡和测验都不收费。免费版每天可以学100张单词卡。可选的 Pro 订阅会解锁不限量的单词卡、听起来很自然的语音、例句和不限量的 AI 阅读，以及按主题定制的词库。"
+  ],
+  [
+   "它和其他语言 App 有什么不同？",
+   "Vocab Swiper 从母语者拍的视频出发，再用 FSRS 间隔重复的单词卡帮你把单词记住。之前用的是单词卡 App？<a href=\"compare/quizlet-alternative/\">查看和 Quizlet 的对比（英文）→</a>"
+  ],
+  [
+   "可以离线使用吗？",
+   "单词卡词库和你的复习记录都存在手机上，所以在飞机上也能学。视频、AI 例句和高级语音需要联网。"
+  ]
+ ],
+ "ld_desc": "一款用真实视频学英语的 App：点一下你不认识的单词，就能看到它的中文意思，再用滑动单词卡和 FSRS 间隔重复把它记住。还可以学其他55种语言。",
+ "names": {
+  "Albanian": "阿尔巴尼亚语",
+  "Amharic": "阿姆哈拉语",
+  "Arabic": "阿拉伯语",
+  "Armenian": "亚美尼亚语",
+  "Bengali": "孟加拉语",
+  "Bulgarian": "保加利亚语",
+  "Chinese": "中文",
+  "Croatian": "克罗地亚语",
+  "Czech": "捷克语",
+  "Danish": "丹麦语",
+  "Dutch": "荷兰语",
+  "Estonian": "爱沙尼亚语",
+  "Filipino": "菲律宾语",
+  "Finnish": "芬兰语",
+  "French": "法语",
+  "Georgian": "格鲁吉亚语",
+  "German": "德语",
+  "Greek": "希腊语",
+  "Gujarati": "古吉拉特语",
+  "Hebrew": "希伯来语",
+  "Hindi": "印地语",
+  "Hungarian": "匈牙利语",
+  "Icelandic": "冰岛语",
+  "Indonesian": "印度尼西亚语",
+  "Irish": "爱尔兰语",
+  "Italian": "意大利语",
+  "Japanese": "日语",
+  "Korean": "韩语",
+  "Latvian": "拉脱维亚语",
+  "Lithuanian": "立陶宛语",
+  "Malay": "马来语",
+  "Marathi": "马拉地语",
+  "Māori": "毛利语",
+  "Norwegian": "挪威语",
+  "Persian": "波斯语",
+  "Polish": "波兰语",
+  "Portuguese": "葡萄牙语",
+  "Punjabi": "旁遮普语",
+  "Romanian": "罗马尼亚语",
+  "Russian": "俄语",
+  "Samoan": "萨摩亚语",
+  "Serbian": "塞尔维亚语",
+  "Slovak": "斯洛伐克语",
+  "Slovenian": "斯洛文尼亚语",
+  "Spanish": "西班牙语",
+  "Swahili": "斯瓦希里语",
+  "Swedish": "瑞典语",
+  "Tamil": "泰米尔语",
+  "Thai": "泰语",
+  "Turkish": "土耳其语",
+  "Ukrainian": "乌克兰语",
+  "Urdu": "乌尔都语",
+  "Vietnamese": "越南语",
+  "Welsh": "威尔士语",
+  "Yoruba": "约鲁巴语",
+  "Zulu": "祖鲁语"
+ },
+ "en_lines": [
+  {
+   "tr": "早餐我拿了一杯卡布奇诺和一个意式牛角包。",
+   "w": [
+    [
+     "For",
+     "作为"
+    ],
+    [
+     "breakfast,*",
+     "早餐"
+    ],
+    [
+     "I",
+     "我"
+    ],
+    [
+     "grabbed",
+     "拿了"
+    ],
+    [
+     "a",
+     "一个"
+    ],
+    [
+     "cappuccino",
+     "卡布奇诺"
+    ],
+    [
+     "and*",
+     "和"
+    ],
+    [
+     "a",
+     "一个"
+    ],
+    [
+     "cornetto.",
+     "意式牛角包"
+    ]
+   ]
+  },
+  {
+   "tr": "然后我路过这棵橙子树，就摘了一个，",
+   "w": [
+    [
+     "Then",
+     "然后"
+    ],
+    [
+     "I",
+     "我"
+    ],
+    [
+     "passed",
+     "路过"
+    ],
+    [
+     "by",
+     "经过"
+    ],
+    [
+     "this*",
+     "这棵"
+    ],
+    [
+     "orange*",
+     "橙子"
+    ],
+    [
+     "tree,*",
+     "树"
+    ],
+    [
+     "so",
+     "所以"
+    ],
+    [
+     "I",
+     "我"
+    ],
+    [
+     "picked",
+     "摘了"
+    ],
+    [
+     "one,",
+     "一个"
+    ]
+   ]
+  },
+  {
+   "tr": "但它里面看起来有点怪，",
+   "w": [
+    [
+     "but*",
+     "但是"
+    ],
+    [
+     "it",
+     "它（指橙子）"
+    ],
+    [
+     "looked",
+     "看起来"
+    ],
+    [
+     "a",
+     "一"
+    ],
+    [
+     "little",
+     "有点"
+    ],
+    [
+     "weird",
+     "怪"
+    ],
+    [
+     "on",
+     "在……上"
+    ],
+    [
+     "the",
+     "这（冠词）"
+    ],
+    [
+     "inside,",
+     "里面"
+    ]
+   ]
+  },
+  {
+   "tr": "所以我继续往前走，找到了这个能买到鲜榨石榴汁的地方，",
+   "w": [
+    [
+     "so",
+     "所以"
+    ],
+    [
+     "I",
+     "我"
+    ],
+    [
+     "kept",
+     "一直"
+    ],
+    [
+     "walking*",
+     "走"
+    ],
+    [
+     "and",
+     "并"
+    ],
+    [
+     "found*",
+     "找到了"
+    ],
+    [
+     "this",
+     "这个"
+    ],
+    [
+     "place*",
+     "地方"
+    ],
+    [
+     "to",
+     "来"
+    ],
+    [
+     "get",
+     "买"
+    ],
+    [
+     "fresh*",
+     "新鲜的"
+    ],
+    [
+     "pomegranate",
+     "石榴"
+    ],
+    [
+     "juice,*",
+     "汁"
+    ]
+   ]
+  }
+ ],
+ "lines": {
+  "I want you to tell me three sources of energy.": "我想让你告诉我三种能源。",
+  "Three sources of energy. Uh, you got me there.": "三种能源。呃，你把我问住了。",
+  "And what's that, so fast?": "那是什么，这么快？",
+  "Tell me three sources of energy.": "告诉我三种能源。",
+  "Five of the newest street food picks in Kawagoe.": "川越最新的五家街头美食推荐。",
+  "First, a place that only just opened": "首先，是一家刚开业的店",
+  "with crêpes that are a hit all over Japan.": "有在整个日本都很火的可丽饼。",
+  "\"Crêpe and Espresso and\".": "\"Crêpe and Espresso and\".",
+  "The one you can only get in Kawagoe…": "只有在川越才能吃到的那一款……",
+  "And at home, my parents speak English to each other.": "在家里，我父母之间说英语。",
+  "We speak French between brothers and sisters.": "我们兄弟姐妹之间说法语。",
+  "We speak Swedish to my mum.": "我们和妈妈说瑞典语。",
+  "We don't speak to my dad.": "我们不和爸爸说话。",
+  "What nagging do you hate hearing at Chuseok?": "你最讨厌在秋夕听到什么唠叨？",
+  "Are you dating? When will you get a boyfriend?": "你有对象吗？什么时候找男朋友？",
+  "Got a girlfriend yet?": "有女朋友了吗？",
+  "When are you going to date?": "你什么时候谈恋爱？",
+  "As you can see, people here are so hot": "你看，这里的人热得不行",
+  "that they've started speaking \"sweaty German\".": "已经开始说“出汗德语”了。",
+  "What else do you call a heatwave?": "热浪还可以叫什么？",
+  "No idea.": "不知道。"
+ },
+ "mean": {
+  "I": "我",
+  "I want": "我想",
+  "that": "让（你）",
+  "you": "你",
+  "me": "我",
+  "tell (after \"quiero que\")": "告诉（接在 quiero que 后）",
+  "three": "三",
+  "sources": "来源",
+  "of": "的",
+  "energy": "能源",
+  "uh": "呃",
+  "me, myself": "我（自己）",
+  "I got burned": "我栽了",
+  "there": "那里",
+  "and": "和",
+  "what": "什么",
+  "is": "是",
+  "so": "这么",
+  "fast": "快",
+  "tell me": "告诉我",
+  "Kawagoe, a town near Tokyo": "川越，东京附近的城市",
+  "newest": "最新",
+  "eating as you walk around": "边走边吃",
+  "recommended": "推荐",
+  "five picks": "五个推荐",
+  "first of all": "首先",
+  "recently": "最近",
+  "opened": "开业",
+  "only just (casual)": "刚刚（口语）",
+  "all over Japan": "全日本",
+  "hugely popular": "超级火",
+  "crêpes": "可丽饼",
+  "can eat": "可以吃到",
+  "crêpe and": "可丽饼和",
+  "espresso and": "浓缩咖啡和",
+  "in Kawagoe": "在川越",
+  "only (with a negative)": "只有（和否定连用）",
+  "can't eat": "吃不到",
+  "the one that": "那个……的",
+  "my": "我的",
+  "parents": "父母",
+  "at home": "在家",
+  "they": "他们",
+  "speak": "说",
+  "English": "英语",
+  "between": "之间",
+  "them": "他们",
+  "us": "我们",
+  "we (everyday)": "我们（日常）",
+  "French": "法语",
+  "brothers": "兄弟",
+  "sisters": "姐妹",
+  "Swedish": "瑞典语",
+  "to": "对，和",
+  "mother": "妈妈",
+  "not": "不",
+  "father": "爸爸",
+  "Chuseok, the harvest holiday": "秋夕，韩国的丰收节",
+  "at the time of": "在……的时候",
+  "hearing": "听到",
+  "hated, unwanted": "讨厌的",
+  "nagging": "唠叨",
+  "if there is": "有没有",
+  "are you dating?": "你在谈恋爱吗",
+  "boyfriend": "男朋友",
+  "when": "什么时候",
+  "will you make": "你什么时候交",
+  "girlfriend": "女朋友",
+  "got one?": "有了吗",
+  "dating": "谈恋爱",
+  "will you do": "你什么时候谈",
+  "as": "正如",
+  "you (formal)": "您",
+  "see": "看到",
+  "the": "这些",
+  "people": "人们",
+  "here": "这里",
+  "hot": "热",
+  "start": "开始",
+  "a pun: schwitzen (to sweat) + Swiss German": "双关语：schwitzen（出汗）+ 瑞士德语",
+  "how": "怎么",
+  "calls": "叫",
+  "one, you": "人们（泛指）",
+  "a": "一个",
+  "heatwave": "热浪",
+  "else": "还",
+  "no": "没有",
+  "idea": "主意"
+ },
+ "mean_at": [
+  [
+   "eso",
+   "that",
+   "那"
+  ],
+  [
+   "ist",
+   "is",
+   "是"
+  ],
+  [
+   "parlent",
+   "speak",
+   "说"
+  ],
+  [
+   "ma",
+   "my",
+   "我的"
+  ],
+  [
+   "mon",
+   "my",
+   "我的"
+  ],
+  [
+   "zu",
+   "to",
+   "对"
+  ]
+ ]
+}

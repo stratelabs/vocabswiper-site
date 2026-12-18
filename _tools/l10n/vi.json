@@ -1,0 +1,120 @@
+{
+ "deck": "vi",
+ "code": "vi",
+ "dir": "ltr",
+ "folder": "vi",
+ "hub": "",
+ "home": false,
+ "store_tag": "vi",
+ "ui": {
+  "get": "Tải ứng dụng",
+  "badge": [
+   [
+    "Download on the App Store",
+    "Tải về từ App Store"
+   ],
+   [
+    "DOWNLOAD ON THE",
+    "TẢI VỀ TỪ"
+   ],
+   [
+    "Get it on Google Play",
+    "Tải trên Google Play"
+   ],
+   [
+    "GET IT ON",
+    "TẢI TRÊN"
+   ]
+  ],
+  "foot": [
+   [
+    "Flashcard app",
+    "Ứng dụng flashcard"
+   ],
+   [
+    "Languages",
+    "Ngôn ngữ"
+   ],
+   [
+    "Privacy",
+    "Quyền riêng tư"
+   ],
+   [
+    "Support",
+    "Hỗ trợ"
+   ]
+  ]
+ },
+ "common": {
+  "slug": "1000-tu-tieng-anh-thong-dung-nhat",
+  "title": "1000 từ tiếng Anh thông dụng nhất (kèm nghĩa)",
+  "desc": "1000 từ tiếng Anh xuất hiện nhiều nhất trong phim và chương trình TV, xếp theo thứ tự, kèm phiên âm, nghĩa tiếng Việt và trình độ từ A1 đến C2.",
+  "h1": "1000 từ tiếng Anh thông dụng nhất",
+  "lede": "Xếp theo thứ tự xuất hiện trong phim và chương trình TV, mỗi từ có phát âm, nghĩa tiếng Việt và trình độ. Bấm vào loa để nghe.",
+  "home": "Trang chủ",
+  "hub_crumb": "",
+  "crumb": "1000 từ thông dụng nhất",
+  "facts": [
+   [
+    "{p100}%",
+    "số từ được nói trong phim và chương trình TV nằm trong 100 từ đầu tiên của danh sách này."
+   ],
+   [
+    "{p1000}%",
+    "nằm trong 1000 từ này. Học chúng trước, bạn đã theo kịp khá nhiều tiếng Anh hằng ngày."
+   ],
+   [
+    "10.000+",
+    "từ tiếng Anh trong bộ từ vựng của Vocab Swiper, từ A1 đến C2, để học tiếp khi bạn đã biết những từ này."
+   ]
+  ],
+  "hide": "Ẩn nghĩa và tự kiểm tra",
+  "tap": "Khi nghĩa đang bị ẩn, bấm vào một từ để kiểm tra.",
+  "jump": "Chuyển đến",
+  "col_word": "Từ",
+  "col_ipa": "Phát âm",
+  "col_mean": "Nghĩa tiếng Việt",
+  "col_level": "Trình độ",
+  "hear": "Nghe",
+  "how_h": "Cách học những từ này",
+  "how": [
+   [
+    "Học theo thứ tự",
+    "Danh sách bắt đầu bằng những từ bạn nghe nhiều nhất. 100 từ đầu tiên chiếm khoảng {p100}% mọi thứ người ta nói, nên có hiệu quả nhanh nhất."
+   ],
+   [
+    "Tự kiểm tra trước khi xem",
+    "Ẩn nghĩa đi, đọc từng từ và nói nghĩa của nó trước khi kiểm tra. Nhớ lại một từ từ trí nhớ giúp từ đó đọng lại tốt hơn nhiều so với đọc lại."
+   ],
+   [
+    "Nghe trong câu thật",
+    "Một từ bạn đã nghe trong câu thật sẽ dễ nhớ hơn. Video ngắn có phụ đề cho bạn gặp mỗi từ nhiều lần, trong ngữ cảnh."
+   ]
+  ],
+  "faq_h": "Câu hỏi thường gặp",
+  "faq": [
+   [
+    "Những từ tiếng Anh thông dụng nhất là gì?",
+    "Đó là những từ ngắn, dùng hằng ngày: you, the, to, it, and, of, is, in. Danh sách này xếp chúng theo thứ tự người ta nói trong phim và chương trình TV, nên phản ánh tiếng Anh nói."
+   ],
+   [
+    "Tôi cần biết bao nhiêu từ tiếng Anh?",
+    "1000 từ đầu tiên trong danh sách này chiếm khoảng {p1000}% số từ được nói trong phim và chương trình TV. Để theo kịp phần lớn các cuộc trò chuyện, bạn cần vài nghìn từ. Các nhà nghiên cứu cho rằng cần 6.000 đến 7.000 họ từ để hiểu phim và hội thoại (Nation, 2006)."
+   ],
+   [
+    "Danh sách này được làm như thế nào?",
+    "Các từ lấy từ bộ từ vựng tiếng Anh của Vocab Swiper, cũng là hơn 10.000 từ mà ứng dụng dạy. Thứ tự dựa trên tần suất mỗi từ xuất hiện trong phụ đề phim và chương trình TV. Cụm từ có dấu gạch nối, tên riêng và nhãn âm thanh như [laughter] đã được bỏ ra."
+   ],
+   [
+    "Làm sao để học nhanh những từ này?",
+    "Mỗi ngày học vài từ và tự kiểm tra thay vì đọc lại. Ứng dụng Vocab Swiper cho bạn xem từ tiếng Anh trong video ngắn có phụ đề bấm được, rồi đưa từ đó trở lại dưới dạng flashcard ngay trước khi bạn quên."
+   ]
+  ],
+  "cta_h": "Học những từ này với Vocab Swiper",
+  "cta_p": "Xem video ngắn bằng tiếng Anh, bấm vào từ bạn chưa biết và vuốt flashcard để nhớ. Miễn phí trên iPhone và Android.",
+  "more_h": "Thêm bài luyện tiếng Anh miễn phí",
+  "lessons": "",
+  "home_link": "",
+  "credit": "Từ, phát âm và trình độ: bộ từ vựng tiếng Anh của Vocab Swiper. Thứ tự: tần suất mỗi từ xuất hiện trong phụ đề phim và chương trình TV."
+ }
+}

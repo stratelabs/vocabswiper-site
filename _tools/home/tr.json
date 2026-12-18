@@ -1,0 +1,814 @@
+{
+ "k": "tr",
+ "code": "tr",
+ "path": "tr/",
+ "dir": "ltr",
+ "endonym": "Türkçe",
+ "store_tag": "tr",
+ "own_clip": "",
+ "english": "İngilizce",
+ "caption_en": true,
+ "hub_label": "İngilizce listeleri: kelimeler, phrasal verb'ler ve sık yapılan hatalar",
+ "text": [
+  [
+   "<title>Vocab Swiper: Learn Languages with Short Videos &amp; Flashcards</title>",
+   "<title>Vocab Swiper: gerçek videolarla İngilizce öğren</title>"
+  ],
+  [
+   "Scroll short videos in the language you're learning, tap any word in the captions to see what it means, then swipe flashcards to remember it. 56 languages. Free on iPhone and Android.",
+   "Gerçek videolarla İngilizce öğren. Bilmediğin kelimeye dokun, Türkçe anlamını gör ve kelime kartı olarak kaydet. iPhone ve Android için ücretsiz."
+  ],
+  [
+   "Vocab Swiper: Learn a language by watching videos",
+   "Vocab Swiper: gerçek videolarla İngilizce öğren"
+  ],
+  [
+   "Short videos in the language you're learning, captions you can tap word by word, and flashcards that make it stick.",
+   "İngilizce kısa videolar, kelime kelime dokunabildiğin altyazılar ve kelimeleri akılda tutan kelime kartları."
+  ],
+  [
+   "<nav aria-label=\"Main\">",
+   "<nav aria-label=\"Ana menü\">"
+  ],
+  [
+   ">Features</a>",
+   ">Özellikler</a>"
+  ],
+  [
+   "<a href=\"#pro\">Free vs Pro</a>",
+   "<a href=\"#pro\">Ücretsiz ve Pro</a>"
+  ],
+  [
+   "<a href=\"#languages\">Languages</a>",
+   "<a href=\"#languages\">Diller</a>"
+  ],
+  [
+   "<a href=\"#faq\">FAQ</a>",
+   "<a href=\"#faq\">SSS</a>"
+  ],
+  [
+   ">Get the app</a>",
+   ">Uygulamayı indir</a>"
+  ],
+  [
+   "<h1>Learn a language by watching videos</h1>",
+   "<h1>Gerçek videolarla İngilizce öğren</h1>"
+  ],
+  [
+   "Real short videos in the language you're learning. Tap any word to see what it means.",
+   "Bilmediğin kelimeye dokun ve Türkçe anlamını gör."
+  ],
+  [
+   "aria-label=\"Download on the App Store\"",
+   "aria-label=\"App Store'dan İndirin\""
+  ],
+  [
+   "<small>DOWNLOAD ON THE</small>",
+   "<small>iPhone için</small>"
+  ],
+  [
+   "aria-label=\"Get it on Google Play\"",
+   "aria-label=\"Google Play'den Alın\""
+  ],
+  [
+   "<small>GET IT ON</small>",
+   "<small>Android için</small>"
+  ],
+  [
+   "Free · 56 languages · No account needed",
+   "Ücretsiz · Reklamsız · Üyelik yok"
+  ],
+  [
+   "aria-label=\"Demo: a video with captions you can tap\"",
+   "aria-label=\"Demo: dokunabileceğin altyazılı bir video\""
+  ],
+  [
+   "aria-label=\"Sound\"",
+   "aria-label=\"Ses\""
+  ],
+  [
+   "<span id=\"pill-name\">Spanish</span>",
+   "<span id=\"pill-name\">İngilizce</span>"
+  ],
+  [
+   "<button type=\"button\" id=\"wc-add\">Add</button>",
+   "<button type=\"button\" id=\"wc-add\">Kaydet</button>"
+  ],
+  [
+   "A real video from the feed. Tap any word.",
+   "Akıştan gerçek bir video. İstediğin kelimeye dokun."
+  ],
+  [
+   "<p class=\"credit\">Video by ",
+   "<p class=\"credit\">Video: "
+  ],
+  [
+   "</a> on YouTube</p>",
+   "</a>, YouTube</p>"
+  ],
+  [
+   "The video feed",
+   "Video akışı"
+  ],
+  [
+   "<h2>Short videos in the language you're learning</h2>",
+   "<h2>Öğrendiğin dilde kısa videolar</h2>"
+  ],
+  [
+   "Real people talking at real speed",
+   "Gerçek insanlar, gerçek konuşma hızı"
+  ],
+  [
+   "Every video checked to be in your language",
+   "Her videonun seçtiğin dilde olduğu kontrol edilir"
+  ],
+  [
+   "New videos daily in 30+ languages",
+   "30'dan fazla dilde her gün yeni videolar"
+  ],
+  [
+   "aria-label=\"Languages with a video feed\"",
+   "aria-label=\"Video akışı olan diller\""
+  ],
+  [
+   "aria-label=\"Example captions: an English sentence with a word looked up\"",
+   "aria-label=\"Örnek altyazı: bir kelimesi sözlükte aranmış İngilizce bir cümle\""
+  ],
+  [
+   "<b>baker</b><span>baker</span>",
+   "<b>baker</b><span>fırıncı</span>"
+  ],
+  [
+   "aria-hidden=\"true\">Add</button>",
+   "aria-hidden=\"true\">Kaydet</button>"
+  ],
+  [
+   "I've been a baker for ten years.",
+   "On yıldır fırıncıyım."
+  ],
+  [
+   "Tappable captions",
+   "Dokunulabilir altyazılar"
+  ],
+  [
+   "Tap any word while you watch",
+   "İzlerken istediğin kelimeye dokun"
+  ],
+  [
+   "Words light up as they're said",
+   "Kelimeler söylendikçe yanar"
+  ],
+  [
+   "Tap one to pause and see what it means",
+   "Birine dokun, video dursun ve anlamını gör"
+  ],
+  [
+   "Save it to your flashcards in one tap",
+   "Tek dokunuşla kelime kartlarına kaydet"
+  ],
+  [
+   "Works for Japanese, Chinese and Korean too",
+   "Japonca, Çince ve Korece için de çalışır"
+  ],
+  [
+   "Vocab swiping",
+   "Kaydırarak öğrenme"
+  ],
+  [
+   "Swipe flashcards so the words stick",
+   "Kelime kartlarını kaydır, kelimeler aklında kalsın"
+  ],
+  [
+   "Swipe right if you knew it, left if you didn't",
+   "Bildiysen sağa, bilmediysen sola kaydır"
+  ],
+  [
+   "Spaced repetition brings each word back just in time",
+   "Aralıklı tekrar her kelimeyi tam zamanında geri getirir"
+  ],
+  [
+   "Thousands of ready-made words per language",
+   "Her dilde binlerce hazır kelime"
+  ],
+  [
+   "More about the flashcard app →",
+   "Kelime kartı uygulaması hakkında daha fazlası (İngilizce) →"
+  ],
+  [
+   "A quiz question: pick the picture that matches the Spanish word rey",
+   "Bir test sorusu: İspanyolca rey kelimesine uyan resmi seç"
+  ],
+  [
+   "A Spanish flashcard for copa with its meaning and an example sentence",
+   "İspanyolca copa kelimesinin anlamı ve örnek cümlesiyle kelime kartı"
+  ],
+  [
+   "The dictionary: every word in the language, lighting up as you learn it",
+   "Sözlük: dildeki her kelime, öğrendikçe yanar"
+  ],
+  [
+   "<h3>Graded decks</h3><p>Levelled to JLPT, CEFR and HSK.</p>",
+   "<h3>Seviyeli desteler</h3><p>JLPT, CEFR ve HSK seviyelerine göre düzenlenmiş.</p>"
+  ],
+  [
+   "<h3>Hear every word</h3><p>Audio for words and sentences.</p>",
+   "<h3>Her kelimeyi dinle</h3><p>Kelimeler ve cümleler için ses.</p>"
+  ],
+  [
+   "<h3>Spell it, type it, say it</h3><p>Harder practice as a word sticks.</p>",
+   "<h3>Hecele, yaz, söyle</h3><p>Kelime oturdukça alıştırma zorlaşır.</p>"
+  ],
+  [
+   "<h3>Read it in context</h3><p>Stories and sentences at your level.</p>",
+   "<h3>Bağlam içinde oku</h3><p>Seviyene uygun hikâyeler ve cümleler.</p>"
+  ],
+  [
+   "<h3>Add your own words</h3><p>From a video, a lesson or a menu.</p>",
+   "<h3>Kendi kelimelerini ekle</h3><p>Bir videodan, bir dersten ya da bir menüden.</p>"
+  ],
+  [
+   "<h3>Lock screen widget</h3><p>A new word through the day.</p>",
+   "<h3>Kilit ekranı widget'ı</h3><p>Gün boyu yeni bir kelime.</p>"
+  ],
+  [
+   "A chat with Kito the fox in Spanish, with a correction under the learner's message",
+   "Tilki Kito ile İspanyolca bir sohbet, öğrencinin mesajının altında bir düzeltme"
+  ],
+  [
+   "Meet Kito",
+   "Kito ile tanış"
+  ],
+  [
+   "Practise talking with Kito the fox",
+   "Tilki Kito ile konuşma pratiği yap"
+  ],
+  [
+   "Chat or call in the language you're learning",
+   "Öğrendiğin dilde yazışarak ya da arayarak konuş"
+  ],
+  [
+   "He fixes your mistakes as you go",
+   "Hatalarını konuşurken düzeltir"
+  ],
+  [
+   "Roleplays: order a coffee, check in at the airport",
+   "Rol yapma: kahve sipariş etmek, havalimanında check-in yapmak"
+  ],
+  [
+   "Tap any message to see what it means",
+   "Anlamını görmek için herhangi bir mesaja dokun"
+  ],
+  [
+   "<p class=\"eyebrow\">Free vs Pro</p>",
+   "<p class=\"eyebrow\">Ücretsiz ve Pro</p>"
+  ],
+  [
+   "Free gets you a long way",
+   "Ücretsiz sürüm seni çok ileri götürür"
+  ],
+  [
+   "<h3>Free<small>No account needed</small></h3>",
+   "<h3>Ücretsiz<small>Üyelik gerekmez</small></h3>"
+  ],
+  [
+   "Every deck in all 56 languages",
+   "56 dilin tüm desteleri"
+  ],
+  [
+   "<li><div>100 flashcards a day</div></li>",
+   "<li><div>Günde 100 kelime kartı</div></li>"
+  ],
+  [
+   "Spaced repetition, streaks and quizzes",
+   "Aralıklı tekrar, seriler ve testler"
+  ],
+  [
+   "<li><div>Your own words</div></li>",
+   "<li><div>Kendi kelimelerin</div></li>"
+  ],
+  [
+   "<small>For when you're hooked</small>",
+   "<small>Alışınca</small>"
+  ],
+  [
+   "<li><div>Unlimited swiping</div></li>",
+   "<li><div>Sınırsız kaydırma</div></li>"
+  ],
+  [
+   "<li><div>Natural-sounding voices</div></li>",
+   "<li><div>Doğal sesli seslendirmeler</div></li>"
+  ],
+  [
+   "Any word in three real sentences",
+   "Her kelime üç gerçek cümlede"
+  ],
+  [
+   "Custom decks on any topic",
+   "İstediğin konuda özel desteler"
+  ],
+  [
+   "<p class=\"eyebrow\">56 languages</p>",
+   "<p class=\"eyebrow\">56 dil</p>"
+  ],
+  [
+   "<h2>Pick yours</h2>",
+   "<h2>Seninkini seç</h2>"
+  ],
+  [
+   "All 56 languages and word lists",
+   "56 dilin tamamı ve kelime listeleri (İngilizce)"
+  ],
+  [
+   "How the flashcards work",
+   "Kelime kartları nasıl çalışır (İngilizce)"
+  ],
+  [
+   "Vocab Swiper vs Quizlet",
+   "Vocab Swiper ve Quizlet (İngilizce)"
+  ],
+  [
+   "<li><a href=\"privacy/\">Privacy</a></li>",
+   "<li><a href=\"privacy/\">Gizlilik (İngilizce)</a></li>"
+  ],
+  [
+   "<h2>Questions</h2>",
+   "<h2>Sık sorulan sorular</h2>"
+  ],
+  [
+   "alt=\"Vocab Swiper app icon\"",
+   "alt=\"Vocab Swiper uygulama simgesi\""
+  ],
+  [
+   "Learn your first word in a minute",
+   "İlk kelimeni bir dakikada öğren"
+  ],
+  [
+   "<p>Free on iPhone and Android.</p>",
+   "<p>iPhone ve Android için ücretsiz.</p>"
+  ],
+  [
+   "Free to download · Pro unlocks premium voices and more",
+   "İndirmek ücretsiz · Pro premium sesleri ve daha fazlasını açar"
+  ],
+  [
+   "aria-label=\"Languages\"><b>Learn a language</b>",
+   "aria-label=\"Diller\"><b>Bir dil öğren</b>"
+  ],
+  [
+   "<a href=\"flashcards/\">Flashcard app</a>",
+   "<a href=\"flashcards/\">Kelime kartı uygulaması</a>"
+  ],
+  [
+   "<a href=\"learn/\">Languages</a>",
+   "<a href=\"learn/\">Diller</a>"
+  ],
+  [
+   "<a href=\"privacy/\">Privacy</a> &nbsp;",
+   "<a href=\"privacy/\">Gizlilik</a> &nbsp;"
+  ],
+  [
+   "<a href=\"terms/\">Terms</a>",
+   "<a href=\"terms/\">Şartlar</a>"
+  ],
+  [
+   "<a href=\"support/\">Support</a>",
+   "<a href=\"support/\">Destek</a>"
+  ],
+  [
+   "<a href=\"affiliates/\">Earn with us</a>",
+   "<a href=\"affiliates/\">Bizimle kazan</a>"
+  ],
+  [
+   "inDeck ? 'In deck' : 'Add'",
+   "inDeck ? 'Destende' : 'Kaydet'"
+  ],
+  [
+   "textContent = 'Saved'",
+   "textContent = 'Kaydedildi'"
+  ]
+ ],
+ "faq": [
+  [
+   "Vocab Swiper ile İngilizce öğrenebilir miyim?",
+   "Evet. Akışta, İngilizceyi anadili olarak konuşan insanların çektiği kısa ve uzun İngilizce videolar var. Altyazıdaki herhangi bir kelimeye dokun, Türkçe anlamını gör, telaffuzunu dinle ve kaydet. Kaydettiğin kelimeler A1'den C2'ye kelime kartı olarak sana geri gelir."
+  ],
+  [
+   "Kısa videolar izleyerek gerçekten dil öğrenilir mi?",
+   "Kısa videolar, insanların günlük hayatta kullandığı kelimelerle doğal hızda dinleme pratiği sağlar. Vocab Swiper buna kelime kelime dokunabildiğin altyazılar ekler. Kaydettiğin her kelime, öğrenene kadar sana dönen bir kelime kartına dönüşür."
+  ],
+  [
+   "Dokunulabilir altyazılar nasıl çalışır?",
+   "Altyazılar her videonun altında akar: her kelime söylendiği anda yanar ve çevirisi hemen altında görünür. Bir kelimeye dokunursan video durur ve anlamı görünür. Bir kez daha dokunursan kelime destene eklenir."
+  ],
+  [
+   "Hangi dilleri öğrenebilirim?",
+   "Kelime kartı desteleri elli altı dili kapsar: aralarında İngilizce, Japonca, Korece, Çince, İspanyolca, Fransızca, Almanca, İtalyanca, Rusça, Arapça ve Hintçe var. Video akışı bunların otuzdan fazlasını kapsar. <a href=\"learn/\">Tüm dilleri ve kelimelerini gör (İngilizce) →</a>"
+  ],
+  [
+   "Vocab Swiper ücretsiz mi?",
+   "Evet. iPhone ve Android için indirmek ücretsiz; tüm desteler, aralıklı tekrar, seriler ve testler de ücretsiz. Ücretsiz planda günde 100 kelime kartı var. İsteğe bağlı Pro abonelik sınırsız kelime kartı, doğal sesli seslendirmeler, sınırsız örnek cümle ve yapay zekâ okumaları ile konuya göre özel desteler sunar."
+  ],
+  [
+   "Diğer dil uygulamalarından farkı ne?",
+   "Vocab Swiper, ana dili konuşanların çektiği videolarla başlar, ardından kelimelerin akılda kalması için FSRS aralıklı tekrarlı kelime kartları kullanır. Bir kelime kartı uygulamasından mı geliyorsun? <a href=\"compare/quizlet-alternative/\">Quizlet ile karşılaştırmayı gör (İngilizce) →</a>"
+  ],
+  [
+   "Çevrimdışı çalışır mı?",
+   "Kelime kartı desteleri ve tekrarların telefonunda durur, yani uçakta bile çalışabilirsin. Videolar, yapay zekâlı örnek cümleler ve premium sesler internet bağlantısı ister."
+  ]
+ ],
+ "ld_desc": "Gerçek videolarla İngilizce öğrenmek için bir uygulama: bilmediğin kelimeye dokun, Türkçe anlamını gör ve kaydırmalı kelime kartları ile FSRS aralıklı tekrarla aklında tut. Ayrıca diğer 55 dili de öğretir.",
+ "names": {
+  "Albanian": "Arnavutça",
+  "Amharic": "Amharca",
+  "Arabic": "Arapça",
+  "Armenian": "Ermenice",
+  "Bengali": "Bengalce",
+  "Bulgarian": "Bulgarca",
+  "Chinese": "Çince",
+  "Croatian": "Hırvatça",
+  "Czech": "Çekçe",
+  "Danish": "Danca",
+  "Dutch": "Felemenkçe",
+  "Estonian": "Estonca",
+  "Filipino": "Filipince",
+  "Finnish": "Fince",
+  "French": "Fransızca",
+  "Georgian": "Gürcüce",
+  "German": "Almanca",
+  "Greek": "Yunanca",
+  "Gujarati": "Guceratça",
+  "Hebrew": "İbranice",
+  "Hindi": "Hintçe",
+  "Hungarian": "Macarca",
+  "Icelandic": "İzlandaca",
+  "Indonesian": "Endonezce",
+  "Irish": "İrlandaca",
+  "Italian": "İtalyanca",
+  "Japanese": "Japonca",
+  "Korean": "Korece",
+  "Latvian": "Letonca",
+  "Lithuanian": "Litvanca",
+  "Malay": "Malayca",
+  "Marathi": "Marathi",
+  "Māori": "Maorice",
+  "Norwegian": "Norveççe",
+  "Persian": "Farsça",
+  "Polish": "Lehçe",
+  "Portuguese": "Portekizce",
+  "Punjabi": "Pencapça",
+  "Romanian": "Romence",
+  "Russian": "Rusça",
+  "Samoan": "Samoaca",
+  "Serbian": "Sırpça",
+  "Slovak": "Slovakça",
+  "Slovenian": "Slovence",
+  "Spanish": "İspanyolca",
+  "Swahili": "Svahili",
+  "Swedish": "İsveççe",
+  "Tamil": "Tamilce",
+  "Thai": "Tayca",
+  "Turkish": "Türkçe",
+  "Ukrainian": "Ukraynaca",
+  "Urdu": "Urduca",
+  "Vietnamese": "Vietnamca",
+  "Welsh": "Galce",
+  "Yoruba": "Yorubaca",
+  "Zulu": "Zuluca"
+ },
+ "en_lines": [
+  {
+   "tr": "Kahvaltıda bir kapuçino ve bir cornetto aldım.",
+   "w": [
+    [
+     "For",
+     "için, -da"
+    ],
+    [
+     "breakfast,*",
+     "kahvaltı"
+    ],
+    [
+     "I",
+     "ben"
+    ],
+    [
+     "grabbed",
+     "aldım"
+    ],
+    [
+     "a",
+     "bir"
+    ],
+    [
+     "cappuccino",
+     "kapuçino"
+    ],
+    [
+     "and*",
+     "ve"
+    ],
+    [
+     "a",
+     "bir"
+    ],
+    [
+     "cornetto.",
+     "İtalyan kruvasanı"
+    ]
+   ]
+  },
+  {
+   "tr": "Sonra bu portakal ağacının yanından geçtim ve bir tane kopardım,",
+   "w": [
+    [
+     "Then",
+     "sonra"
+    ],
+    [
+     "I",
+     "ben"
+    ],
+    [
+     "passed",
+     "yanından geçtim"
+    ],
+    [
+     "by",
+     "-ın"
+    ],
+    [
+     "this*",
+     "bu"
+    ],
+    [
+     "orange*",
+     "portakal"
+    ],
+    [
+     "tree,*",
+     "ağaç"
+    ],
+    [
+     "so",
+     "bu yüzden"
+    ],
+    [
+     "I",
+     "ben"
+    ],
+    [
+     "picked",
+     "topladım"
+    ],
+    [
+     "one,",
+     "bir tane"
+    ]
+   ]
+  },
+  {
+   "tr": "ama içi biraz tuhaf görünüyordu,",
+   "w": [
+    [
+     "but*",
+     "ama"
+    ],
+    [
+     "it",
+     "o (portakal)"
+    ],
+    [
+     "looked",
+     "görünüyordu"
+    ],
+    [
+     "a",
+     "biraz"
+    ],
+    [
+     "little",
+     "biraz"
+    ],
+    [
+     "weird",
+     "tuhaf"
+    ],
+    [
+     "on",
+     "üzerinde"
+    ],
+    [
+     "the",
+     "-i"
+    ],
+    [
+     "inside,",
+     "iç taraf"
+    ]
+   ]
+  },
+  {
+   "tr": "bu yüzden yürümeye devam ettim ve taze nar suyu alabileceğim bu yeri buldum,",
+   "w": [
+    [
+     "so",
+     "bu yüzden"
+    ],
+    [
+     "I",
+     "ben"
+    ],
+    [
+     "kept",
+     "devam ettim"
+    ],
+    [
+     "walking*",
+     "yürümeye"
+    ],
+    [
+     "and",
+     "ve"
+    ],
+    [
+     "found*",
+     "buldum"
+    ],
+    [
+     "this",
+     "bu"
+    ],
+    [
+     "place*",
+     "yer"
+    ],
+    [
+     "to",
+     "-mek için"
+    ],
+    [
+     "get",
+     "almak"
+    ],
+    [
+     "fresh*",
+     "taze"
+    ],
+    [
+     "pomegranate",
+     "nar"
+    ],
+    [
+     "juice,*",
+     "suyu"
+    ]
+   ]
+  }
+ ],
+ "lines": {
+  "I want you to tell me three sources of energy.": "Bana üç enerji kaynağı söylemeni istiyorum.",
+  "Three sources of energy. Uh, you got me there.": "Üç enerji kaynağı. Hmm, beni zor durumda bıraktın.",
+  "And what's that, so fast?": "Bu da ne böyle, bu kadar hızlı?",
+  "Tell me three sources of energy.": "Bana üç enerji kaynağı söyle.",
+  "Five of the newest street food picks in Kawagoe.": "Kawagoe'nin en yeni beş sokak lezzeti.",
+  "First, a place that only just opened": "Önce, daha yeni açılmış bir yer",
+  "with crêpes that are a hit all over Japan.": "Japonya'nın her yerinde çok sevilen krepleriyle.",
+  "\"Crêpe and Espresso and\".": "\"Crêpe and Espresso and\".",
+  "The one you can only get in Kawagoe…": "Yalnızca Kawagoe'de bulabileceğin o…",
+  "And at home, my parents speak English to each other.": "Evde annemle babam birbirleriyle İngilizce konuşur.",
+  "We speak French between brothers and sisters.": "Kardeşler arasında Fransızca konuşuruz.",
+  "We speak Swedish to my mum.": "Annemle İsveççe konuşuruz.",
+  "We don't speak to my dad.": "Babamla konuşmayız.",
+  "What nagging do you hate hearing at Chuseok?": "Chuseok'ta hangi söylenmeyi duymaya dayanamıyorsun?",
+  "Are you dating? When will you get a boyfriend?": "Biriyle çıkıyor musun? Ne zaman erkek arkadaşın olacak?",
+  "Got a girlfriend yet?": "Kız arkadaşın oldu mu henüz?",
+  "When are you going to date?": "Ne zaman biriyle çıkacaksın?",
+  "As you can see, people here are so hot": "Gördüğünüz gibi, buradaki insanların o kadar sıcağı basmış ki",
+  "that they've started speaking \"sweaty German\".": "\"terli Almanca\" konuşmaya başladılar.",
+  "What else do you call a heatwave?": "Sıcak havaya başka ne denir?",
+  "No idea.": "Hiçbir fikrim yok."
+ },
+ "mean": {
+  "I": "ben",
+  "I want": "istiyorum",
+  "that": "ki",
+  "you": "sen",
+  "me": "bana",
+  "tell (after \"quiero que\")": "söyle (\"quiero que\" sonrasında)",
+  "three": "üç",
+  "sources": "kaynaklar",
+  "of": "-in",
+  "energy": "enerji",
+  "uh": "hmm",
+  "me, myself": "beni",
+  "I got burned": "tıkandım",
+  "there": "orada",
+  "and": "ve",
+  "what": "ne",
+  "is": "-dir",
+  "so": "bu kadar",
+  "fast": "hızlı",
+  "tell me": "bana söyle",
+  "Kawagoe, a town near Tokyo": "Kawagoe, Tokyo yakınında bir kasaba",
+  "newest": "en yeni",
+  "eating as you walk around": "gezerken yemek",
+  "recommended": "tavsiye edilen",
+  "five picks": "beş seçim",
+  "first of all": "önce",
+  "recently": "yakın zamanda",
+  "opened": "açıldı",
+  "only just (casual)": "daha yeni (gündelik)",
+  "all over Japan": "Japonya'nın her yerinde",
+  "hugely popular": "çok popüler",
+  "crêpes": "krepler",
+  "can eat": "yenebilir",
+  "crêpe and": "krep ve",
+  "espresso and": "espresso ve",
+  "in Kawagoe": "Kawagoe'de",
+  "only (with a negative)": "yalnızca (olumsuzla)",
+  "can't eat": "yenemez",
+  "the one that": "şu olan",
+  "my": "benim",
+  "parents": "ebeveynler",
+  "at home": "evde",
+  "they": "onlar",
+  "speak": "konuşur",
+  "English": "İngilizce",
+  "between": "arasında",
+  "them": "onlar",
+  "us": "biz",
+  "we (everyday)": "biz (gündelik)",
+  "French": "Fransızca",
+  "brothers": "erkek kardeşler",
+  "sisters": "kız kardeşler",
+  "Swedish": "İsveççe",
+  "to": "ile",
+  "mother": "anne",
+  "not": "değil",
+  "father": "baba",
+  "Chuseok, the harvest holiday": "Chuseok, hasat bayramı",
+  "at the time of": "sırasında",
+  "hearing": "duymak",
+  "hated, unwanted": "nefret edilen, istenmeyen",
+  "nagging": "söylenme",
+  "if there is": "varsa",
+  "are you dating?": "çıkıyor musun?",
+  "boyfriend": "erkek arkadaş",
+  "when": "ne zaman",
+  "will you make": "edineceksin",
+  "girlfriend": "kız arkadaş",
+  "got one?": "oldu mu?",
+  "dating": "çıkma",
+  "will you do": "yapacaksın",
+  "as": "gibi",
+  "you (formal)": "siz",
+  "see": "görürsünüz",
+  "the": "-ler",
+  "people": "insanlar",
+  "here": "burada",
+  "hot": "sıcaktan bunalmış",
+  "start": "başlıyorlar",
+  "a pun: schwitzen (to sweat) + Swiss German": "kelime oyunu: schwitzen (terlemek) + İsviçre Almancası",
+  "how": "nasıl",
+  "calls": "der",
+  "one, you": "insan, sen",
+  "a": "bir",
+  "heatwave": "sıcak hava dalgası",
+  "else": "başka",
+  "no": "hiç",
+  "idea": "fikir"
+ },
+ "mean_at": [
+  [
+   "eso",
+   "that",
+   "bu"
+  ],
+  [
+   "ist",
+   "is",
+   "-dir"
+  ],
+  [
+   "parlent",
+   "speak",
+   "konuşuyorlar"
+  ],
+  [
+   "ma",
+   "my",
+   "benim"
+  ],
+  [
+   "mon",
+   "my",
+   "benim"
+  ],
+  [
+   "zu",
+   "to",
+   "-e"
+  ]
+ ]
+}

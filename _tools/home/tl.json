@@ -1,0 +1,813 @@
+{
+ "k": "tl",
+ "code": "tl",
+ "path": "tl/",
+ "dir": "ltr",
+ "endonym": "Filipino",
+ "store_tag": "tl",
+ "own_clip": "",
+ "english": "English",
+ "caption_en": true,
+ "text": [
+  [
+   "<title>Vocab Swiper: Learn Languages with Short Videos &amp; Flashcards</title>",
+   "<title>Vocab Swiper: matuto ng English gamit ang totoong mga video</title>"
+  ],
+  [
+   "Scroll short videos in the language you're learning, tap any word in the captions to see what it means, then swipe flashcards to remember it. 56 languages. Free on iPhone and Android.",
+   "Matuto ng English gamit ang totoong mga video. I-tap ang salitang hindi mo alam para makita ang kahulugan nito sa Tagalog at i-save bilang flashcard. Libre sa iPhone at Android."
+  ],
+  [
+   "Vocab Swiper: Learn a language by watching videos",
+   "Vocab Swiper: matuto ng English gamit ang totoong mga video"
+  ],
+  [
+   "Short videos in the language you're learning, captions you can tap word by word, and flashcards that make it stick.",
+   "Maiikling English video, mga caption na puwede mong i-tap bawat salita, at mga flashcard para tumatak."
+  ],
+  [
+   "<nav aria-label=\"Main\">",
+   "<nav aria-label=\"Pangunahin\">"
+  ],
+  [
+   ">Features</a>",
+   ">Mga feature</a>"
+  ],
+  [
+   "<a href=\"#pro\">Free vs Pro</a>",
+   "<a href=\"#pro\">Libre at Pro</a>"
+  ],
+  [
+   "<a href=\"#languages\">Languages</a>",
+   "<a href=\"#languages\">Mga wika</a>"
+  ],
+  [
+   "<a href=\"#faq\">FAQ</a>",
+   "<a href=\"#faq\">Mga tanong</a>"
+  ],
+  [
+   ">Get the app</a>",
+   ">Kunin ang app</a>"
+  ],
+  [
+   "<h1>Learn a language by watching videos</h1>",
+   "<h1>Matuto ng English gamit ang totoong mga video</h1>"
+  ],
+  [
+   "Real short videos in the language you're learning. Tap any word to see what it means.",
+   "I-tap ang salitang hindi mo alam at makikita mo ang kahulugan nito sa Tagalog."
+  ],
+  [
+   "aria-label=\"Download on the App Store\"",
+   "aria-label=\"I-download sa App Store\""
+  ],
+  [
+   "<small>DOWNLOAD ON THE</small>",
+   "<small>I-DOWNLOAD SA</small>"
+  ],
+  [
+   "aria-label=\"Get it on Google Play\"",
+   "aria-label=\"Kunin ito sa Google Play\""
+  ],
+  [
+   "<small>GET IT ON</small>",
+   "<small>KUNIN ITO SA</small>"
+  ],
+  [
+   "Free · 56 languages · No account needed",
+   "Libre · Walang ads · Walang kailangang account"
+  ],
+  [
+   "aria-label=\"Demo: a video with captions you can tap\"",
+   "aria-label=\"Demo: isang video na may mga caption na puwedeng i-tap\""
+  ],
+  [
+   "aria-label=\"Sound\"",
+   "aria-label=\"Tunog\""
+  ],
+  [
+   "<span id=\"pill-name\">Spanish</span>",
+   "<span id=\"pill-name\">English</span>"
+  ],
+  [
+   "<button type=\"button\" id=\"wc-add\">Add</button>",
+   "<button type=\"button\" id=\"wc-add\">I-save</button>"
+  ],
+  [
+   "A real video from the feed. Tap any word.",
+   "Totoong video mula sa feed. I-tap ang kahit anong salita."
+  ],
+  [
+   "<p class=\"credit\">Video by ",
+   "<p class=\"credit\">Video ni "
+  ],
+  [
+   "</a> on YouTube</p>",
+   "</a> sa YouTube</p>"
+  ],
+  [
+   "The video feed",
+   "Ang video feed"
+  ],
+  [
+   "<h2>Short videos in the language you're learning</h2>",
+   "<h2>Maiikling video sa wikang inaaral mo</h2>"
+  ],
+  [
+   "Real people talking at real speed",
+   "Totoong mga tao na nagsasalita sa totoong bilis"
+  ],
+  [
+   "Every video checked to be in your language",
+   "Chine-check ang bawat video kung nasa wikang pinili mo"
+  ],
+  [
+   "New videos daily in 30+ languages",
+   "May bagong video araw-araw sa mahigit 30 wika"
+  ],
+  [
+   "aria-label=\"Languages with a video feed\"",
+   "aria-label=\"Mga wikang may video feed\""
+  ],
+  [
+   "aria-label=\"Example captions: an English sentence with a word looked up\"",
+   "aria-label=\"Halimbawa ng caption: isang English na pangungusap na may salitang tiningnan ang kahulugan\""
+  ],
+  [
+   "<b>baker</b><span>baker</span>",
+   "<b>baker</b><span>panadero</span>"
+  ],
+  [
+   "aria-hidden=\"true\">Add</button>",
+   "aria-hidden=\"true\">I-save</button>"
+  ],
+  [
+   "I've been a baker for ten years.",
+   "Panadero na ako sa loob ng sampung taon."
+  ],
+  [
+   "Tappable captions",
+   "Mga caption na puwedeng i-tap"
+  ],
+  [
+   "Tap any word while you watch",
+   "I-tap ang kahit anong salita habang nanonood"
+  ],
+  [
+   "Words light up as they're said",
+   "Umiilaw ang mga salita habang sinasabi"
+  ],
+  [
+   "Tap one to pause and see what it means",
+   "I-tap ang isa para mag-pause at makita ang kahulugan"
+  ],
+  [
+   "Save it to your flashcards in one tap",
+   "I-save sa flashcards mo sa isang tap"
+  ],
+  [
+   "Works for Japanese, Chinese and Korean too",
+   "Gumagana rin sa Japanese, Chinese at Korean"
+  ],
+  [
+   "Vocab swiping",
+   "Vocab swiping"
+  ],
+  [
+   "Swipe flashcards so the words stick",
+   "Mag-swipe ng flashcards para tumatak ang mga salita"
+  ],
+  [
+   "Swipe right if you knew it, left if you didn't",
+   "Mag-swipe pakanan kung alam mo, pakaliwa kung hindi"
+  ],
+  [
+   "Spaced repetition brings each word back just in time",
+   "Ibinabalik ng spaced repetition ang bawat salita sa tamang oras"
+  ],
+  [
+   "Thousands of ready-made words per language",
+   "Libu-libong handa nang salita sa bawat wika"
+  ],
+  [
+   "More about the flashcard app →",
+   "Higit pa tungkol sa flashcard app (sa English) →"
+  ],
+  [
+   "A quiz question: pick the picture that matches the Spanish word rey",
+   "Isang quiz: piliin ang larawang tugma sa Spanish na salitang rey"
+  ],
+  [
+   "A Spanish flashcard for copa with its meaning and an example sentence",
+   "Isang Spanish na flashcard para sa copa, may kahulugan at halimbawang pangungusap"
+  ],
+  [
+   "The dictionary: every word in the language, lighting up as you learn it",
+   "Ang dictionary: bawat salita sa wika, umiilaw habang natututunan mo"
+  ],
+  [
+   "<h3>Graded decks</h3><p>Levelled to JLPT, CEFR and HSK.</p>",
+   "<h3>Mga deck ayon sa level</h3><p>Hinati ayon sa JLPT, CEFR at HSK.</p>"
+  ],
+  [
+   "<h3>Hear every word</h3><p>Audio for words and sentences.</p>",
+   "<h3>Pakinggan ang bawat salita</h3><p>May audio ang mga salita at pangungusap.</p>"
+  ],
+  [
+   "<h3>Spell it, type it, say it</h3><p>Harder practice as a word sticks.</p>",
+   "<h3>I-spell, i-type, sabihin</h3><p>Humihirap ang practice habang tumatatak ang salita.</p>"
+  ],
+  [
+   "<h3>Read it in context</h3><p>Stories and sentences at your level.</p>",
+   "<h3>Basahin sa context</h3><p>Mga kuwento at pangungusap na swak sa level mo.</p>"
+  ],
+  [
+   "<h3>Add your own words</h3><p>From a video, a lesson or a menu.</p>",
+   "<h3>Magdagdag ng sarili mong salita</h3><p>Mula sa video, aralin o menu.</p>"
+  ],
+  [
+   "<h3>Lock screen widget</h3><p>A new word through the day.</p>",
+   "<h3>Widget sa lock screen</h3><p>Bagong salita buong araw.</p>"
+  ],
+  [
+   "A chat with Kito the fox in Spanish, with a correction under the learner's message",
+   "Isang chat kay Kito na fox sa Spanish, may correction sa ilalim ng mensahe ng nag-aaral"
+  ],
+  [
+   "Meet Kito",
+   "Kilalanin si Kito"
+  ],
+  [
+   "Practise talking with Kito the fox",
+   "Mag-practice makipag-usap kay Kito na fox"
+  ],
+  [
+   "Chat or call in the language you're learning",
+   "Mag-chat o tumawag sa wikang inaaral mo"
+  ],
+  [
+   "He fixes your mistakes as you go",
+   "Itinatama niya ang mga mali mo habang nag-uusap kayo"
+  ],
+  [
+   "Roleplays: order a coffee, check in at the airport",
+   "Roleplay: umorder ng kape, mag-check in sa airport"
+  ],
+  [
+   "Tap any message to see what it means",
+   "I-tap ang kahit anong mensahe para makita ang kahulugan"
+  ],
+  [
+   "<p class=\"eyebrow\">Free vs Pro</p>",
+   "<p class=\"eyebrow\">Libre at Pro</p>"
+  ],
+  [
+   "Free gets you a long way",
+   "Malayo na ang aabutin mo sa libre"
+  ],
+  [
+   "<h3>Free<small>No account needed</small></h3>",
+   "<h3>Libre<small>Walang kailangang account</small></h3>"
+  ],
+  [
+   "Every deck in all 56 languages",
+   "Lahat ng deck sa 56 na wika"
+  ],
+  [
+   "<li><div>100 flashcards a day</div></li>",
+   "<li><div>100 flashcards bawat araw</div></li>"
+  ],
+  [
+   "Spaced repetition, streaks and quizzes",
+   "Spaced repetition, streaks at quiz"
+  ],
+  [
+   "<li><div>Your own words</div></li>",
+   "<li><div>Sarili mong mga salita</div></li>"
+  ],
+  [
+   "<small>For when you're hooked</small>",
+   "<small>Kapag na-hook ka na</small>"
+  ],
+  [
+   "<li><div>Unlimited swiping</div></li>",
+   "<li><div>Walang limit na swiping</div></li>"
+  ],
+  [
+   "<li><div>Natural-sounding voices</div></li>",
+   "<li><div>Mga boses na natural pakinggan</div></li>"
+  ],
+  [
+   "Any word in three real sentences",
+   "Kahit anong salita sa tatlong totoong pangungusap"
+  ],
+  [
+   "Custom decks on any topic",
+   "Custom na deck sa kahit anong paksa"
+  ],
+  [
+   "<p class=\"eyebrow\">56 languages</p>",
+   "<p class=\"eyebrow\">56 na wika</p>"
+  ],
+  [
+   "<h2>Pick yours</h2>",
+   "<h2>Piliin ang sa iyo</h2>"
+  ],
+  [
+   "All 56 languages and word lists",
+   "Lahat ng 56 na wika at listahan ng salita (sa English)"
+  ],
+  [
+   "How the flashcards work",
+   "Paano gumagana ang flashcards (sa English)"
+  ],
+  [
+   "Vocab Swiper vs Quizlet",
+   "Vocab Swiper vs Quizlet (sa English)"
+  ],
+  [
+   "<li><a href=\"privacy/\">Privacy</a></li>",
+   "<li><a href=\"privacy/\">Privacy (sa English)</a></li>"
+  ],
+  [
+   "<h2>Questions</h2>",
+   "<h2>Mga tanong</h2>"
+  ],
+  [
+   "alt=\"Vocab Swiper app icon\"",
+   "alt=\"Icon ng Vocab Swiper app\""
+  ],
+  [
+   "Learn your first word in a minute",
+   "Matuto ng una mong salita sa loob ng isang minuto"
+  ],
+  [
+   "<p>Free on iPhone and Android.</p>",
+   "<p>Libre sa iPhone at Android.</p>"
+  ],
+  [
+   "Free to download · Pro unlocks premium voices and more",
+   "Libreng i-download · Binubuksan ng Pro ang mga premium na boses at iba pa"
+  ],
+  [
+   "aria-label=\"Languages\"><b>Learn a language</b>",
+   "aria-label=\"Mga wika\"><b>Matuto ng wika</b>"
+  ],
+  [
+   "<a href=\"flashcards/\">Flashcard app</a>",
+   "<a href=\"flashcards/\">Flashcard app</a>"
+  ],
+  [
+   "<a href=\"learn/\">Languages</a>",
+   "<a href=\"learn/\">Mga wika</a>"
+  ],
+  [
+   "<a href=\"privacy/\">Privacy</a> &nbsp;",
+   "<a href=\"privacy/\">Privacy</a> &nbsp;"
+  ],
+  [
+   "<a href=\"terms/\">Terms</a>",
+   "<a href=\"terms/\">Mga tuntunin</a>"
+  ],
+  [
+   "<a href=\"support/\">Support</a>",
+   "<a href=\"support/\">Suporta</a>"
+  ],
+  [
+   "<a href=\"affiliates/\">Earn with us</a>",
+   "<a href=\"affiliates/\">Kumita kasama kami</a>"
+  ],
+  [
+   "inDeck ? 'In deck' : 'Add'",
+   "inDeck ? 'Nasa deck' : 'I-save'"
+  ],
+  [
+   "textContent = 'Saved'",
+   "textContent = 'Na-save'"
+  ]
+ ],
+ "faq": [
+  [
+   "Puwede ba akong matuto ng English gamit ang Vocab Swiper?",
+   "Oo. May maiikli at mahahabang English video ang feed na gawa ng mga totoong nagsasalita ng English. I-tap ang kahit anong salita sa caption para makita ang kahulugan nito sa Tagalog, marinig ang bigkas at i-save ito. Nagiging flashcard ang mga na-save mong salita, mula A1 hanggang C2."
+  ],
+  [
+   "Talaga bang puwedeng matuto ng wika sa panonood ng maiikling video?",
+   "Nagbibigay ang maiikling video ng listening practice sa natural na bilis, gamit ang mga salitang talagang ginagamit ng mga tao araw-araw. Dinagdagan ito ng Vocab Swiper ng mga caption na puwede mong i-tap bawat salita, at bawat na-save mong salita ay nagiging flashcard na bumabalik hanggang tumatak."
+  ],
+  [
+   "Paano gumagana ang mga caption na puwedeng i-tap?",
+   "Lumalabas ang mga caption sa ilalim ng bawat video: umiilaw ang bawat salita habang sinasabi at lumalabas ang salin sa ilalim nito. I-tap ang isang salita at magpa-pause ang video para ipakita ang kahulugan. I-tap ulit at mapupunta ito sa deck mo."
+  ],
+  [
+   "Anong mga wika ang puwede kong aralin?",
+   "Limampu't anim na wika ang saklaw ng mga flashcard deck, kasama ang English, Japanese, Korean, Chinese, Spanish, French, German, Italian, Russian, Arabic at Hindi. Mahigit tatlumpu sa mga ito ang may video feed. <a href=\"learn/\">Tingnan ang lahat ng wika at salita (sa English) →</a>"
+  ],
+  [
+   "Libre ba ang Vocab Swiper?",
+   "Oo. Libre itong i-download sa iPhone at Android, at libre ang lahat ng deck, spaced repetition, streaks at quiz. Sa libreng plan, 100 flashcards bawat araw. Ang opsyonal na Pro subscription ay nagbubukas ng walang limit na flashcards, mga boses na natural pakinggan, mga halimbawang pangungusap at AI reading na walang limit, at mga custom na deck ayon sa paksa."
+  ],
+  [
+   "Ano ang kaibahan nito sa ibang language app?",
+   "Nagsisimula ang Vocab Swiper sa mga video na gawa ng mga native speaker, tapos gumagamit ng flashcards na may FSRS spaced repetition para tumatak ang mga salita. Galing ka ba sa flashcard app? <a href=\"compare/quizlet-alternative/\">Tingnan ang paghahambing sa Quizlet (sa English) →</a>"
+  ],
+  [
+   "Gumagana ba ito offline?",
+   "Nasa phone mo ang mga flashcard deck at ang mga review mo, kaya puwede kang mag-aral kahit sa eroplano. Kailangan ng internet ang mga video, mga halimbawang pangungusap na gawa ng AI at premium na boses."
+  ]
+ ],
+ "ld_desc": "Isang app para matuto ng English gamit ang totoong mga video: i-tap ang salitang hindi mo alam para makita ang kahulugan nito sa Tagalog, at tandaan ito gamit ang swipe flashcards at FSRS spaced repetition. Puwede ka ring mag-aral ng 55 pang wika.",
+ "names": {
+  "Albanian": "Albanian",
+  "Amharic": "Amharic",
+  "Arabic": "Arabic",
+  "Armenian": "Armenian",
+  "Bengali": "Bengali",
+  "Bulgarian": "Bulgarian",
+  "Chinese": "Chinese",
+  "Croatian": "Croatian",
+  "Czech": "Czech",
+  "Danish": "Danish",
+  "Dutch": "Dutch",
+  "Estonian": "Estonian",
+  "Filipino": "Filipino",
+  "Finnish": "Finnish",
+  "French": "French",
+  "Georgian": "Georgian",
+  "German": "German",
+  "Greek": "Greek",
+  "Gujarati": "Gujarati",
+  "Hebrew": "Hebrew",
+  "Hindi": "Hindi",
+  "Hungarian": "Hungarian",
+  "Icelandic": "Icelandic",
+  "Indonesian": "Indonesian",
+  "Irish": "Irish",
+  "Italian": "Italian",
+  "Japanese": "Japanese",
+  "Korean": "Korean",
+  "Latvian": "Latvian",
+  "Lithuanian": "Lithuanian",
+  "Malay": "Malay",
+  "Marathi": "Marathi",
+  "Māori": "Maori",
+  "Norwegian": "Norwegian",
+  "Persian": "Persian",
+  "Polish": "Polish",
+  "Portuguese": "Portuguese",
+  "Punjabi": "Punjabi",
+  "Romanian": "Romanian",
+  "Russian": "Russian",
+  "Samoan": "Samoan",
+  "Serbian": "Serbian",
+  "Slovak": "Slovak",
+  "Slovenian": "Slovenian",
+  "Spanish": "Spanish",
+  "Swahili": "Swahili",
+  "Swedish": "Swedish",
+  "Tamil": "Tamil",
+  "Thai": "Thai",
+  "Turkish": "Turkish",
+  "Ukrainian": "Ukrainian",
+  "Urdu": "Urdu",
+  "Vietnamese": "Vietnamese",
+  "Welsh": "Welsh",
+  "Yoruba": "Yoruba",
+  "Zulu": "Zulu"
+ },
+ "en_lines": [
+  {
+   "tr": "Sa almusal, kumuha ako ng cappuccino at cornetto.",
+   "w": [
+    [
+     "For",
+     "para sa"
+    ],
+    [
+     "breakfast,*",
+     "almusal"
+    ],
+    [
+     "I",
+     "ako"
+    ],
+    [
+     "grabbed",
+     "kinuha"
+    ],
+    [
+     "a",
+     "isang"
+    ],
+    [
+     "cappuccino",
+     "cappuccino"
+    ],
+    [
+     "and*",
+     "at"
+    ],
+    [
+     "a",
+     "isang"
+    ],
+    [
+     "cornetto.",
+     "Italian na croissant"
+    ]
+   ]
+  },
+  {
+   "tr": "Tapos dumaan ako sa punong ito ng orange, kaya pumitas ako ng isa,",
+   "w": [
+    [
+     "Then",
+     "tapos"
+    ],
+    [
+     "I",
+     "ako"
+    ],
+    [
+     "passed",
+     "dumaan"
+    ],
+    [
+     "by",
+     "sa tabi ng"
+    ],
+    [
+     "this*",
+     "ito"
+    ],
+    [
+     "orange*",
+     "orange"
+    ],
+    [
+     "tree,*",
+     "puno"
+    ],
+    [
+     "so",
+     "kaya"
+    ],
+    [
+     "I",
+     "ako"
+    ],
+    [
+     "picked",
+     "pumitas"
+    ],
+    [
+     "one,",
+     "isa"
+    ]
+   ]
+  },
+  {
+   "tr": "pero medyo kakaiba ang itsura nito sa loob,",
+   "w": [
+    [
+     "but*",
+     "pero"
+    ],
+    [
+     "it",
+     "ito (ang orange)"
+    ],
+    [
+     "looked",
+     "mukhang"
+    ],
+    [
+     "a",
+     "isang"
+    ],
+    [
+     "little",
+     "medyo"
+    ],
+    [
+     "weird",
+     "kakaiba"
+    ],
+    [
+     "on",
+     "sa"
+    ],
+    [
+     "the",
+     "ang"
+    ],
+    [
+     "inside,",
+     "loob"
+    ]
+   ]
+  },
+  {
+   "tr": "kaya nagpatuloy ako sa paglalakad at nakita ko itong lugar na mabibilhan ng sariwang katas ng pomegranate,",
+   "w": [
+    [
+     "so",
+     "kaya"
+    ],
+    [
+     "I",
+     "ako"
+    ],
+    [
+     "kept",
+     "nagpatuloy"
+    ],
+    [
+     "walking*",
+     "paglalakad"
+    ],
+    [
+     "and",
+     "at"
+    ],
+    [
+     "found*",
+     "nakita"
+    ],
+    [
+     "this",
+     "ito"
+    ],
+    [
+     "place*",
+     "lugar"
+    ],
+    [
+     "to",
+     "para"
+    ],
+    [
+     "get",
+     "bumili, kumuha"
+    ],
+    [
+     "fresh*",
+     "sariwa"
+    ],
+    [
+     "pomegranate",
+     "pomegranate"
+    ],
+    [
+     "juice,*",
+     "katas"
+    ]
+   ]
+  }
+ ],
+ "lines": {
+  "I want you to tell me three sources of energy.": "Gusto kong sabihin mo sa akin ang tatlong pinagmumulan ng enerhiya.",
+  "Three sources of energy. Uh, you got me there.": "Tatlong pinagmumulan ng enerhiya. Ay, nahuli mo ako diyan.",
+  "And what's that, so fast?": "At ano 'yan, ang bilis naman?",
+  "Tell me three sources of energy.": "Sabihin mo sa akin ang tatlong pinagmumulan ng enerhiya.",
+  "Five of the newest street food picks in Kawagoe.": "Limang bagong street food na dapat subukan sa Kawagoe.",
+  "First, a place that only just opened": "Una, isang lugar na kabubukas lang",
+  "with crêpes that are a hit all over Japan.": "na may mga crêpe na patok sa buong Japan.",
+  "\"Crêpe and Espresso and\".": "\"Crêpe and Espresso and\".",
+  "The one you can only get in Kawagoe…": "Ang makukuha mo lang sa Kawagoe…",
+  "And at home, my parents speak English to each other.": "At sa bahay, nag-uusap sa English ang mga magulang ko.",
+  "We speak French between brothers and sisters.": "Sa aming magkakapatid, French ang gamit namin.",
+  "We speak Swedish to my mum.": "Swedish ang gamit namin sa nanay ko.",
+  "We don't speak to my dad.": "Hindi kami nakikipag-usap sa tatay ko.",
+  "What nagging do you hate hearing at Chuseok?": "Anong sermon ang ayaw mong marinig tuwing Chuseok?",
+  "Are you dating? When will you get a boyfriend?": "Nagde-date ka ba? Kailan ka magkaka-boyfriend?",
+  "Got a girlfriend yet?": "May girlfriend ka na ba?",
+  "When are you going to date?": "Kailan ka magde-date?",
+  "As you can see, people here are so hot": "Gaya ng nakikita mo, sobrang init na ng mga tao rito",
+  "that they've started speaking \"sweaty German\".": "kaya nagsimula na silang magsalita ng \"pawisang German\".",
+  "What else do you call a heatwave?": "Ano pa ang tawag sa heatwave?",
+  "No idea.": "Walang ideya."
+ },
+ "mean": {
+  "I": "ako",
+  "I want": "gusto ko",
+  "that": "na",
+  "you": "ikaw",
+  "me": "akin",
+  "tell (after \"quiero que\")": "sabihin (pagkatapos ng \"quiero que\")",
+  "three": "tatlo",
+  "sources": "pinagmumulan",
+  "of": "ng",
+  "energy": "enerhiya",
+  "uh": "ay, hmm",
+  "me, myself": "ako mismo",
+  "I got burned": "nahuli ako",
+  "there": "diyan",
+  "and": "at",
+  "what": "ano",
+  "is": "ay",
+  "so": "sobrang",
+  "fast": "mabilis",
+  "tell me": "sabihin mo sa akin",
+  "Kawagoe, a town near Tokyo": "Kawagoe, isang bayan malapit sa Tokyo",
+  "newest": "pinakabago",
+  "eating as you walk around": "kainin habang naglalakad",
+  "recommended": "inirerekomenda",
+  "five picks": "limang pinili",
+  "first of all": "una sa lahat",
+  "recently": "kamakailan",
+  "opened": "nagbukas",
+  "only just (casual)": "kabubukas lang (pang-araw-araw)",
+  "all over Japan": "sa buong Japan",
+  "hugely popular": "sobrang patok",
+  "crêpes": "crêpe",
+  "can eat": "puwedeng kainin",
+  "crêpe and": "crêpe at",
+  "espresso and": "espresso at",
+  "in Kawagoe": "sa Kawagoe",
+  "only (with a negative)": "lang (kasama ang negatibo)",
+  "can't eat": "hindi puwedeng kainin",
+  "the one that": "ang",
+  "my": "aking",
+  "parents": "mga magulang",
+  "at home": "sa bahay",
+  "they": "sila",
+  "speak": "nagsasalita",
+  "English": "English",
+  "between": "sa pagitan ng",
+  "them": "nila",
+  "us": "tayo, kami",
+  "we (everyday)": "kami (pang-araw-araw)",
+  "French": "French",
+  "brothers": "mga kapatid na lalaki",
+  "sisters": "mga kapatid na babae",
+  "Swedish": "Swedish",
+  "to": "sa",
+  "mother": "ina",
+  "not": "hindi",
+  "father": "ama",
+  "Chuseok, the harvest holiday": "Chuseok, ang holiday ng ani",
+  "at the time of": "sa panahon ng",
+  "hearing": "pakikinig",
+  "hated, unwanted": "ayaw, hindi gusto",
+  "nagging": "sermon",
+  "if there is": "kung mayroon",
+  "are you dating?": "nagde-date ka ba?",
+  "boyfriend": "boyfriend",
+  "when": "kailan",
+  "will you make": "kailan ka magkakaroon ng",
+  "girlfriend": "girlfriend",
+  "got one?": "mayroon na ba?",
+  "dating": "pagde-date",
+  "will you do": "kailan ka gagawa",
+  "as": "gaya ng",
+  "you (formal)": "ikaw (magalang)",
+  "see": "makita",
+  "the": "ang",
+  "people": "mga tao",
+  "here": "dito",
+  "hot": "mainit",
+  "start": "nagsisimula",
+  "a pun: schwitzen (to sweat) + Swiss German": "pun: schwitzen (pawis) + Swiss German",
+  "how": "paano",
+  "calls": "tinatawag",
+  "one, you": "isa, ikaw",
+  "a": "isang",
+  "heatwave": "heatwave",
+  "else": "iba pa",
+  "no": "walang",
+  "idea": "ideya"
+ },
+ "mean_at": [
+  [
+   "eso",
+   "that",
+   "iyon"
+  ],
+  [
+   "ist",
+   "is",
+   "ay"
+  ],
+  [
+   "parlent",
+   "speak",
+   "nagsasalita"
+  ],
+  [
+   "ma",
+   "my",
+   "aking"
+  ],
+  [
+   "mon",
+   "my",
+   "aking"
+  ],
+  [
+   "zu",
+   "to",
+   "sa"
+  ]
+ ]
+}

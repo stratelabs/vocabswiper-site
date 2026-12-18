@@ -1,0 +1,47 @@
+{
+  "deck": "es", "code": "es-419", "dir": "ltr", "folder": "es", "hub": "ingles", "home": true, "store_tag": "es",
+  "ui": {
+    "get": "Descargar la app",
+    "badge": [["Download on the App Store", "Descargar en el App Store"], ["DOWNLOAD ON THE", "CONSÍGUELO EN EL"], ["Get it on Google Play", "Disponible en Google Play"], ["GET IT ON", "DISPONIBLE EN"]],
+    "foot": [["Flashcard app", "App de flashcards"], ["Languages", "Idiomas"], ["Privacy", "Privacidad"], ["Support", "Soporte"]]
+  },
+  "common": {
+    "slug": "palabras-mas-comunes-en-ingles",
+    "title": "Las 1000 palabras más comunes en inglés (con traducción)",
+    "desc": "Las 1000 palabras en inglés que más se dicen en películas y series, en orden, con pronunciación, traducción al español y nivel, del A1 al C2.",
+    "h1": "Las 1000 palabras más comunes en inglés",
+    "lede": "En el orden en que más aparecen en películas y series, cada una con su pronunciación, su traducción y su nivel. Toca el altavoz para escuchar una palabra.",
+    "home": "Inicio",
+    "hub_crumb": "Inglés",
+    "crumb": "1000 palabras más comunes",
+    "facts": [
+      ["{p100}%", "de las palabras que se dicen en películas y series están entre las primeras 100 de esta lista."],
+      ["{p1000}%", "están entre estas 1000. Aprende primero estas y ya podrás seguir mucho del inglés de todos los días."],
+      ["10,000+", "palabras en inglés en el deck de Vocab Swiper, del A1 al C2, para cuando ya sepas estas."]
+    ],
+    "hide": "Ocultar las traducciones y ponerte a prueba",
+    "tap": "Con las traducciones ocultas, toca una para comprobarla.",
+    "jump": "Ir a",
+    "col_word": "Palabra", "col_ipa": "Pronunciación", "col_mean": "Traducción", "col_level": "Nivel",
+    "hear": "Escuchar",
+    "how_h": "Cómo aprender estas palabras",
+    "how": [
+      ["Aprende en orden", "La lista empieza por las palabras que más escuchas. Las primeras 100 son cerca del {p100}% de todo lo que se dice, así que son las que más rápido te sirven."],
+      ["Ponte a prueba antes de mirar", "Oculta las traducciones, lee cada palabra y di qué significa antes de comprobarlo. Sacar la palabra de tu memoria la fija mucho mejor que volver a leerla."],
+      ["Escúchalas en frases reales", "Es más fácil recordar una palabra que oíste en una frase real. Los videos cortos con subtítulos te muestran cada palabra muchas veces, en contexto."]
+    ],
+    "faq_h": "Preguntas",
+    "faq": [
+      ["¿Cuáles son las palabras más comunes en inglés?", "Son palabras cortas de todos los días: you, the, to, it, and, of, is, in. Esta lista las pone en el orden en que se dicen en películas y series, así que refleja el inglés hablado."],
+      ["¿Cuántas palabras en inglés necesito saber?", "Las primeras 1000 de esta lista son cerca del {p1000}% de las palabras que se dicen en películas y series. Para seguir la mayoría de las conversaciones necesitas unos miles. Los investigadores hablan de 6,000 a 7,000 familias de palabras para películas y conversación (Nation, 2006)."],
+      ["¿Cómo se hizo esta lista?", "Las palabras salen del deck de inglés de Vocab Swiper, las mismas más de 10,000 palabras que enseña la app. El orden es la frecuencia con la que se dice cada palabra en los subtítulos de películas y series. Se dejaron fuera las expresiones con guion, los nombres y las marcas de sonido como [risas]."],
+      ["¿Cómo puedo aprender estas palabras rápido?", "Aprende unas pocas al día y ponte a prueba en vez de volver a leer. La app Vocab Swiper muestra las palabras en videos cortos con subtítulos que puedes tocar y luego te las trae de vuelta como flashcards, justo antes de que las olvides."]
+    ],
+    "cta_h": "Aprende estas palabras con Vocab Swiper",
+    "cta_p": "Mira videos cortos en inglés, toca cualquier palabra que no conozcas para ver su significado en español y guárdala como flashcard. Gratis en iPhone y Android.",
+    "more_h": "Más práctica de inglés gratis",
+    "lessons": "Listas de inglés: palabras, phrasal verbs y errores comunes",
+    "home_link": "",
+    "credit": "Palabras, pronunciación y niveles: deck de inglés de Vocab Swiper. Orden: frecuencia en subtítulos de películas y series."
+  }
+}

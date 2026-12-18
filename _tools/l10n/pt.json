@@ -1,0 +1,47 @@
+{
+  "deck": "pt", "code": "pt-BR", "dir": "ltr", "folder": "pt-br", "hub": "ingles", "home": true, "store_tag": "ptbr",
+  "ui": {
+    "get": "Baixar o app",
+    "badge": [["Download on the App Store", "Baixar na App Store"], ["DOWNLOAD ON THE", "BAIXAR NA"], ["Get it on Google Play", "Disponível no Google Play"], ["GET IT ON", "DISPONÍVEL NO"]],
+    "foot": [["Flashcard app", "App de flashcards"], ["Languages", "Idiomas"], ["Privacy", "Privacidade"], ["Support", "Suporte"]]
+  },
+  "common": {
+    "slug": "palavras-mais-usadas-em-ingles",
+    "title": "As 1000 palavras mais usadas em inglês (com tradução)",
+    "desc": "As 1000 palavras em inglês que mais se fala em filmes e séries, em ordem, com pronúncia, tradução pro português e nível, do A1 ao C2.",
+    "h1": "As 1000 palavras mais usadas em inglês",
+    "lede": "Na ordem em que mais aparecem em filmes e séries, cada uma com pronúncia, tradução e nível. Toque no alto-falante pra ouvir.",
+    "home": "Início",
+    "hub_crumb": "Inglês",
+    "crumb": "1000 palavras mais usadas",
+    "facts": [
+      ["{p100}%", "das palavras faladas em filmes e séries estão entre as 100 primeiras desta lista."],
+      ["{p1000}%", "estão entre estas 1000. Aprenda essas primeiro e você já acompanha muito do inglês do dia a dia."],
+      ["10.000+", "palavras em inglês no deck do Vocab Swiper, do A1 ao C2, com tradução pro português."]
+    ],
+    "hide": "Esconder as traduções e se testar",
+    "tap": "Com as traduções escondidas, toque numa pra conferir.",
+    "jump": "Ir para",
+    "col_word": "Palavra", "col_ipa": "Pronúncia", "col_mean": "Tradução", "col_level": "Nível",
+    "hear": "Ouvir",
+    "how_h": "Como aprender essas palavras",
+    "how": [
+      ["Aprenda na ordem", "A lista começa pelas palavras que você mais ouve. As 100 primeiras já são uns {p100}% de tudo que se fala, então dão retorno mais rápido."],
+      ["Se teste antes de olhar", "Esconda as traduções, leia cada palavra e diga o que ela quer dizer antes de conferir. Puxar a palavra da memória fixa muito mais do que ler de novo."],
+      ["Ouça em frases de verdade", "É mais fácil lembrar de uma palavra que você ouviu numa frase de verdade. Vídeos curtos com legenda mostram cada palavra várias vezes, no contexto."]
+    ],
+    "faq_h": "Dúvidas",
+    "faq": [
+      ["Quais são as palavras mais usadas em inglês?", "São palavras curtas do dia a dia: you, the, to, it, and, of, is, in. Esta lista coloca as palavras na ordem em que mais se fala em filmes e séries, então mostra o inglês falado."],
+      ["Quantas palavras em inglês eu preciso saber?", "As 1000 primeiras desta lista são cerca de {p1000}% das palavras faladas em filmes e séries. Pra acompanhar a maioria das conversas, você precisa de alguns milhares. Pesquisadores falam em 6.000 a 7.000 famílias de palavras pra filmes e conversa (Nation, 2006)."],
+      ["Como esta lista foi feita?", "As palavras vêm do deck de inglês do Vocab Swiper, as mesmas mais de 10.000 palavras que o app ensina. A ordem é a frequência de cada palavra em legendas de filmes e séries. Palavras com hífen, nomes e marcações de som como [risos] ficaram de fora."],
+      ["Como aprender essas palavras rápido?", "Aprenda algumas por dia e se teste em vez de reler. O app Vocab Swiper mostra as palavras em vídeos curtos com legendas que dá pra tocar e depois traz cada uma de volta como flashcard, logo antes de você esquecer."]
+    ],
+    "cta_h": "Aprenda essas palavras com o Vocab Swiper",
+    "cta_p": "Assista vídeos curtos em inglês, toque na palavra que você não sabe pra ver o significado em português e salve como flashcard. Grátis no iPhone e no Android.",
+    "more_h": "Mais inglês grátis",
+    "lessons": "Listas de inglês: palavras, phrasal verbs e erros comuns",
+    "home_link": "",
+    "credit": "Palavras, pronúncia e níveis: deck de inglês do Vocab Swiper. Ordem: frequência em legendas de filmes e séries."
+  }
+}

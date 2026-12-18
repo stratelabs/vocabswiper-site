@@ -1,0 +1,47 @@
+{
+  "deck": "lv", "code": "lv", "dir": "ltr", "folder": "lv", "hub": "", "home": false, "store_tag": "lv",
+  "ui": {
+    "get": "Lejupielādēt lietotni",
+    "badge": [["Download on the App Store", "Lejupielādēt no App Store"], ["DOWNLOAD ON THE", "LEJUPIELĀDĒT NO"], ["Get it on Google Play", "Pieejams Google Play"], ["GET IT ON", "PIEEJAMS"]],
+    "foot": [["Flashcard app", "Kartīšu lietotne"], ["Languages", "Valodas"], ["Privacy", "Privātums"], ["Support", "Atbalsts"]]
+  },
+  "common": {
+    "slug": "biezakie-anglu-valodas-vardi",
+    "title": "1000 biežāko angļu valodas vārdu (ar tulkojumu)",
+    "desc": "1000 angļu valodas vārdu, ko filmās un seriālos saka visbiežāk, secībā, ar izrunu, tulkojumu latviešu valodā un līmeni no A1 līdz C2.",
+    "h1": "1000 biežāko angļu valodas vārdu",
+    "lede": "Tādā secībā, kā tos saka filmās un seriālos, katram izruna, tulkojums un līmenis. Pieskarieties skaļrunim, lai dzirdētu vārdu.",
+    "home": "Sākums",
+    "hub_crumb": "",
+    "crumb": "1000 biežāko vārdu",
+    "facts": [
+      ["{p100} %", "no filmās un seriālos teiktajiem vārdiem ir viens no šī saraksta pirmajiem 100 vārdiem."],
+      ["{p1000} %", "ir viens no šiem 1000 vārdiem. Iemācieties tos pirmos, un jūs sapratīsiet daudz ikdienas angļu valodas."],
+      ["10 000+", "angļu valodas vārdu Vocab Swiper kāršu komplektā, no A1 līdz C2, kad šie jau zināmi."]
+    ],
+    "hide": "Paslēpt tulkojumus un pārbaudīt sevi",
+    "tap": "Kad tulkojumi ir paslēpti, pieskarieties kādam, lai pārbaudītu.",
+    "jump": "Pāriet uz",
+    "col_word": "Vārds", "col_ipa": "Izruna", "col_mean": "Tulkojums", "col_level": "Līmenis",
+    "hear": "Klausīties",
+    "how_h": "Kā iemācīties šos vārdus",
+    "how": [
+      ["Mācieties pēc kārtas", "Saraksts sākas ar vārdiem, ko dzirdat visbiežāk. Pirmie 100 veido aptuveni {p100} % no visa, ko cilvēki saka, tāpēc tie atmaksājas visātrāk."],
+      ["Pārbaudiet sevi, pirms skatāties", "Paslēpiet tulkojumus, izlasiet katru vārdu un pasakiet, ko tas nozīmē, pirms pārbaudāt. Vārda atcerēšanās no atmiņas paliek prātā daudz labāk nekā atkārtota lasīšana."],
+      ["Klausieties tos īstos teikumos", "Vārdu, ko esat dzirdējis īstā teikumā, ir vieglāk atcerēties. Īsi video ar subtitriem parāda katru vārdu daudzas reizes, kontekstā."]
+    ],
+    "faq_h": "Jautājumi",
+    "faq": [
+      ["Kādi ir biežākie vārdi angļu valodā?", "Biežākie angļu valodas vārdi ir īsi ikdienas vārdi: you, the, to, it, and, of, is, in. Saraksts tos sakārto tādā secībā, kā tos saka filmās un seriālos, tāpēc tas atspoguļo runāto angļu valodu."],
+      ["Cik angļu valodas vārdu man vajag zināt?", "Saraksta pirmie 1000 vārdu veido aptuveni {p1000} % no filmās un seriālos teiktajiem vārdiem. Lai saprastu lielāko daļu sarunu, vajag dažus tūkstošus. Pētnieki filmām un sarunām min 6 000 līdz 7 000 vārdu saimju (Nation, 2006)."],
+      ["Kā šis saraksts tika izveidots?", "Vārdi ir no Vocab Swiper angļu valodas kāršu komplekta, tiem pašiem 10 000+ vārdu, ko māca lietotne. Tie ir sakārtoti pēc tā, cik bieži katrs vārds parādās filmu un seriālu subtitros. Izteicieni ar defisi, vārdi un skaņu atzīmes, piemēram, [smiekli], ir izlaisti."],
+      ["Kā ātri iemācīties šos vārdus?", "Mācieties dažus dienā un pārbaudiet sevi, nevis lasiet no jauna. Lietotne Vocab Swiper rāda angļu valodas vārdus īsos video ar subtitriem, kuriem var pieskarties, un pēc tam atgriež tos kā kartītes tieši pirms to aizmirstat."]
+    ],
+    "cta_h": "Iemācieties šos vārdus ar Vocab Swiper",
+    "cta_p": "Skatieties īsus video angļu valodā, pieskarieties vārdam, kuru nezināt, un velciet kartītes, lai to atcerētos. Bez maksas iPhone un Android.",
+    "more_h": "Vairāk bezmaksas angļu valodas",
+    "lessons": "",
+    "home_link": "",
+    "credit": "Vārdi, izruna un līmeņi: Vocab Swiper angļu valodas kāršu komplekts. Secība: cik bieži katrs vārds parādās filmu un seriālu subtitros."
+  }
+}

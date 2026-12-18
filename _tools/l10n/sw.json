@@ -1,0 +1,47 @@
+{
+  "deck": "sw", "code": "sw", "dir": "ltr", "folder": "sw", "hub": "", "home": false, "store_tag": "sw",
+  "ui": {
+    "get": "Pakua programu",
+    "badge": [["Download on the App Store", "Pakua kwenye App Store"], ["DOWNLOAD ON THE", "PAKUA KWENYE"], ["Get it on Google Play", "Pata kwenye Google Play"], ["GET IT ON", "PATA KWENYE"]],
+    "foot": [["Flashcard app", "Programu ya flashcard"], ["Languages", "Lugha"], ["Privacy", "Faragha"], ["Support", "Msaada"]]
+  },
+  "common": {
+    "slug": "maneno-1000-ya-kiingereza-yanayotumika-zaidi",
+    "title": "Maneno 1000 ya Kiingereza Yanayotumika Zaidi (na Tafsiri)",
+    "desc": "Maneno 1000 ya Kiingereza yanayosemwa zaidi kwenye filamu na vipindi vya TV, kwa mpangilio, yenye matamshi, tafsiri ya Kiswahili na kiwango cha A1 hadi C2.",
+    "h1": "Maneno 1000 ya Kiingereza yanayotumika zaidi",
+    "lede": "Kwa mpangilio wa jinsi yanavyosemwa mara nyingi kwenye filamu na vipindi vya TV, kila neno likiwa na matamshi, tafsiri na kiwango. Gusa spika ili kulisikia.",
+    "home": "Mwanzo",
+    "hub_crumb": "",
+    "crumb": "Maneno 1000 yanayotumika zaidi",
+    "facts": [
+      ["{p100}%", "ya maneno yanayosemwa kwenye filamu na vipindi vya TV ni miongoni mwa maneno 100 ya kwanza kwenye orodha hii."],
+      ["{p1000}%", "ni miongoni mwa maneno haya 1000. Yajifunze kwanza na utaweza kufuatilia Kiingereza kingi cha kila siku."],
+      ["10,000+", "maneno ya Kiingereza kwenye deki ya Vocab Swiper, kuanzia A1 hadi C2, kwa hatua inayofuata ukishayajua haya."]
+    ],
+    "hide": "Ficha tafsiri na ujipime",
+    "tap": "Tafsiri zikiwa zimefichwa, gusa moja ili kuikagua.",
+    "jump": "Nenda kwenye",
+    "col_word": "Neno", "col_ipa": "Matamshi", "col_mean": "Tafsiri", "col_level": "Kiwango",
+    "hear": "Sikiliza",
+    "how_h": "Jinsi ya kujifunza maneno haya",
+    "how": [
+      ["Yajifunze kwa mpangilio", "Orodha inaanza na maneno unayoyasikia mara nyingi zaidi. Maneno 100 ya kwanza ni takriban {p100}% ya kila kitu kinachosemwa, kwa hiyo yanaleta matokeo haraka zaidi."],
+      ["Jipime kabla ya kuangalia", "Ficha tafsiri, soma kila neno na useme maana yake kabla ya kukagua. Kulikumbuka neno kutoka kichwani kunalifanya lishike zaidi kuliko kulisoma tena."],
+      ["Yasikie kwenye sentensi halisi", "Neno ulilolisikia kwenye sentensi halisi ni rahisi kulikumbuka. Video fupi zenye manukuu zinakuonyesha kila neno mara nyingi, pamoja na muktadha wake."]
+    ],
+    "faq_h": "Maswali",
+    "faq": [
+      ["Ni maneno gani yanayotumika zaidi katika Kiingereza?", "Maneno yanayotumika zaidi ni mafupi ya kila siku: you, the, to, it, and, of, is, in. Orodha hii inayapanga kwa jinsi yanavyosemwa mara nyingi kwenye filamu na vipindi vya TV, kwa hiyo inaonyesha Kiingereza cha kuzungumzwa."],
+      ["Ninahitaji kujua maneno mangapi ya Kiingereza?", "Maneno 1000 ya kwanza kwenye orodha hii ni takriban {p1000}% ya maneno yanayosemwa kwenye filamu na vipindi vya TV. Ili kufuatilia mazungumzo mengi unahitaji maelfu kadhaa. Watafiti wanasema ni familia za maneno 6,000 hadi 7,000 kwa filamu na mazungumzo (Nation, 2006)."],
+      ["Orodha hii ilitengenezwaje?", "Maneno yanatoka kwenye deki ya Kiingereza ya Vocab Swiper, yaani maneno yale yale 10,000+ ambayo programu inafundisha. Yamepangwa kwa jinsi kila neno linavyosemwa mara nyingi kwenye manukuu ya filamu na vipindi vya TV. Vifungu vyenye kistari, majina na lebo za sauti kama [kicheko] hazikujumuishwa."],
+      ["Ninawezaje kujifunza maneno haya haraka?", "Jifunze machache kila siku na ujipime badala ya kusoma tena. Programu ya Vocab Swiper inaonyesha maneno ya Kiingereza kwenye video fupi zenye manukuu unayoweza kuyagusa, kisha inayarudisha kama flashcard kabla hujayasahau."]
+    ],
+    "cta_h": "Jifunze maneno haya na Vocab Swiper",
+    "cta_p": "Tazama video fupi za Kiingereza, gusa neno usilolijua na telezesha flashcard ili kulihifadhi. Bila malipo kwenye iPhone na Android.",
+    "more_h": "Mazoezi zaidi ya Kiingereza bila malipo",
+    "lessons": "",
+    "home_link": "",
+    "credit": "Maneno, matamshi na viwango: deki ya Kiingereza ya Vocab Swiper. Mpangilio: jinsi kila neno linavyosemwa mara nyingi kwenye manukuu ya filamu na vipindi vya TV."
+  }
+}
