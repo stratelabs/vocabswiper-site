@@ -18,6 +18,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.error
 import urllib.request
 from datetime import date
@@ -57,12 +58,17 @@ def main():
         sys.exit("the live key file holds something else")
     for i in range(0, len(urls), 10000):  # the most one request may carry
         body = json.dumps({"host": HOST, "key": KEY, "keyLocation": KEY_URL, "urlList": urls[i:i + 10000]}).encode()
-        req = urllib.request.Request(ENDPOINT, data=body, headers={"Content-Type": "application/json; charset=utf-8"})
-        try:
-            status = urllib.request.urlopen(req, timeout=30).status
-        except urllib.error.HTTPError as e:
-            status = e.code
-        print(f"IndexNow: {status} {ANSWERS.get(status, '')}")
+        for attempt in (1, 2):
+            req = urllib.request.Request(ENDPOINT, data=body, headers={"Content-Type": "application/json; charset=utf-8"})
+            try:
+                status = urllib.request.urlopen(req, timeout=30).status
+            except urllib.error.HTTPError as e:
+                status = e.code
+            print(f"IndexNow: {status} {ANSWERS.get(status, '')}")
+            if status != 403 or attempt == 2:
+                break
+            print("right after a deploy the engines can take a minute to see the key: trying again in 60 s")
+            time.sleep(60)
         if status not in (200, 202):
             sys.exit(1)
 
