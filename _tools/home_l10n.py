@@ -56,9 +56,9 @@ APPLE_PT = ""
 # ---- the English clip that leads every page ------------------------------------------------------
 # Nick DiGiovanni, "I Ate EVERY Italian Street Food" (zF2wnJsvBLg), a short in the app's English
 # feed. Line times are YouTube's own caption times; each word's time is spread across its line by
-# length. demo/gb.jpg is a frame from the app's store capture. There is no demo/gb.mp4 yet (it
-# would have to be cut from the video), so until there is, the page shows the still and keeps
-# time for the captions itself, as it already does when a clip's file fails to load.
+# length. demo/gb.mp4 is 2.0-11.0 s of the video (540x960, cut 19 Dec 2026; its first two frames
+# repeat the third, which hides the end of the intro). The video fades in from white there, so
+# demo/gb.jpg is the clip's frame at 0.6 s and not its first frame as with the other clips.
 EN_CLIP_ID, EN_CLIP_BY, EN_FROM, EN_TO = "zF2wnJsvBLg", "Nick DiGiovanni", 2.0, 10.9
 # (start, end, words); a trailing * = already in the deck. Each language gives the meanings.
 EN_LINES = [
